@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-02T04:09:43",
+  "generated_at": "2026-12-03T04:09:52",
   "frameworks": {
     "artex": {
       "name": "ARTEX",
-      "last_run": "2026-12-02",
+      "last_run": "2026-12-03",
       "complete": true,
-      "live_ips": 3127,
-      "live_services": 3606,
-      "new_ips": 61,
-      "gone_ips": 33,
-      "total_ips_ever": 3429,
+      "live_ips": 3150,
+      "live_services": 3634,
+      "new_ips": 57,
+      "gone_ips": 34,
+      "total_ips_ever": 3486,
       "top_countries": [
         {
           "code": "US",
-          "count": 1121
+          "count": 1132
         },
         {
           "code": "HK",
@@ -21,23 +21,23 @@
         },
         {
           "code": "CN",
-          "count": 339
+          "count": 338
         },
         {
           "code": "JP",
-          "count": 175
+          "count": 174
         },
         {
           "code": "KR",
-          "count": 127
+          "count": 129
         },
         {
           "code": "BR",
-          "count": 104
+          "count": 106
         },
         {
           "code": "SG",
-          "count": 100
+          "count": 105
         },
         {
           "code": "DE",
@@ -49,7 +49,7 @@
         },
         {
           "code": "TH",
-          "count": 58
+          "count": 60
         }
       ],
       "top_orgs": [
@@ -59,7 +59,7 @@
         },
         {
           "org": "Tencent Building, Kejizhongyi Avenue",
-          "count": 356
+          "count": 367
         },
         {
           "org": "cf-validation: 655d02a1-9026-43f0-86ba-5125d0ab01bc⁠",
@@ -71,15 +71,11 @@
         },
         {
           "org": "ACEVILLE PTE.LTD.",
-          "count": 124
+          "count": 128
         },
         {
           "org": "Tencent cloud computing (Beijing) Co., Ltd.",
           "count": 118
-        },
-        {
-          "org": "Alibaba Cloud LLC",
-          "count": 67
         },
         {
           "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
@@ -90,6 +86,10 @@
           "count": 64
         },
         {
+          "org": "Alibaba Cloud LLC",
+          "count": 63
+        },
+        {
           "org": "HostPapa",
           "count": 48
         }
@@ -97,27 +97,27 @@
       "top_ports": [
         {
           "port": 8787,
-          "count": 1901
+          "count": 1906
         },
         {
           "port": 443,
-          "count": 873
+          "count": 888
         },
         {
           "port": 8790,
-          "count": 254
+          "count": 253
         },
         {
           "port": 80,
-          "count": 249
+          "count": 252
         },
         {
           "port": 8443,
-          "count": 51
+          "count": 54
         },
         {
           "port": 8080,
-          "count": 34
+          "count": 36
         },
         {
           "port": 19000,
@@ -139,7 +139,7 @@
       "versions": [
         {
           "version": "nginx 1.18.0",
-          "count": 540
+          "count": 549
         },
         {
           "version": "ARTEX sco-fix2",
@@ -151,11 +151,11 @@
         },
         {
           "version": "nginx 1.24.0",
-          "count": 74
+          "count": 80
         },
         {
           "version": "ARTEX 0.3.15-global.1",
-          "count": 69
+          "count": 70
         },
         {
           "version": "nginx 1.28.3",
@@ -170,24 +170,24 @@
           "count": 34
         },
         {
-          "version": "ARTEX 0.4.5",
+          "version": "ARTEX 0.4.8",
           "count": 25
         },
         {
-          "version": "ARTEX 0.4.2",
-          "count": 24
+          "version": "ARTEX 0.4.5",
+          "count": 25
         }
       ]
     },
     "cairn": {
       "name": "Cairn",
-      "last_run": "2026-12-02",
+      "last_run": "2026-12-03",
       "complete": true,
-      "live_ips": 33,
-      "live_services": 35,
+      "live_ips": 34,
+      "live_services": 36,
       "new_ips": 1,
-      "gone_ips": 2,
-      "total_ips_ever": 44,
+      "gone_ips": 0,
+      "total_ips_ever": 45,
       "top_countries": [
         {
           "code": "US",
@@ -275,7 +275,7 @@
       "top_ports": [
         {
           "port": 8000,
-          "count": 27
+          "count": 28
         },
         {
           "port": 443,
@@ -297,7 +297,7 @@
       "versions": [
         {
           "version": "Cairn 0.2.1",
-          "count": 28
+          "count": 29
         },
         {
           "version": "nginx 1.24.0",
@@ -307,13 +307,13 @@
     },
     "cyberstrikeai": {
       "name": "CyberStrikeAI",
-      "last_run": "2026-12-02",
+      "last_run": "2026-12-03",
       "complete": true,
-      "live_ips": 342,
-      "live_services": 359,
-      "new_ips": 14,
-      "gone_ips": 25,
-      "total_ips_ever": 466,
+      "live_ips": 344,
+      "live_services": 361,
+      "new_ips": 9,
+      "gone_ips": 9,
+      "total_ips_ever": 475,
       "top_countries": [
         {
           "code": "HK",
@@ -321,7 +321,7 @@
         },
         {
           "code": "CN",
-          "count": 79
+          "count": 80
         },
         {
           "code": "US",
@@ -345,14 +345,14 @@
         },
         {
           "code": "DE",
-          "count": 5
-        },
-        {
-          "code": "LT",
-          "count": 2
+          "count": 4
         },
         {
           "code": "GB",
+          "count": 3
+        },
+        {
+          "code": "LT",
           "count": 2
         }
       ],
@@ -362,16 +362,16 @@
           "count": 30
         },
         {
+          "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
+          "count": 23
+        },
+        {
           "org": "Okpay Investment Company",
           "count": 23
         },
         {
-          "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
-          "count": 21
-        },
-        {
           "org": "CTG Server Ltd.",
-          "count": 19
+          "count": 20
         },
         {
           "org": "Rainbow Network Limited",
@@ -390,18 +390,18 @@
           "count": 10
         },
         {
-          "org": "Netsec Limited",
+          "org": "cognetcloud INC",
           "count": 9
         },
         {
-          "org": "Contabo GmbH",
+          "org": "Netsec Limited",
           "count": 8
         }
       ],
       "top_ports": [
         {
           "port": 8080,
-          "count": 201
+          "count": 202
         },
         {
           "port": 443,
@@ -413,7 +413,7 @@
         },
         {
           "port": 80,
-          "count": 22
+          "count": 25
         },
         {
           "port": 8081,
@@ -428,30 +428,30 @@
           "count": 5
         },
         {
-          "port": 18081,
-          "count": 3
-        },
-        {
           "port": 8168,
           "count": 3
         },
         {
           "port": 8090,
           "count": 3
+        },
+        {
+          "port": 8089,
+          "count": 3
         }
       ],
       "versions": [
         {
           "version": "CyberStrikeAI 1.7.24",
-          "count": 136
+          "count": 138
         },
         {
           "version": "CyberStrikeAI 1.8.0",
-          "count": 46
+          "count": 47
         },
         {
           "version": "CyberStrikeAI 1.7.17",
-          "count": 20
+          "count": 19
         },
         {
           "version": "CyberStrikeAI 1.7.23",
@@ -475,17 +475,17 @@
         },
         {
           "version": "CyberStrikeAI 1.7.22",
-          "count": 5
+          "count": 4
         },
         {
           "version": "CyberStrikeAI 1.7.19",
-          "count": 5
+          "count": 4
         }
       ]
     }
   },
   "total": {
-    "live_ips": 3455,
-    "total_ips_ever": 3869
+    "live_ips": 3480,
+    "total_ips_ever": 3935
   }
 }
