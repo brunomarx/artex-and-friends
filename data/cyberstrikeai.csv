@@ -1,484 +1,485 @@
 ip,port,first_seen,last_seen,shodan_ts,title,product,version,org,asn,country,city,hostnames,queries
-1.12.246.168,8080,2026-11-21,2026-12-11,2026-11-23T18:00:09.134545,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-1.14.191.194,8080,2026-11-24,2026-12-11,2026-11-24T00:52:25.948273,CyberStrikeAI,CyberStrikeAI,1.7.15,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-1.15.82.253,8080,2026-12-11,2026-12-11,2026-12-11T00:20:25.962824,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-1.92.101.103,8085,2026-11-18,2026-12-11,2026-12-10T07:59:56.037255,CyberStrikeAI,CyberStrikeAI,1.7.14,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS55990,CN,Beijing,ecs-1-92-101-103.compute.hwclouds-dns.com,favicon
-1.94.128.210,8080,2026-11-28,2026-12-11,2026-11-27T23:49:15.283697,CyberStrikeAI,CyberStrikeAI,1.7.24,"Beijing Teletron Telecom Engineering Co., Ltd.",AS55990,CN,Shanghai,ecs-1-94-128-210.compute.hwclouds-dns.com,favicon
-2.27.60.36,8080,2026-12-03,2026-12-11,2026-12-11T00:28:27.836814,CyberStrikeAI,CyberStrikeAI,,Kyonix Networks Limited,AS210457,GB,Downpatrick,kyonix.com,favicon
-3.20.114.34,443,2026-11-18,2026-12-11,2026-11-29T01:43:42.184646,CyberStrikeAI,CyberStrikeAI,1.7.23,Amazon Technologies Inc.,AS16509,US,Columbus,ec2-3-20-114-34.us-east-2.compute.amazonaws.com,favicon
-5.180.33.135,443,2026-11-19,2026-12-11,2026-11-20T11:11:30.086656,我的测试博客,CyberStrikeAI,1.7.24,Liga hosting LTD,AS201131,BR,Osasco,"ip.5-180-33-135.ligahosting.com,ndlsh.nya.je",favicon
-8.216.37.86,8080,2026-12-01,2026-12-11,2026-12-01T01:27:59.816453,CyberStrikeAI,CyberStrikeAI,,Alibaba Cloud (Singapore) Private Limited,AS45102,JP,Tokyo,,favicon
-13.140.181.222,8080,2026-11-18,2026-12-11,2026-12-08T07:38:40.788031,CyberStrikeAI,CyberStrikeAI,1.7.24,Contabo GmbH,AS51167,US,Dallas,vmi3569485.contaboserver.net,favicon
-14.36.38.214,8080,2026-12-05,2026-12-11,2026-12-06T21:55:32.497853,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
-20.1.178.49,8080,2026-11-29,2026-12-10,2026-12-04T02:53:06.848825,CyberStrikeAI,CyberStrikeAI,1.7.24,Microsoft Corporation,AS8075,US,Boydton,,favicon
-23.26.20.55,8080,2026-11-18,2026-12-11,2026-11-14T01:41:44.487448,CyberStrikeAI,CyberStrikeAI,1.7.24,"Ace Data Centers, Inc.",AS149440,US,Wardensville,23-26-20-55.ip.evoxt.io,favicon
-23.26.204.107,8080,2026-12-09,2026-12-11,2026-12-08T16:02:17.654406,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt.com,AS149440,SG,Singapore,23-26-204-107.ip.evoxt.io,favicon
-23.27.24.214,8080,2026-12-01,2026-12-11,2026-11-30T11:10:22.795843,CyberStrikeAI,Ncat http proxy,,"Ace Data Centers II, L.L.C.",AS149440,PL,Mokotów,23-27-24-214.ip.evoxt.io,favicon
-23.27.201.85,8080,2026-11-28,2026-12-11,2026-12-04T02:52:01.783218,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt (UK),AS149440,JP,Tokyo,23-27-201-85.ip.evoxt.io,favicon
-23.80.88.136,18081,2026-11-18,2026-12-11,2026-12-09T20:11:12.614297,CyberStrikeAI,CyberStrikeAI,1.7.19,"LeaseWeb USA, Inc. Los Angeles",AS395954,US,New York City,136.88.80.23.hosted.by.hostdzire.com,favicon
-23.95.130.34,8080,2026-11-30,2026-12-11,2026-11-30T01:10:55.895859,CyberStrikeAI,CyberStrikeAI,1.8.0,RackNerd LLC,AS36352,US,Buffalo,23-95-130-34-host.colocrossing.com,favicon
-23.95.130.140,8080,2026-11-18,2026-12-11,2026-11-14T06:37:37.879972,CyberStrikeAI,CyberStrikeAI,1.7.24,HostPapa,AS36352,US,Buffalo,23-95-130-140-host.colocrossing.com,favicon
-23.140.244.83,8443,2026-12-09,2026-12-11,2026-12-08T12:19:39.344946,CyberStrikeAI,CyberStrikeAI,1.7.24,Skyvoro Inc,AS35876,US,Dallas,,favicon
-23.254.174.175,8080,2026-11-18,2026-12-11,2026-11-15T08:18:52.061046,CyberStrikeAI,CyberStrikeAI,1.7.24,HostPapa,AS36352,US,Boca Raton,,favicon
-23.254.212.183,8556,2026-12-08,2026-12-11,2026-12-07T07:50:14.545712,CyberStrikeAI,CyberStrikeAI,1.7.17,RackNerd LLC,AS36352,US,Boca Raton,,favicon
-27.102.129.166,8080,2026-11-20,2026-12-11,2026-11-19T11:23:01.077570,CyberStrikeAI,CyberStrikeAI,1.7.24,DAOU TECHNOLOGY,AS45996,KR,Seoul,,favicon
-27.124.40.130,80,2026-12-10,2026-12-11,2026-12-09T17:14:22.521701,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-27.124.40.133,80,2026-12-07,2026-12-11,2026-12-06T07:33:04.613637,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-27.124.40.135,80,2026-12-07,2026-12-11,2026-12-06T03:35:26.304892,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-27.124.40.135,8080,2026-12-09,2026-12-11,2026-12-08T07:30:55.235793,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-27.124.45.155,443,2026-12-01,2026-12-11,2026-11-30T16:16:11.558287,CyberStrikeAI,CyberStrikeAI,1.8.1,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,kosrtb.shop,favicon
-27.124.45.155,2083,2026-12-11,2026-12-11,2026-12-10T13:02:46.611160,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,"www.riku88.cfd,riku88.cfd",favicon
-27.124.45.166,443,2026-12-01,2026-12-11,2026-12-08T11:57:09.833644,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,btciuls.icu,favicon
-27.124.45.166,2083,2026-12-11,2026-12-11,2026-12-10T06:25:00.136113,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,"www.riku88.cfd,riku88.cfd",favicon
-27.124.45.166,8443,2026-12-10,2026-12-11,2026-12-09T23:00:36.199614,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,"www.riku88.cfd,riku88.cfd",favicon
-27.124.45.169,443,2026-12-10,2026-12-11,2026-12-10T03:47:59.559836,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,btciuls.icu,favicon
-27.124.45.170,443,2026-12-07,2026-12-11,2026-12-10T22:51:02.936563,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,btciuls.icu,favicon
-27.124.45.177,443,2026-12-10,2026-12-11,2026-12-10T05:50:39.007236,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,btciuls.icu,favicon
-27.124.45.177,2083,2026-12-11,2026-12-11,2026-12-10T22:11:40.749104,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,"www.riku88.cfd,riku88.cfd",favicon
-38.14.199.69,8080,2026-11-20,2026-12-11,2026-11-24T21:09:20.050399,CyberStrikeAI,CyberStrikeAI,1.7.24,PEG TECH INC,AS402169,US,San Jose,,favicon
-38.22.234.200,8081,2026-11-18,2026-12-11,2026-11-16T20:28:45.119585,CyberStrikeAI,CyberStrikeAI,1.7.17,"Cogent Communications, LLC",AS979,US,Los Angeles,,favicon
-38.54.88.188,9876,2026-11-18,2026-12-11,2026-11-23T23:07:40.886347,CyberStrikeAI,CyberStrikeAI,1.7.17,Kaopu Cloud HK Limited,AS154177,JP,Tokyo,,favicon
-38.55.29.85,8080,2026-11-29,2026-12-11,2026-11-28T17:58:11.682782,CyberStrikeAI,CyberStrikeAI,1.7.24,KURUN CLOUD INC,AS8796,US,Los Angeles,,favicon
-38.55.192.244,443,2026-11-18,2026-12-11,2026-12-09T12:11:41.798749,CyberStrikeAI,CyberStrikeAI,1.7.24-src,PEG TECH INC,AS139659,HK,Tseung Kwan O,ylzztsub.win,favicon
-38.55.192.244,8080,2026-12-02,2026-12-11,2026-12-01T23:51:44.060506,CyberStrikeAI,CyberStrikeAI,1.7.24-src,PEG TECH INC,AS139659,HK,Tseung Kwan O,ylzztsub.win,favicon
-38.55.200.204,8080,2026-11-27,2026-12-11,2026-11-26T09:19:05.614547,CyberStrikeAI,CyberStrikeAI,1.7.17,PEG TECH INC,AS400619,CN,Shenzhen,,favicon
-38.55.215.36,443,2026-11-18,2026-12-11,2026-11-22T04:18:12.708523,CyberStrikeAI,CyberStrikeAI,1.7.24,PEG TECH INC,AS400619,CN,Shenzhen,,favicon
-38.55.215.63,443,2026-12-02,2026-12-11,2026-12-01T23:31:37.857114,CyberStrikeAI,CyberStrikeAI,,PEG TECH INC,AS400619,HK,Hong Kong,"nick666.pw,www.nick666.pw",favicon
-38.55.215.81,443,2026-11-27,2026-12-11,2026-11-27T13:12:43.167578,CyberStrikeAI,CyberStrikeAI,1.8.0,PEG TECH INC,AS400619,CN,Shenzhen,,favicon
-38.57.128.242,443,2026-11-26,2026-12-11,2026-12-01T02:04:06.816979,CyberStrikeAI,CyberStrikeAI,1.8.0,"Cogent Communications, LLC",AS22427,HK,Tseung Kwan O,a1.softdc.cn,favicon
-38.57.128.245,443,2026-11-30,2026-12-11,2026-11-30T01:17:40.833705,CyberStrikeAI,CyberStrikeAI,1.8.0,"Cogent Communications, LLC",AS22427,HK,Tseung Kwan O,a1.softdc.cn,favicon
-38.60.125.147,8080,2026-12-11,2026-12-11,2026-12-10T07:52:41.162622,CyberStrikeAI,CyberStrikeAI,,KURUN CLOUD INC,AS140869,US,Los Angeles,,favicon
-38.60.126.45,443,2026-11-19,2026-12-11,2026-11-25T13:52:46.625011,CyberStrikeAI,CyberStrikeAI,1.8.0,KURUN CLOUD INC,AS8796,US,Los Angeles,p.wispsalesinvoiceservices.com,favicon
-38.76.215.195,443,2026-11-29,2026-12-11,2026-12-05T12:52:37.151654,CyberStrikeAI,CyberStrikeAI,,"Cogent Communications, LLC",AS401701,IN,Greater Noida,cs.38.76.215.195.sslip.io,favicon
-38.207.177.71,8080,2026-11-18,2026-12-11,2026-11-15T11:00:04.422051,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cogent Communications, LLC",AS139659,HK,Harmony Garden,,favicon
-38.244.44.222,80,2026-11-18,2026-12-11,2026-11-28T04:51:00.135784,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cogent Communications, LLC",AS174,US,Los Angeles,,favicon
-39.107.65.205,8080,2026-12-10,2026-12-11,2026-12-11T00:22:55.653622,CyberStrikeAI,CyberStrikeAI,1.7.24,"Aliyun Computing Co., LTD",AS37963,CN,Beijing,,favicon
-42.194.173.101,8080,2026-11-28,2026-12-11,2026-12-11T00:20:46.658430,CyberStrikeAI,CyberStrikeAI,,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-43.106.86.94,9090,2026-12-02,2026-12-11,2026-12-03T03:46:42.026658,CyberStrikeAI,CyberStrikeAI,1.7.24,Alibaba Cloud (Singapore) Private Limited,AS45102,SG,Singapore,,favicon
-43.129.86.63,8080,2026-11-30,2026-12-11,2026-12-06T00:10:30.125113,CyberStrikeAI,CyberStrikeAI,,"Tencent Building, Kejizhongyi Avenue",AS132203,HK,Hong Kong,,favicon
-43.129.199.134,80,2026-11-18,2026-12-11,2026-11-21T19:43:41.955656,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent Building, Kejizhongyi Avenue",AS132203,HK,Hong Kong,,favicon
-43.129.199.134,8445,2026-11-18,2026-12-11,2026-11-14T21:04:05.238223,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent Building, Kejizhongyi Avenue",AS132203,HK,Hong Kong,"777g.online,www.777g.online",favicon
-43.136.124.246,443,2026-11-18,2026-12-11,2026-12-10T19:58:18.016776,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
-43.138.216.83,8080,2026-11-18,2026-12-11,2026-11-23T15:28:02.454591,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
-43.139.11.29,8080,2026-11-24,2026-12-11,2026-11-28T19:05:26.120022,CyberStrikeAI,CyberStrikeAI,1.6.33,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
-43.142.253.180,8080,2026-11-27,2026-12-11,2026-11-26T08:19:53.766290,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Shanghai,,favicon
-43.143.42.72,8858,2026-11-24,2026-12-11,2026-11-23T15:11:09.535852,CyberStrikeAI,CyberStrikeAI,1.8.1,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Shanghai,,favicon
-43.143.54.208,8080,2026-12-07,2026-12-11,2026-12-06T12:17:53.606485,CyberStrikeAI,CyberStrikeAI,,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Shanghai,,favicon
-43.143.74.172,8080,2026-11-18,2026-12-11,2026-12-04T04:01:43.164897,CyberStrikeAI,CyberStrikeAI,1.7.9,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Shanghai,,favicon
-43.153.201.251,8080,2026-12-08,2026-12-11,2026-12-10T15:10:56.061216,CyberStrikeAI,CyberStrikeAI,,"Tencent Building, Kejizhongyi Avenue",AS132203,SG,Singapore,,favicon
-43.156.186.213,8089,2026-11-18,2026-12-11,2026-11-29T12:51:55.071221,CyberStrikeAI,CyberStrikeAI,1.7.18,"Tencent Building, Kejizhongyi Avenue",AS132203,SG,Singapore,,favicon
-43.163.226.91,8080,2026-11-21,2026-12-11,2026-11-28T13:31:47.067558,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent Building, Kejizhongyi Avenue",AS132203,JP,Tokyo,,favicon
-43.166.239.166,8899,2026-11-18,2026-12-11,2026-12-10T11:33:49.859049,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Building, Kejizhongyi Avenue",AS132203,US,Ashburn,,favicon
-43.225.57.251,8080,2026-12-11,2026-12-11,2026-12-11T00:20:42.862994,CyberStrikeAI,CyberStrikeAI,1.7.24,EDGE CLOUD NETWORK TECHNOLOGY PTE LTD,AS62468,HK,Tseung Kwan O,,favicon
-43.251.116.98,8080,2026-11-22,2026-12-11,2026-11-21T07:28:55.885071,CyberStrikeAI,CyberStrikeAI,1.7.24,Dragon Network Int'l Co. Ltd,AS62468,US,Greenville,,favicon
-45.78.66.176,8080,2026-12-10,2026-12-11,2026-12-09T19:41:19.392474,CyberStrikeAI,CyberStrikeAI,,Cluster Logic Inc,AS25820,US,Los Angeles,45.78.66.176.16clouds.com,favicon
-45.85.76.88,8080,2026-11-21,2026-12-11,2026-11-30T12:06:17.430444,CyberStrikeAI,CyberStrikeAI,1.7.20,Sleep is A Big Boss,AS55933,HK,Tseung Kwan O,,favicon
-45.87.53.6,8080,2026-11-19,2026-12-11,2026-12-05T07:55:33.832155,CyberStrikeAI,CyberStrikeAI,1.7.24,STAR FAX GROUP PTE LTD,AS142637,SG,Singapore,,favicon
-45.125.32.79,8080,2026-11-18,2026-12-11,2026-12-10T13:38:14.160869,社内セキュリティ統合ポータル,CyberStrikeAI,1.7.17,Cloudie Limited,AS24544,HK,Tseung Kwan O,spk.laws.ms,favicon
+1.12.246.168,8080,2026-11-21,2026-12-12,2026-11-23T18:00:09.134545,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+1.14.191.194,8080,2026-11-24,2026-12-12,2026-11-24T00:52:25.948273,CyberStrikeAI,CyberStrikeAI,1.7.15,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+1.15.82.253,8080,2026-12-11,2026-12-12,2026-12-11T11:18:29.397450,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+1.92.101.103,8085,2026-11-18,2026-12-12,2026-12-10T07:59:56.037255,CyberStrikeAI,CyberStrikeAI,1.7.14,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS55990,CN,Beijing,ecs-1-92-101-103.compute.hwclouds-dns.com,favicon
+1.94.128.210,8080,2026-11-28,2026-12-12,2026-11-27T23:49:15.283697,CyberStrikeAI,CyberStrikeAI,1.7.24,"Beijing Teletron Telecom Engineering Co., Ltd.",AS55990,CN,Shanghai,ecs-1-94-128-210.compute.hwclouds-dns.com,favicon
+2.27.60.36,8080,2026-12-03,2026-12-12,2026-12-11T18:07:21.572712,CyberStrikeAI,CyberStrikeAI,,Kyonix Networks Limited,AS210457,GB,Downpatrick,kyonix.com,favicon
+3.20.114.34,443,2026-11-18,2026-12-12,2026-11-29T01:43:42.184646,CyberStrikeAI,CyberStrikeAI,1.7.23,Amazon Technologies Inc.,AS16509,US,Columbus,ec2-3-20-114-34.us-east-2.compute.amazonaws.com,favicon
+5.180.33.135,443,2026-11-19,2026-12-12,2026-11-20T11:11:30.086656,我的测试博客,CyberStrikeAI,1.7.24,Liga hosting LTD,AS201131,BR,Osasco,"ip.5-180-33-135.ligahosting.com,ndlsh.nya.je",favicon
+8.216.37.86,8080,2026-12-01,2026-12-12,2026-12-01T01:27:59.816453,CyberStrikeAI,CyberStrikeAI,,Alibaba Cloud (Singapore) Private Limited,AS45102,JP,Tokyo,,favicon
+13.140.181.222,8080,2026-11-18,2026-12-12,2026-12-08T07:38:40.788031,CyberStrikeAI,CyberStrikeAI,1.7.24,Contabo GmbH,AS51167,US,Dallas,vmi3569485.contaboserver.net,favicon
+14.36.38.214,8080,2026-12-05,2026-12-12,2026-12-06T21:55:32.497853,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
+23.26.20.55,8080,2026-11-18,2026-12-12,2026-11-14T01:41:44.487448,CyberStrikeAI,CyberStrikeAI,1.7.24,"Ace Data Centers, Inc.",AS149440,US,Wardensville,23-26-20-55.ip.evoxt.io,favicon
+23.26.204.107,8080,2026-12-09,2026-12-12,2026-12-08T16:02:17.654406,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt.com,AS149440,SG,Singapore,23-26-204-107.ip.evoxt.io,favicon
+23.27.24.214,8080,2026-12-01,2026-12-12,2026-11-30T11:10:22.795843,CyberStrikeAI,Ncat http proxy,,"Ace Data Centers II, L.L.C.",AS149440,PL,Mokotów,23-27-24-214.ip.evoxt.io,favicon
+23.27.201.85,8080,2026-11-28,2026-12-12,2026-12-04T02:52:01.783218,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt (UK),AS149440,JP,Tokyo,23-27-201-85.ip.evoxt.io,favicon
+23.80.88.136,18081,2026-11-18,2026-12-12,2026-12-09T20:11:12.614297,CyberStrikeAI,CyberStrikeAI,1.7.19,"LeaseWeb USA, Inc. Los Angeles",AS395954,US,New York City,136.88.80.23.hosted.by.hostdzire.com,favicon
+23.95.130.34,8080,2026-11-30,2026-12-12,2026-11-30T01:10:55.895859,CyberStrikeAI,CyberStrikeAI,1.8.0,RackNerd LLC,AS36352,US,Buffalo,23-95-130-34-host.colocrossing.com,favicon
+23.95.130.140,8080,2026-11-18,2026-12-12,2026-11-14T06:37:37.879972,CyberStrikeAI,CyberStrikeAI,1.7.24,HostPapa,AS36352,US,Buffalo,23-95-130-140-host.colocrossing.com,favicon
+23.140.244.83,8443,2026-12-09,2026-12-12,2026-12-08T12:19:39.344946,CyberStrikeAI,CyberStrikeAI,1.7.24,Skyvoro Inc,AS35876,US,Dallas,,favicon
+23.254.174.175,8080,2026-11-18,2026-12-12,2026-11-15T08:18:52.061046,CyberStrikeAI,CyberStrikeAI,1.7.24,HostPapa,AS36352,US,Boca Raton,,favicon
+23.254.212.183,8556,2026-12-08,2026-12-12,2026-12-07T07:50:14.545712,CyberStrikeAI,CyberStrikeAI,1.7.17,RackNerd LLC,AS36352,US,Boca Raton,,favicon
+27.102.129.166,8080,2026-11-20,2026-12-12,2026-11-19T11:23:01.077570,CyberStrikeAI,CyberStrikeAI,1.7.24,DAOU TECHNOLOGY,AS45996,KR,Seoul,,favicon
+27.124.40.130,80,2026-12-10,2026-12-12,2026-12-09T17:14:22.521701,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+27.124.40.133,80,2026-12-07,2026-12-12,2026-12-06T07:33:04.613637,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+27.124.40.135,80,2026-12-07,2026-12-12,2026-12-06T03:35:26.304892,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+27.124.40.135,8080,2026-12-09,2026-12-12,2026-12-08T07:30:55.235793,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+27.124.45.155,443,2026-12-01,2026-12-12,2026-11-30T16:16:11.558287,CyberStrikeAI,CyberStrikeAI,1.8.1,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,kosrtb.shop,favicon
+27.124.45.155,2083,2026-12-11,2026-12-12,2026-12-11T13:35:19.630417,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,"www.riku88.cfd,riku88.cfd",favicon
+27.124.45.166,443,2026-12-01,2026-12-12,2026-12-11T12:13:56.163309,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,btciuls.icu,favicon
+27.124.45.166,2083,2026-12-11,2026-12-12,2026-12-10T06:25:00.136113,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,"www.riku88.cfd,riku88.cfd",favicon
+27.124.45.166,8443,2026-12-10,2026-12-12,2026-12-09T23:00:36.199614,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,"www.riku88.cfd,riku88.cfd",favicon
+27.124.45.169,443,2026-12-10,2026-12-12,2026-12-10T03:47:59.559836,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,btciuls.icu,favicon
+27.124.45.170,443,2026-12-07,2026-12-12,2026-12-11T22:37:25.424535,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,btciuls.icu,favicon
+27.124.45.177,443,2026-12-10,2026-12-12,2026-12-10T05:50:39.007236,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,btciuls.icu,favicon
+27.124.45.177,2083,2026-12-11,2026-12-12,2026-12-10T22:11:40.749104,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,"www.riku88.cfd,riku88.cfd",favicon
+38.14.199.69,8080,2026-11-20,2026-12-12,2026-11-24T21:09:20.050399,CyberStrikeAI,CyberStrikeAI,1.7.24,PEG TECH INC,AS402169,US,San Jose,,favicon
+38.22.234.200,8081,2026-11-18,2026-12-12,2026-11-16T20:28:45.119585,CyberStrikeAI,CyberStrikeAI,1.7.17,"Cogent Communications, LLC",AS979,US,Los Angeles,,favicon
+38.54.88.188,9876,2026-11-18,2026-12-12,2026-11-23T23:07:40.886347,CyberStrikeAI,CyberStrikeAI,1.7.17,Kaopu Cloud HK Limited,AS154177,JP,Tokyo,,favicon
+38.55.29.85,8080,2026-11-29,2026-12-12,2026-11-28T17:58:11.682782,CyberStrikeAI,CyberStrikeAI,1.7.24,KURUN CLOUD INC,AS8796,US,Los Angeles,,favicon
+38.55.192.244,443,2026-11-18,2026-12-12,2026-12-09T12:11:41.798749,CyberStrikeAI,CyberStrikeAI,1.7.24-src,PEG TECH INC,AS139659,HK,Tseung Kwan O,ylzztsub.win,favicon
+38.55.192.244,8080,2026-12-02,2026-12-12,2026-12-01T23:51:44.060506,CyberStrikeAI,CyberStrikeAI,1.7.24-src,PEG TECH INC,AS139659,HK,Tseung Kwan O,ylzztsub.win,favicon
+38.55.200.204,8080,2026-11-27,2026-12-12,2026-11-26T09:19:05.614547,CyberStrikeAI,CyberStrikeAI,1.7.17,PEG TECH INC,AS400619,CN,Shenzhen,,favicon
+38.55.215.36,443,2026-11-18,2026-12-12,2026-11-22T04:18:12.708523,CyberStrikeAI,CyberStrikeAI,1.7.24,PEG TECH INC,AS400619,CN,Shenzhen,,favicon
+38.55.215.63,443,2026-12-02,2026-12-12,2026-12-01T23:31:37.857114,CyberStrikeAI,CyberStrikeAI,,PEG TECH INC,AS400619,HK,Hong Kong,"nick666.pw,www.nick666.pw",favicon
+38.55.215.81,443,2026-11-27,2026-12-12,2026-11-27T13:12:43.167578,CyberStrikeAI,CyberStrikeAI,1.8.0,PEG TECH INC,AS400619,CN,Shenzhen,,favicon
+38.57.128.242,443,2026-11-26,2026-12-12,2026-12-01T02:04:06.816979,CyberStrikeAI,CyberStrikeAI,1.8.0,"Cogent Communications, LLC",AS22427,HK,Tseung Kwan O,a1.softdc.cn,favicon
+38.57.128.245,443,2026-11-30,2026-12-12,2026-11-30T01:17:40.833705,CyberStrikeAI,CyberStrikeAI,1.8.0,"Cogent Communications, LLC",AS22427,HK,Tseung Kwan O,a1.softdc.cn,favicon
+38.60.125.147,8080,2026-12-11,2026-12-12,2026-12-10T07:52:41.162622,CyberStrikeAI,CyberStrikeAI,,KURUN CLOUD INC,AS140869,US,Los Angeles,,favicon
+38.60.126.45,443,2026-11-19,2026-12-12,2026-11-25T13:52:46.625011,CyberStrikeAI,CyberStrikeAI,1.8.0,KURUN CLOUD INC,AS8796,US,Los Angeles,p.wispsalesinvoiceservices.com,favicon
+38.76.215.195,443,2026-11-29,2026-12-12,2026-12-05T12:52:37.151654,CyberStrikeAI,CyberStrikeAI,,"Cogent Communications, LLC",AS401701,IN,Greater Noida,cs.38.76.215.195.sslip.io,favicon
+38.207.177.71,8080,2026-11-18,2026-12-12,2026-11-15T11:00:04.422051,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cogent Communications, LLC",AS139659,HK,Harmony Garden,,favicon
+38.244.44.222,80,2026-11-18,2026-12-12,2026-11-28T04:51:00.135784,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cogent Communications, LLC",AS174,US,Los Angeles,,favicon
+39.107.65.205,8080,2026-12-10,2026-12-12,2026-12-11T00:22:55.653622,CyberStrikeAI,CyberStrikeAI,1.7.24,"Aliyun Computing Co., LTD",AS37963,CN,Beijing,,favicon
+42.194.173.101,8080,2026-11-28,2026-12-12,2026-12-11T18:17:14.484416,CyberStrikeAI,CyberStrikeAI,,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+43.106.86.94,9090,2026-12-02,2026-12-12,2026-12-03T03:46:42.026658,CyberStrikeAI,CyberStrikeAI,1.7.24,Alibaba Cloud (Singapore) Private Limited,AS45102,SG,Singapore,,favicon
+43.129.86.63,8080,2026-11-30,2026-12-12,2026-12-06T00:10:30.125113,CyberStrikeAI,CyberStrikeAI,,"Tencent Building, Kejizhongyi Avenue",AS132203,HK,Hong Kong,,favicon
+43.129.199.134,80,2026-11-18,2026-12-12,2026-11-21T19:43:41.955656,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent Building, Kejizhongyi Avenue",AS132203,HK,Hong Kong,,favicon
+43.129.199.134,8445,2026-11-18,2026-12-12,2026-11-14T21:04:05.238223,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent Building, Kejizhongyi Avenue",AS132203,HK,Hong Kong,"777g.online,www.777g.online",favicon
+43.136.124.246,443,2026-11-18,2026-12-12,2026-12-11T15:33:15.333788,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
+43.138.216.83,8080,2026-11-18,2026-12-12,2026-11-23T15:28:02.454591,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
+43.139.11.29,8080,2026-11-24,2026-12-12,2026-11-28T19:05:26.120022,CyberStrikeAI,CyberStrikeAI,1.6.33,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
+43.142.253.180,8080,2026-11-27,2026-12-12,2026-11-26T08:19:53.766290,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Shanghai,,favicon
+43.143.42.72,8858,2026-11-24,2026-12-12,2026-11-23T15:11:09.535852,CyberStrikeAI,CyberStrikeAI,1.8.1,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Shanghai,,favicon
+43.143.54.208,8080,2026-12-07,2026-12-12,2026-12-06T12:17:53.606485,CyberStrikeAI,CyberStrikeAI,,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Shanghai,,favicon
+43.143.74.172,8080,2026-11-18,2026-12-12,2026-12-04T04:01:43.164897,CyberStrikeAI,CyberStrikeAI,1.7.9,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Shanghai,,favicon
+43.153.201.251,8080,2026-12-08,2026-12-12,2026-12-11T12:21:14.242934,CyberStrikeAI,CyberStrikeAI,,"Tencent Building, Kejizhongyi Avenue",AS132203,SG,Singapore,,favicon
+43.156.186.213,8089,2026-11-18,2026-12-12,2026-11-29T12:51:55.071221,CyberStrikeAI,CyberStrikeAI,1.7.18,"Tencent Building, Kejizhongyi Avenue",AS132203,SG,Singapore,,favicon
+43.163.226.91,8080,2026-11-21,2026-12-12,2026-11-28T13:31:47.067558,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent Building, Kejizhongyi Avenue",AS132203,JP,Tokyo,,favicon
+43.166.239.166,8899,2026-11-18,2026-12-12,2026-12-10T11:33:49.859049,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Building, Kejizhongyi Avenue",AS132203,US,Ashburn,,favicon
+43.225.57.251,8080,2026-12-11,2026-12-12,2026-12-11T00:20:42.862994,CyberStrikeAI,CyberStrikeAI,1.7.24,EDGE CLOUD NETWORK TECHNOLOGY PTE LTD,AS62468,HK,Tseung Kwan O,,favicon
+43.251.116.98,8080,2026-11-22,2026-12-12,2026-11-21T07:28:55.885071,CyberStrikeAI,CyberStrikeAI,1.7.24,Dragon Network Int'l Co. Ltd,AS62468,US,Greenville,,favicon
+45.78.66.176,8080,2026-12-10,2026-12-12,2026-12-09T19:41:19.392474,CyberStrikeAI,CyberStrikeAI,,Cluster Logic Inc,AS25820,US,Los Angeles,45.78.66.176.16clouds.com,favicon
+45.85.76.88,8080,2026-11-21,2026-12-12,2026-11-30T12:06:17.430444,CyberStrikeAI,CyberStrikeAI,1.7.20,Sleep is A Big Boss,AS55933,HK,Tseung Kwan O,,favicon
+45.87.53.6,8080,2026-11-19,2026-12-12,2026-12-05T07:55:33.832155,CyberStrikeAI,CyberStrikeAI,1.7.24,STAR FAX GROUP PTE LTD,AS142637,SG,Singapore,,favicon
+45.125.32.79,8080,2026-11-18,2026-12-12,2026-12-10T13:38:14.160869,社内セキュリティ統合ポータル,CyberStrikeAI,1.7.17,Cloudie Limited,AS24544,HK,Tseung Kwan O,spk.laws.ms,favicon
 45.128.220.137,8001,2026-11-22,2026-12-11,2026-12-10T12:57:39.508114,CyberStrikeAI,CyberStrikeAI,1.7.22,Greencloud LLC,AS9312,HK,Tseung Kwan O,,favicon
-45.152.65.210,8080,2026-11-18,2026-12-11,2026-11-15T19:09:29.885876,CyberStrikeAI,CyberStrikeAI,1.7.22,XNNET LIMITED,AS139659,HK,Tseung Kwan O,,favicon
-45.192.109.51,8083,2026-11-18,2026-12-11,2026-12-04T10:36:47.580673,CyberStrikeAI,CyberStrikeAI,1.7.19,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
-45.192.110.116,8080,2026-11-21,2026-12-11,2026-11-30T12:37:39.577855,CyberStrikeAI,CyberStrikeAI,1.8.0,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
-45.192.212.85,8080,2026-11-18,2026-12-11,2026-11-17T15:49:54.890668,CyberStrikeAI,CyberStrikeAI,1.7.15,Antbox Networks Limited,AS138995,HK,Hong Kong,,favicon
-45.192.214.38,80,2026-12-05,2026-12-11,2026-12-04T13:59:29.235061,CyberStrikeAI,CyberStrikeAI,1.7.24,Antbox Networks Limited,AS138995,HK,Hong Kong,,favicon
-45.204.71.48,8080,2026-11-18,2026-12-11,2026-11-14T06:46:48.680846,CyberStrikeAI,CyberStrikeAI,1.7.24,Zillion Network Inc.,AS54801,US,San Jose,,favicon
-45.204.71.85,8080,2026-11-18,2026-12-11,2026-11-23T16:10:06.816450,CyberStrikeAI,CyberStrikeAI,1.7.24,Zillion Network Inc.,AS54801,US,San Jose,,favicon
-45.205.6.178,8081,2026-11-20,2026-12-11,2026-11-20T00:36:30.570565,CyberStrikeAI,CyberStrikeAI,2.5,FD-298-8796 - FASTNET DATA INC,AS8796,ZA,Cape Town,,favicon
-45.207.196.58,8080,2026-11-29,2026-12-11,2026-12-09T03:30:01.586814,CyberStrikeAI,CyberStrikeAI,1.7.24,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
-45.207.196.67,8080,2026-12-03,2026-12-11,2026-12-02T10:19:02.781835,CyberStrikeAI,CyberStrikeAI,1.7.24,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
+45.152.65.210,8080,2026-11-18,2026-12-12,2026-11-15T19:09:29.885876,CyberStrikeAI,CyberStrikeAI,1.7.22,XNNET LIMITED,AS139659,HK,Tseung Kwan O,,favicon
+45.192.109.51,8083,2026-11-18,2026-12-12,2026-12-04T10:36:47.580673,CyberStrikeAI,CyberStrikeAI,1.7.19,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
+45.192.110.116,8080,2026-11-21,2026-12-12,2026-11-30T12:37:39.577855,CyberStrikeAI,CyberStrikeAI,1.8.0,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
+45.192.212.85,8080,2026-11-18,2026-12-12,2026-11-17T15:49:54.890668,CyberStrikeAI,CyberStrikeAI,1.7.15,Antbox Networks Limited,AS138995,HK,Hong Kong,,favicon
+45.192.214.38,80,2026-12-05,2026-12-12,2026-12-04T13:59:29.235061,CyberStrikeAI,CyberStrikeAI,1.7.24,Antbox Networks Limited,AS138995,HK,Hong Kong,,favicon
+45.204.71.48,8080,2026-11-18,2026-12-12,2026-11-14T06:46:48.680846,CyberStrikeAI,CyberStrikeAI,1.7.24,Zillion Network Inc.,AS54801,US,San Jose,,favicon
+45.204.71.85,8080,2026-11-18,2026-12-12,2026-11-23T16:10:06.816450,CyberStrikeAI,CyberStrikeAI,1.7.24,Zillion Network Inc.,AS54801,US,San Jose,,favicon
+45.205.6.178,8081,2026-11-20,2026-12-12,2026-11-20T00:36:30.570565,CyberStrikeAI,CyberStrikeAI,2.5,FD-298-8796 - FASTNET DATA INC,AS8796,ZA,Cape Town,,favicon
+45.207.196.58,8080,2026-11-29,2026-12-12,2026-12-09T03:30:01.586814,CyberStrikeAI,CyberStrikeAI,1.7.24,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
+45.207.196.67,8080,2026-12-03,2026-12-12,2026-12-02T10:19:02.781835,CyberStrikeAI,CyberStrikeAI,1.7.24,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
 45.207.215.236,8080,2026-11-18,2026-12-11,2026-11-11T18:18:41.174291,CyberStrikeAI,CyberStrikeAI,1.7.18,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
-45.207.226.234,443,2026-11-18,2026-12-11,2026-11-17T21:28:15.421896,CyberStrikeAI,CyberStrikeAI,1.7.24,Zillion Network Inc.,AS54801,US,Los Angeles,,favicon
-45.227.255.145,8085,2026-11-18,2026-12-11,2026-11-27T03:10:13.345611,CyberStrikeAI,CyberStrikeAI,1.7.23,Okpay Investment Company,AS43350,NL,Roosendaal,,favicon
-45.227.255.145,9090,2026-11-25,2026-12-11,2026-11-27T01:40:58.390401,CyberStrikeAI,CyberStrikeAI,1.7.20,Okpay Investment Company,AS43350,NL,Roosendaal,,favicon
-47.117.89.31,80,2026-11-18,2026-12-11,2026-12-10T05:57:50.857432,CyberStrikeAI,CyberStrikeAI,1.7.24,"Aliyun Computing Co., LTD",AS37963,CN,Shanghai,,favicon
-47.118.49.78,8080,2026-11-30,2026-12-11,2026-11-29T04:35:39.417818,CyberStrikeAI,CyberStrikeAI,1.7.24,"Aliyun Computing Co., LTD",AS37963,CN,Hangzhou,,favicon
-47.238.211.78,8080,2026-12-10,2026-12-11,2026-12-09T18:17:18.900098,CyberStrikeAI,CyberStrikeAI,1.7.24,Alibaba Cloud LLC,AS45102,HK,Hong Kong,,favicon
-47.254.78.110,8081,2026-11-18,2026-12-10,2026-12-02T16:41:52.204759,CyberStrikeAI,CyberStrikeAI,1.7.24,Alibaba Cloud LLC,AS45102,US,Santa Clara,,favicon
-49.233.71.237,8080,2026-11-29,2026-12-11,2026-11-28T20:22:08.161844,安全作业平台,CyberStrikeAI,1.7.16,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Beijing,,favicon
-49.234.149.226,8080,2026-11-18,2026-12-11,2026-11-29T21:29:39.263465,CyberStrikeAI,CyberStrikeAI,1.7.18,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-50.114.113.134,8080,2026-12-02,2026-12-10,2026-12-01T15:26:04.780887,CyberStrikeAI,CyberStrikeAI,1.8.0,Evoxt,AS149440,US,Santa Clara,50-114-113-134.ip.evoxt.io,favicon
-52.128.244.214,8080,2026-12-04,2026-12-11,2026-12-10T13:54:32.443236,CyberStrikeAI,CyberStrikeAI,1.8.0,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
-61.75.17.140,8080,2026-11-30,2026-12-11,2026-11-29T20:37:27.635977,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
-64.81.30.101,8080,2026-11-18,2026-12-11,2026-11-15T04:01:18.183724,CyberStrikeAI,CyberStrikeAI,1.7.24,NetLab Global,AS979,US,San Francisco,dsl081-030-101.sfo1.dsl.speakeasy.net,favicon
-64.83.11.130,8800,2026-11-18,2026-12-11,2026-11-13T16:24:14.352130,CyberStrikeAI,CyberStrikeAI,1.7.24,NetLab Global - NA,AS979,US,Little Rock,,favicon
-66.154.100.184,8080,2026-12-09,2026-12-11,2026-12-11T00:23:06.310452,CyberStrikeAI,CyberStrikeAI,,ASSERTIVENET,AS7393,US,Wardensville,66.154.100.184.static.quadranet.com,favicon
+45.207.226.234,443,2026-11-18,2026-12-12,2026-11-17T21:28:15.421896,CyberStrikeAI,CyberStrikeAI,1.7.24,Zillion Network Inc.,AS54801,US,Los Angeles,,favicon
+45.227.255.145,8085,2026-11-18,2026-12-12,2026-11-27T03:10:13.345611,CyberStrikeAI,CyberStrikeAI,1.7.23,Okpay Investment Company,AS43350,NL,Roosendaal,,favicon
+45.227.255.145,9090,2026-11-25,2026-12-12,2026-11-27T01:40:58.390401,CyberStrikeAI,CyberStrikeAI,1.7.20,Okpay Investment Company,AS43350,NL,Roosendaal,,favicon
+47.117.89.31,80,2026-11-18,2026-12-12,2026-12-11T17:00:53.652791,CyberStrikeAI,CyberStrikeAI,1.7.24,"Aliyun Computing Co., LTD",AS37963,CN,Shanghai,,favicon
+47.118.49.78,8080,2026-11-30,2026-12-12,2026-11-29T04:35:39.417818,CyberStrikeAI,CyberStrikeAI,1.7.24,"Aliyun Computing Co., LTD",AS37963,CN,Hangzhou,,favicon
+47.238.211.78,8080,2026-12-10,2026-12-12,2026-12-09T18:17:18.900098,CyberStrikeAI,CyberStrikeAI,1.7.24,Alibaba Cloud LLC,AS45102,HK,Hong Kong,,favicon
+49.233.71.237,8080,2026-11-29,2026-12-12,2026-11-28T20:22:08.161844,安全作业平台,CyberStrikeAI,1.7.16,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Beijing,,favicon
+49.234.149.226,8080,2026-11-18,2026-12-12,2026-11-29T21:29:39.263465,CyberStrikeAI,CyberStrikeAI,1.7.18,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+52.128.244.214,8080,2026-12-04,2026-12-12,2026-12-10T13:54:32.443236,CyberStrikeAI,CyberStrikeAI,1.8.0,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
+61.75.17.140,8080,2026-11-30,2026-12-12,2026-11-29T20:37:27.635977,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
+64.81.30.101,8080,2026-11-18,2026-12-12,2026-11-15T04:01:18.183724,CyberStrikeAI,CyberStrikeAI,1.7.24,NetLab Global,AS979,US,San Francisco,dsl081-030-101.sfo1.dsl.speakeasy.net,favicon
+64.83.11.130,8800,2026-11-18,2026-12-12,2026-11-13T16:24:14.352130,CyberStrikeAI,CyberStrikeAI,1.7.24,NetLab Global - NA,AS979,US,Little Rock,,favicon
+66.154.100.184,8080,2026-12-09,2026-12-12,2026-12-11T20:19:23.603078,CyberStrikeAI,CyberStrikeAI,,ASSERTIVENET,AS7393,US,Wardensville,66.154.100.184.static.quadranet.com,favicon
 68.64.178.21,8080,2026-11-18,2026-12-11,2026-11-11T08:41:15.180931,CyberStrikeAI,CyberStrikeAI,1.7.20,"PacketExchange, Inc",AS139659,HK,Hong Kong,,favicon
-68.64.180.15,8089,2026-11-18,2026-12-11,2026-12-08T17:25:02.820420,CyberStrikeAI,CyberStrikeAI,,"PacketExchange, Inc",AS139659,HK,Hong Kong,,favicon
-68.64.182.173,443,2026-11-18,2026-12-11,2026-12-09T21:36:44.267409,CyberStrikeAI,CyberStrikeAI,1.7.20,"PacketExchange, Inc",AS139659,HK,Hong Kong,,favicon
-69.165.74.114,8080,2026-11-29,2026-12-11,2026-11-28T20:20:48.390606,CyberStrikeAI,CyberStrikeAI,1.7.20,VpsQuan L.L.C.,AS62468,RU,Moscow,,favicon
-81.70.164.167,8080,2026-11-27,2026-12-11,2026-12-07T04:11:25.920556,CyberStrikeAI,CyberStrikeAI,1.7.14,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
-82.29.71.160,8443,2026-11-18,2026-12-11,2026-11-18T00:28:08.210540,CyberStrikeAI,CyberStrikeAI,1.8.0,Hosteons Pte. Ltd.,AS142036,US,El Segundo,vps14859650.hosteons.net,favicon
-82.156.73.177,8080,2026-11-19,2026-12-11,2026-11-25T12:42:43.063856,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
-82.156.154.10,8080,2026-11-18,2026-12-11,2026-12-10T01:44:46.259050,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
-82.156.224.184,8443,2026-11-18,2026-12-11,2026-11-23T07:33:34.781515,CyberStrikeAI,CyberStrikeAI,1.8.1,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
-82.157.157.54,8080,2026-11-18,2026-12-11,2026-12-09T14:24:27.972962,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
-84.32.54.28,8080,2026-11-18,2026-12-11,2026-11-25T18:28:44.656293,CyberStrikeAI,CyberStrikeAI,1.7.23,Company 64d34573Gz9YjyWz,AS204770,US,Wardensville,ip-84-32-54-28.009.ptr.cherryservers.net,favicon
-84.247.137.21,8081,2026-11-18,2026-12-11,2026-11-16T22:35:53.064021,CyberStrikeAI,CyberStrikeAI,1.7.24,Contabo GmbH,AS51167,DE,Düsseldorf,vmi3081305.contaboserver.net,favicon
-85.137.59.67,8168,2026-12-07,2026-12-11,2026-12-06T21:41:36.337408,CyberStrikeAI,CyberStrikeAI,1.8.0,Sollutium-NL SOLLUTIUM EU Sp z.o.o.,AS43641,ES,Jerez de la Frontera,p634gb.info,favicon
-85.137.59.70,8168,2026-12-02,2026-12-11,2026-12-01T12:21:10.704809,CyberStrikeAI,CyberStrikeAI,1.8.0,Sollutium-NL SOLLUTIUM EU Sp z.o.o.,AS43641,ES,Jerez de la Frontera,mau1zk.info,favicon
-85.189.58.26,443,2026-11-18,2026-12-11,2026-12-06T03:27:25.686034,CyberStrikeAI,CyberStrikeAI,1.7.18,LucidaCloud Limited,AS139659,GB,Chester,85-189-58-26.fwcs.managedbroadband.co.uk,favicon
-85.208.213.244,443,2026-11-29,2026-12-11,2026-11-29T00:26:10.790843,CyberStrikeAI,CyberStrikeAI,1.8.0,Navox communications,AS210528,JP,Tokyo,,favicon
-91.184.250.32,8080,2026-11-21,2026-12-11,2026-11-20T03:51:04.254078,CyberStrikeAI,CyberStrikeAI,1.7.24,EE SmartApe OU,AS62212,CZ,Veselí nad Moravou,s1637342.smartape-vps.com,favicon
-91.224.92.4,443,2026-12-10,2026-12-11,2026-12-09T19:02:40.036110,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-4.serveroffer.net",favicon
-91.224.92.7,443,2026-12-10,2026-12-11,2026-12-09T03:10:02.081268,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-7.serveroffer.net,a2.cyberstrikeai.cn",favicon
-91.224.92.23,443,2026-12-10,2026-12-11,2026-12-09T16:17:21.198249,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-23.serveroffer.net,a2.cyberstrikeai.cn",favicon
-91.224.92.24,443,2026-12-10,2026-12-11,2026-12-09T17:28:27.406321,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-24.serveroffer.net",favicon
-91.224.92.50,443,2026-12-10,2026-12-11,2026-12-09T16:01:55.302870,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,server-ue.draatman.net",favicon
-91.224.92.59,443,2026-12-10,2026-12-11,2026-12-09T18:14:38.031843,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-59.serveroffer.net",favicon
-91.224.92.60,443,2026-12-10,2026-12-11,2026-12-09T15:25:49.827841,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-60.serveroffer.net",favicon
-91.224.92.65,443,2026-12-09,2026-12-11,2026-12-08T22:07:36.906027,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-65.serveroffer.net",favicon
-91.224.92.67,443,2026-12-10,2026-12-11,2026-12-09T14:17:30.672053,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-67.serveroffer.net,a2.cyberstrikeai.cn",favicon
-91.224.92.77,443,2026-12-10,2026-12-11,2026-12-09T18:50:53.098329,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-77.serveroffer.net",favicon
-91.224.92.82,8080,2026-11-18,2026-12-11,2026-12-11T00:20:52.623234,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,,favicon
-91.224.92.84,9443,2026-11-18,2026-12-11,2026-11-25T02:15:45.510291,CyberStrikeAI,CyberStrikeAI,1.7.19,UAB Host Baltic,AS209605,LT,Kaunas,srv-91-224-92-84.serveroffer.net,favicon
-91.224.92.85,443,2026-12-10,2026-12-11,2026-12-09T22:59:47.925140,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,jeanine-pythons.fosterheap.com",favicon
-91.224.92.125,443,2026-12-06,2026-12-11,2026-12-09T20:46:12.663409,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a3.cyberstrikeai.cn,srv-91-224-92-125.serveroffer.net",favicon
-91.224.92.128,443,2026-12-09,2026-12-11,2026-12-09T19:40:15.640917,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-128.serveroffer.net",favicon
-91.224.92.148,443,2026-12-10,2026-12-11,2026-12-09T17:27:50.895315,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-148.serveroffer.net,a2.cyberstrikeai.cn",favicon
-91.224.92.159,443,2026-12-10,2026-12-11,2026-12-09T06:30:09.215706,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-159.serveroffer.net",favicon
-91.224.92.167,443,2026-12-09,2026-12-11,2026-12-09T11:53:31.247470,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-167.serveroffer.net",favicon
-91.224.92.169,443,2026-12-10,2026-12-11,2026-12-09T12:10:32.257312,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-169.serveroffer.net",favicon
-91.224.92.177,443,2026-12-10,2026-12-11,2026-12-09T15:34:44.329210,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-177.serveroffer.net",favicon
-91.224.92.180,443,2026-12-10,2026-12-11,2026-12-09T09:19:33.774560,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-180.serveroffer.net",favicon
-91.224.92.193,443,2026-12-10,2026-12-11,2026-12-09T18:13:16.380220,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-193.serveroffer.net,a2.cyberstrikeai.cn",favicon
-91.224.92.194,443,2026-12-10,2026-12-11,2026-12-09T12:38:06.569211,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-194.serveroffer.net",favicon
-91.224.92.198,443,2026-12-10,2026-12-11,2026-12-09T03:30:32.488300,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-198.serveroffer.net",favicon
-91.224.92.199,443,2026-12-09,2026-12-11,2026-12-09T10:23:46.232379,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-199.serveroffer.net",favicon
-91.224.92.200,443,2026-12-10,2026-12-11,2026-12-09T16:38:41.386032,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-200.serveroffer.net",favicon
-91.224.92.208,443,2026-12-09,2026-12-11,2026-12-09T01:54:39.127785,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-208.serveroffer.net",favicon
-91.224.92.209,443,2026-12-10,2026-12-11,2026-12-09T16:00:14.345324,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-209.serveroffer.net",favicon
-91.224.92.211,443,2026-12-10,2026-12-11,2026-12-09T19:32:14.394708,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-211.serveroffer.net,a2.cyberstrikeai.cn",favicon
-91.224.92.214,443,2026-12-09,2026-12-11,2026-12-09T01:57:33.977627,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-214.serveroffer.net",favicon
-91.224.92.223,443,2026-12-10,2026-12-11,2026-12-09T22:28:12.795462,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-223.serveroffer.net",favicon
-91.224.92.235,443,2026-12-10,2026-12-11,2026-12-09T22:00:56.914815,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-235.serveroffer.net",favicon
-91.224.92.236,443,2026-12-10,2026-12-11,2026-12-09T11:24:57.204335,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-236.serveroffer.net",favicon
-91.224.92.241,443,2026-12-10,2026-12-11,2026-12-09T05:41:29.466273,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-241.serveroffer.net",favicon
-91.224.92.242,443,2026-12-10,2026-12-11,2026-12-09T16:34:47.832562,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-242.serveroffer.net,a2.cyberstrikeai.cn",favicon
-91.224.92.243,443,2026-12-10,2026-12-11,2026-12-09T12:58:17.593957,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-243.serveroffer.net,a2.cyberstrikeai.cn",favicon
-91.224.92.244,443,2026-12-10,2026-12-11,2026-12-09T04:13:38.422856,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-244.serveroffer.net",favicon
-91.224.92.245,443,2026-12-10,2026-12-11,2026-12-09T18:12:35.135183,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-245.serveroffer.net",favicon
-91.224.92.246,443,2026-12-10,2026-12-11,2026-12-09T21:46:29.059932,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-246.serveroffer.net",favicon
-91.224.92.247,443,2026-12-10,2026-12-11,2026-12-09T19:17:53.021387,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-247.serveroffer.net",favicon
+68.64.180.15,8089,2026-11-18,2026-12-12,2026-12-11T04:39:11.652494,CyberStrikeAI,CyberStrikeAI,,"PacketExchange, Inc",AS139659,HK,Hong Kong,,favicon
+68.64.182.173,443,2026-11-18,2026-12-12,2026-12-09T21:36:44.267409,CyberStrikeAI,CyberStrikeAI,1.7.20,"PacketExchange, Inc",AS139659,HK,Hong Kong,,favicon
+69.165.74.114,8080,2026-11-29,2026-12-12,2026-11-28T20:20:48.390606,CyberStrikeAI,CyberStrikeAI,1.7.20,VpsQuan L.L.C.,AS62468,RU,Moscow,,favicon
+81.70.164.167,8080,2026-11-27,2026-12-12,2026-12-11T11:20:47.700058,CyberStrikeAI,CyberStrikeAI,1.7.14,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
+82.29.71.160,8443,2026-11-18,2026-12-12,2026-11-18T00:28:08.210540,CyberStrikeAI,CyberStrikeAI,1.8.0,Hosteons Pte. Ltd.,AS142036,US,El Segundo,vps14859650.hosteons.net,favicon
+82.156.73.177,8080,2026-11-19,2026-12-12,2026-11-25T12:42:43.063856,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
+82.156.154.10,8080,2026-11-18,2026-12-12,2026-12-11T18:07:56.477315,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
+82.156.224.184,8443,2026-11-18,2026-12-12,2026-11-23T07:33:34.781515,CyberStrikeAI,CyberStrikeAI,1.8.1,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
+82.157.157.54,8080,2026-11-18,2026-12-12,2026-12-09T14:24:27.972962,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
+82.158.91.19,8080,2026-12-12,2026-12-12,2026-12-11T18:10:06.592907,CyberStrikeAI,CyberStrikeAI,1.8.0,Skyvoro Inc,AS402506,ES,Fuenlabrada,,favicon
+84.32.54.28,8080,2026-11-18,2026-12-12,2026-11-25T18:28:44.656293,CyberStrikeAI,CyberStrikeAI,1.7.23,Company 64d34573Gz9YjyWz,AS204770,US,Wardensville,ip-84-32-54-28.009.ptr.cherryservers.net,favicon
+84.247.137.21,8081,2026-11-18,2026-12-12,2026-11-16T22:35:53.064021,CyberStrikeAI,CyberStrikeAI,1.7.24,Contabo GmbH,AS51167,DE,Düsseldorf,vmi3081305.contaboserver.net,favicon
+85.137.59.67,8168,2026-12-07,2026-12-12,2026-12-06T21:41:36.337408,CyberStrikeAI,CyberStrikeAI,1.8.0,Sollutium-NL SOLLUTIUM EU Sp z.o.o.,AS43641,ES,Jerez de la Frontera,p634gb.info,favicon
+85.137.59.70,8168,2026-12-02,2026-12-12,2026-12-01T12:21:10.704809,CyberStrikeAI,CyberStrikeAI,1.8.0,Sollutium-NL SOLLUTIUM EU Sp z.o.o.,AS43641,ES,Jerez de la Frontera,mau1zk.info,favicon
+85.189.58.26,443,2026-11-18,2026-12-12,2026-12-06T03:27:25.686034,CyberStrikeAI,CyberStrikeAI,1.7.18,LucidaCloud Limited,AS139659,GB,Chester,85-189-58-26.fwcs.managedbroadband.co.uk,favicon
+85.208.213.244,443,2026-11-29,2026-12-12,2026-11-29T00:26:10.790843,CyberStrikeAI,CyberStrikeAI,1.8.0,Navox communications,AS210528,JP,Tokyo,,favicon
+91.184.250.32,8080,2026-11-21,2026-12-12,2026-11-20T03:51:04.254078,CyberStrikeAI,CyberStrikeAI,1.7.24,EE SmartApe OU,AS62212,CZ,Veselí nad Moravou,s1637342.smartape-vps.com,favicon
+91.224.92.4,443,2026-12-10,2026-12-12,2026-12-09T19:02:40.036110,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-4.serveroffer.net",favicon
+91.224.92.7,443,2026-12-10,2026-12-12,2026-12-09T03:10:02.081268,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-7.serveroffer.net,a2.cyberstrikeai.cn",favicon
+91.224.92.23,443,2026-12-10,2026-12-12,2026-12-09T16:17:21.198249,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-23.serveroffer.net,a2.cyberstrikeai.cn",favicon
+91.224.92.24,443,2026-12-10,2026-12-12,2026-12-09T17:28:27.406321,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-24.serveroffer.net",favicon
+91.224.92.50,443,2026-12-10,2026-12-12,2026-12-09T16:01:55.302870,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,server-ue.draatman.net",favicon
+91.224.92.59,443,2026-12-10,2026-12-12,2026-12-09T18:14:38.031843,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-59.serveroffer.net",favicon
+91.224.92.60,443,2026-12-10,2026-12-12,2026-12-09T15:25:49.827841,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-60.serveroffer.net",favicon
+91.224.92.65,443,2026-12-09,2026-12-12,2026-12-08T22:07:36.906027,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-65.serveroffer.net",favicon
+91.224.92.67,443,2026-12-10,2026-12-12,2026-12-09T14:17:30.672053,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-67.serveroffer.net,a2.cyberstrikeai.cn",favicon
+91.224.92.77,443,2026-12-10,2026-12-12,2026-12-09T18:50:53.098329,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-77.serveroffer.net",favicon
+91.224.92.82,8080,2026-11-18,2026-12-12,2026-12-11T18:15:57.923766,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,,favicon
+91.224.92.84,9443,2026-11-18,2026-12-12,2026-11-25T02:15:45.510291,CyberStrikeAI,CyberStrikeAI,1.7.19,UAB Host Baltic,AS209605,LT,Kaunas,srv-91-224-92-84.serveroffer.net,favicon
+91.224.92.85,443,2026-12-10,2026-12-12,2026-12-09T22:59:47.925140,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,jeanine-pythons.fosterheap.com",favicon
+91.224.92.125,443,2026-12-06,2026-12-12,2026-12-09T20:46:12.663409,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a3.cyberstrikeai.cn,srv-91-224-92-125.serveroffer.net",favicon
+91.224.92.128,443,2026-12-09,2026-12-12,2026-12-09T19:40:15.640917,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-128.serveroffer.net",favicon
+91.224.92.148,443,2026-12-10,2026-12-12,2026-12-09T17:27:50.895315,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-148.serveroffer.net,a2.cyberstrikeai.cn",favicon
+91.224.92.156,443,2026-12-12,2026-12-12,2026-12-11T12:06:13.370491,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-156.serveroffer.net,a2.cyberstrikeai.cn",favicon
+91.224.92.159,443,2026-12-10,2026-12-12,2026-12-09T06:30:09.215706,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-159.serveroffer.net",favicon
+91.224.92.167,443,2026-12-09,2026-12-12,2026-12-09T11:53:31.247470,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-167.serveroffer.net",favicon
+91.224.92.169,443,2026-12-10,2026-12-12,2026-12-09T12:10:32.257312,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-169.serveroffer.net",favicon
+91.224.92.177,443,2026-12-10,2026-12-12,2026-12-09T15:34:44.329210,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-177.serveroffer.net",favicon
+91.224.92.180,443,2026-12-10,2026-12-12,2026-12-09T09:19:33.774560,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-180.serveroffer.net",favicon
+91.224.92.193,443,2026-12-10,2026-12-12,2026-12-09T18:13:16.380220,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-193.serveroffer.net,a2.cyberstrikeai.cn",favicon
+91.224.92.194,443,2026-12-10,2026-12-12,2026-12-09T12:38:06.569211,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-194.serveroffer.net",favicon
+91.224.92.198,443,2026-12-10,2026-12-12,2026-12-09T03:30:32.488300,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-198.serveroffer.net",favicon
+91.224.92.199,443,2026-12-09,2026-12-12,2026-12-09T10:23:46.232379,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-199.serveroffer.net",favicon
+91.224.92.200,443,2026-12-10,2026-12-12,2026-12-09T16:38:41.386032,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-200.serveroffer.net",favicon
+91.224.92.208,443,2026-12-09,2026-12-12,2026-12-09T01:54:39.127785,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-208.serveroffer.net",favicon
+91.224.92.209,443,2026-12-10,2026-12-12,2026-12-09T16:00:14.345324,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-209.serveroffer.net",favicon
+91.224.92.211,443,2026-12-10,2026-12-12,2026-12-09T19:32:14.394708,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-211.serveroffer.net,a2.cyberstrikeai.cn",favicon
+91.224.92.214,443,2026-12-09,2026-12-12,2026-12-09T01:57:33.977627,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-214.serveroffer.net",favicon
+91.224.92.223,443,2026-12-10,2026-12-12,2026-12-09T22:28:12.795462,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-223.serveroffer.net",favicon
+91.224.92.235,443,2026-12-10,2026-12-12,2026-12-09T22:00:56.914815,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-235.serveroffer.net",favicon
+91.224.92.236,443,2026-12-10,2026-12-12,2026-12-09T11:24:57.204335,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-236.serveroffer.net",favicon
+91.224.92.241,443,2026-12-10,2026-12-12,2026-12-09T05:41:29.466273,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-241.serveroffer.net",favicon
+91.224.92.242,443,2026-12-10,2026-12-12,2026-12-09T16:34:47.832562,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-242.serveroffer.net,a2.cyberstrikeai.cn",favicon
+91.224.92.243,443,2026-12-10,2026-12-12,2026-12-09T12:58:17.593957,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"srv-91-224-92-243.serveroffer.net,a2.cyberstrikeai.cn",favicon
+91.224.92.244,443,2026-12-10,2026-12-12,2026-12-09T04:13:38.422856,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-244.serveroffer.net",favicon
+91.224.92.245,443,2026-12-10,2026-12-12,2026-12-09T18:12:35.135183,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-245.serveroffer.net",favicon
+91.224.92.246,443,2026-12-10,2026-12-12,2026-12-09T21:46:29.059932,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-246.serveroffer.net",favicon
+91.224.92.247,443,2026-12-10,2026-12-12,2026-12-09T19:17:53.021387,CyberStrikeAI,CyberStrikeAI,1.8.1,UAB Host Baltic,AS209605,LT,Kaunas,"a2.cyberstrikeai.cn,srv-91-224-92-247.serveroffer.net",favicon
 93.177.77.219,8080,2026-11-18,2026-12-11,2026-11-11T18:14:29.478561,CyberStrikeAI,CyberStrikeAI,1.7.24,Sakura network limited,AS55933,HK,Tseung Kwan O,,favicon
-94.191.74.235,8080,2026-11-18,2026-12-10,2026-11-10T14:28:44.177733,CyberStrikeAI,CyberStrikeAI,1.7.9,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Chongqing,,favicon
-94.191.76.54,8080,2026-11-18,2026-12-11,2026-11-17T17:00:53.069671,CyberStrikeAI,CyberStrikeAI,1.7.9,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Chongqing,,favicon
+94.191.76.54,8080,2026-11-18,2026-12-12,2026-11-17T17:00:53.069671,CyberStrikeAI,CyberStrikeAI,1.7.9,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Chongqing,,favicon
 95.182.91.144,8080,2026-12-05,2026-12-11,2026-12-04T03:40:34.499618,CyberStrikeAI,CyberStrikeAI,1.7.19,Cloud Software - FZCO,AS211273,RU,Stavropol’,,favicon
-98.142.241.240,8080,2026-11-18,2026-12-11,2026-11-12T14:45:36.723822,CyberStrikeAI,CyberStrikeAI,1.7.24,Velcom,AS979,US,Los Angeles,,favicon
-98.159.103.26,8089,2026-11-22,2026-12-11,2026-11-21T21:43:15.669057,CyberStrikeAI,CyberStrikeAI,1.8.0,IDC,AS63023,US,San Jose,static.98.159.103.26.hostname.com,favicon
-102.220.91.54,80,2026-12-03,2026-12-11,2026-12-10T05:20:50.978496,CyberStrikeAI,CyberStrikeAI,1.7.24,"For troubleshooting, please contact:support@001681.com",AS328543,HK,Tseung Kwan O,,favicon
-102.220.91.54,443,2026-12-01,2026-12-11,2026-12-01T02:45:46.351463,CyberStrikeAI,CyberStrikeAI,1.7.24,"For troubleshooting, please contact:support@001681.com",AS328543,HK,Tseung Kwan O,,favicon
-102.220.91.54,9443,2026-12-08,2026-12-11,2026-12-10T03:00:34.469125,CyberStrikeAI,CyberStrikeAI,1.7.24,"For troubleshooting, please contact:support@001681.com",AS328543,HK,Tseung Kwan O,,favicon
-103.1.224.18,8080,2026-12-04,2026-12-11,2026-12-03T23:46:08.005455,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Hong Kong,,favicon
-103.1.226.190,8080,2026-11-26,2026-12-11,2026-11-25T09:52:18.751403,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Hong Kong,,favicon
-103.1.226.194,8080,2026-12-08,2026-12-11,2026-12-07T05:51:14.522087,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Hong Kong,,favicon
-103.42.182.86,8080,2026-12-11,2026-12-11,2026-12-10T15:51:11.085129,CyberStrikeAI,CyberStrikeAI,1.7.24,HK UNITE TELECOMMUNICATIONS,AS62468,HK,Tseung Kwan O,,favicon
-103.45.66.64,8888,2026-12-06,2026-12-11,2026-12-10T11:40:38.884172,CyberStrikeAI,CyberStrikeAI,1.7.24,HONG KONG WAN SHOU NETWORK TECHNOLOGY LIMITED,AS152194,HK,Tseung Kwan O,,favicon
-103.112.172.18,8443,2026-11-26,2026-12-11,2026-11-25T15:33:04.937688,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS55933,HK,Tseung Kwan O,,favicon
-103.112.172.66,443,2026-12-05,2026-12-11,2026-12-09T18:25:14.271838,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.172.100,8080,2026-12-07,2026-12-11,2026-12-10T01:37:44.242570,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.172.111,9443,2026-11-26,2026-12-11,2026-12-07T15:42:56.278720,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.172.127,8080,2026-12-07,2026-12-11,2026-12-06T21:37:08.775851,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.172.151,8080,2026-12-07,2026-12-11,2026-12-06T22:40:46.423759,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+98.142.241.240,8080,2026-11-18,2026-12-12,2026-11-12T14:45:36.723822,CyberStrikeAI,CyberStrikeAI,1.7.24,Velcom,AS979,US,Los Angeles,,favicon
+98.159.103.26,8089,2026-11-22,2026-12-12,2026-11-21T21:43:15.669057,CyberStrikeAI,CyberStrikeAI,1.8.0,IDC,AS63023,US,San Jose,static.98.159.103.26.hostname.com,favicon
+102.220.91.54,80,2026-12-03,2026-12-12,2026-12-10T05:20:50.978496,CyberStrikeAI,CyberStrikeAI,1.7.24,"For troubleshooting, please contact:support@001681.com",AS328543,HK,Tseung Kwan O,,favicon
+102.220.91.54,443,2026-12-01,2026-12-12,2026-12-01T02:45:46.351463,CyberStrikeAI,CyberStrikeAI,1.7.24,"For troubleshooting, please contact:support@001681.com",AS328543,HK,Tseung Kwan O,,favicon
+102.220.91.54,9443,2026-12-08,2026-12-12,2026-12-10T03:00:34.469125,CyberStrikeAI,CyberStrikeAI,1.7.24,"For troubleshooting, please contact:support@001681.com",AS328543,HK,Tseung Kwan O,,favicon
+103.1.224.18,8080,2026-12-04,2026-12-12,2026-12-03T23:46:08.005455,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Hong Kong,,favicon
+103.1.226.190,8080,2026-11-26,2026-12-12,2026-11-25T09:52:18.751403,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Hong Kong,,favicon
+103.1.226.194,8080,2026-12-08,2026-12-12,2026-12-07T05:51:14.522087,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Hong Kong,,favicon
+103.42.182.86,8080,2026-12-11,2026-12-12,2026-12-10T15:51:11.085129,CyberStrikeAI,CyberStrikeAI,1.7.24,HK UNITE TELECOMMUNICATIONS,AS62468,HK,Tseung Kwan O,,favicon
+103.45.66.64,8888,2026-12-06,2026-12-12,2026-12-11T08:49:31.249023,CyberStrikeAI,CyberStrikeAI,1.7.24,HONG KONG WAN SHOU NETWORK TECHNOLOGY LIMITED,AS152194,HK,Tseung Kwan O,,favicon
+103.45.68.244,8010,2026-11-29,2026-12-12,2026-12-11T18:10:34.556806,CyberStrikeAI,CyberStrikeAI,,Mikrotikls Limited,AS152194,HK,Tseung Kwan O,,favicon
+103.112.172.18,8443,2026-11-26,2026-12-12,2026-11-25T15:33:04.937688,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS55933,HK,Tseung Kwan O,,favicon
+103.112.172.66,443,2026-12-05,2026-12-12,2026-12-11T20:11:00.598919,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.172.100,8080,2026-12-07,2026-12-12,2026-12-10T01:37:44.242570,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.172.111,9443,2026-11-26,2026-12-12,2026-12-07T15:42:56.278720,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.172.127,8080,2026-12-07,2026-12-12,2026-12-06T21:37:08.775851,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.172.151,8080,2026-12-07,2026-12-12,2026-12-06T22:40:46.423759,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
 103.112.172.166,8080,2026-11-18,2026-12-11,2026-11-11T18:07:19.608576,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS55933,HK,Tseung Kwan O,,favicon
-103.112.174.114,8080,2026-12-02,2026-12-11,2026-12-05T00:19:42.007459,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.11,443,2026-12-09,2026-12-11,2026-12-08T02:49:24.347939,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.20,443,2026-12-04,2026-12-11,2026-12-07T05:45:37.187467,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.37,443,2026-12-04,2026-12-11,2026-12-06T18:22:21.914382,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.37,2083,2026-12-09,2026-12-11,2026-12-08T15:47:35.050329,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.37,8443,2026-12-07,2026-12-11,2026-12-06T09:31:15.474227,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.52,80,2026-12-07,2026-12-11,2026-12-07T01:04:39.545606,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,rina66.icu,favicon
-103.112.175.52,443,2026-12-07,2026-12-11,2026-12-06T05:18:46.910797,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,rina66.icu,favicon
-103.112.175.52,8080,2026-12-10,2026-12-11,2026-12-09T20:50:06.180624,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.55,8080,2026-12-11,2026-12-11,2026-12-10T05:20:58.080395,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.72,8080,2026-12-05,2026-12-10,2026-12-04T04:46:15.187138,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS55933,HK,Tseung Kwan O,,favicon
-103.112.175.83,9090,2026-12-07,2026-12-11,2026-12-11T00:16:28.819222,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.104,443,2026-11-28,2026-12-11,2026-11-27T08:49:39.464817,CyberStrikeAI,CyberStrikeAI,1.8.1,Rainbow Network Limited,AS55933,HK,Tseung Kwan O,"shen8588.com,www.shen8588.com",favicon
-103.112.175.120,80,2026-12-11,2026-12-11,2026-12-11T01:32:21.886256,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.120,8080,2026-12-11,2026-12-11,2026-12-11T03:01:06.821357,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.112.175.140,8081,2026-12-09,2026-12-11,2026-12-11T02:07:22.467280,CyberStrikeAI,CyberStrikeAI,,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.115.49.215,8080,2026-11-29,2026-12-11,2026-11-28T23:05:13.098910,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS55933,HK,Tseung Kwan O,,favicon
-103.115.49.237,80,2026-12-01,2026-12-10,2026-11-30T21:49:16.662681,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS55933,HK,Tseung Kwan O,,favicon
-103.115.57.99,80,2026-12-01,2026-12-11,2026-12-05T06:11:58.466763,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
-103.115.57.196,80,2026-12-05,2026-12-11,2026-12-07T08:20:50.379365,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
-103.115.57.196,443,2026-12-11,2026-12-11,2026-12-10T11:32:22.342050,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
-103.115.57.196,8443,2026-12-06,2026-12-11,2026-12-06T21:40:28.206637,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
-103.115.57.197,8080,2026-12-06,2026-12-11,2026-12-05T09:24:45.312360,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
-103.115.57.248,8080,2026-11-21,2026-12-11,2026-12-10T23:43:27.568168,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
-103.118.199.14,8080,2026-12-10,2026-12-11,2026-12-10T14:40:01.788876,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.118.199.30,8080,2026-11-22,2026-12-11,2026-12-06T21:25:13.633131,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.118.244.125,80,2026-12-10,2026-12-11,2026-12-09T23:34:31.644369,高效,CyberStrikeAI,1.8.0,Sakura Network Limited,AS24544,HK,Tseung Kwan O,,favicon
-103.118.254.61,80,2026-11-20,2026-12-11,2026-11-22T10:42:01.457279,CyberStrikeAI,CyberStrikeAI,1.8.0,Sakura Network Limited,AS55933,HK,Hong Kong,,favicon
-103.119.15.134,80,2026-11-18,2026-12-11,2026-11-15T10:44:44.589547,CyberStrikeAI,CyberStrikeAI,1.7.24,Turing Group Limited,AS140869,US,Los Angeles,,favicon
-103.144.139.185,8080,2026-11-20,2026-12-11,2026-11-19T13:19:51.926801,CyberStrikeAI,CyberStrikeAI,1.7.24,Casbay Sdn. Bhd.,AS55720,MY,Putrajaya,,favicon
-103.194.104.142,8080,2026-11-28,2026-12-11,2026-11-27T06:28:29.022110,CyberStrikeAI,CyberStrikeAI,1.7.23,Antbox Networks Limited,AS138995,HK,Tseung Kwan O,,favicon
-103.213.248.38,80,2026-11-18,2026-12-11,2026-11-12T22:14:37.085680,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,,favicon
-103.213.248.38,443,2026-11-22,2026-12-11,2026-11-21T06:06:46.512250,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,aeonaax.com,favicon
-103.213.248.62,80,2026-11-18,2026-12-11,2026-11-20T09:24:00.716919,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,,favicon
-103.213.248.62,443,2026-11-18,2026-12-11,2026-11-20T04:49:22.956178,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,yerenhouses.com,favicon
-103.213.248.105,80,2026-11-18,2026-12-11,2026-11-21T03:21:35.615231,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,,favicon
-103.213.248.105,443,2026-11-18,2026-12-11,2026-11-22T08:25:06.949347,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,qitaos.com,favicon
-104.166.88.10,8080,2026-11-29,2026-12-11,2026-12-04T14:47:25.474268,CyberStrikeAI,CyberStrikeAI,1.7.24,Hostodo,AS399804,US,Los Angeles,,favicon
-104.244.89.232,8080,2026-11-18,2026-12-11,2026-12-11T00:16:40.093690,CyberStrikeAI,CyberStrikeAI,1.7.20,Cluster Logic Inc,AS25820,US,New York City,104.244.89.232.16clouds.com,favicon
-104.251.177.7,8080,2026-12-11,2026-12-11,2026-12-10T07:31:09.399938,CyberStrikeAI,CyberStrikeAI,1.7.24,Internet Utilities NA LLC,AS214916,GB,London,,favicon
-104.251.177.36,8080,2026-12-10,2026-12-11,2026-12-09T09:53:27.117597,CyberStrikeAI,CyberStrikeAI,1.7.24,Internet Utilities NA LLC,AS214916,GB,London,,favicon
-104.251.177.40,8080,2026-12-08,2026-12-11,2026-12-07T10:15:52.812968,CyberStrikeAI,CyberStrikeAI,1.7.24,Internet Utilities NA LLC,AS214916,GB,London,,favicon
-104.251.177.53,8080,2026-12-07,2026-12-11,2026-12-06T21:25:05.472474,CyberStrikeAI,CyberStrikeAI,1.7.24,Internet Utilities NA LLC,AS214916,GB,London,,favicon
-106.13.138.234,8080,2026-11-18,2026-12-11,2026-12-10T22:25:37.814240,CyberStrikeAI,CyberStrikeAI,1.7.12,"Beijing Baidu Netcom Science and Technology Co., Ltd.",AS38365,CN,Beijing,,favicon
-106.52.91.14,8080,2026-11-22,2026-12-11,2026-12-02T22:09:31.410641,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-106.55.13.72,7443,2026-11-25,2026-12-11,2026-11-24T19:45:42.606789,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-106.55.34.199,8080,2026-11-22,2026-12-11,2026-11-24T05:29:26.360665,CyberStrikeAI,CyberStrikeAI,1.7.18,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,yaoying.xyz,favicon
-106.75.27.209,8090,2026-12-05,2026-12-11,2026-12-05T01:33:58.354735,CyberStrikeAI,CyberStrikeAI,1.7.9,Shanghai UCloud Information Technology Company Limited,AS9808,CN,Beijing,,favicon
-107.148.79.1,18081,2026-11-18,2026-12-11,2026-11-23T12:17:42.572793,CyberStrikeAI,CyberStrikeAI,1.7.17,PEG TECH INC,AS394432,SG,Singapore,jzh-1.thifl.com,favicon
-107.149.88.52,443,2026-11-24,2026-12-11,2026-11-25T20:11:52.312903,CyberStrikeAI,CyberStrikeAI,1.8.0,PEG TECH INC,AS398478,US,San Jose,utrcsao.shop,favicon
-107.149.103.179,443,2026-12-10,2026-12-11,2026-12-09T17:54:23.107821,CyberStrikeAI,CyberStrikeAI,,PEG TECH INC,AS398478,US,San Jose,,favicon
-107.149.107.251,443,2026-11-26,2026-12-11,2026-11-25T06:02:22.753232,CyberStrikeAI,CyberStrikeAI,1.8.0,PEG TECH INC,AS398478,US,San Jose,utrcsao.shop,favicon
-107.149.107.251,8080,2026-11-22,2026-12-11,2026-11-21T12:30:05.153959,CyberStrikeAI,CyberStrikeAI,1.8.0,PEG TECH INC,AS398478,US,San Jose,,favicon
-107.172.153.116,8080,2026-11-19,2026-12-11,2026-11-19T23:42:15.631306,CyberStrikeAI,CyberStrikeAI,1.7.22,HostPapa,AS36352,US,Buffalo,107-172-153-116-host.colocrossing.com,favicon
-107.173.42.215,8080,2026-11-18,2026-12-11,2026-11-12T11:37:12.273056,CyberStrikeAI,CyberStrikeAI,1.7.24,RackNerd LLC,AS36352,US,Buffalo,107-173-42-215-host.colocrossing.com,favicon
-107.174.144.145,8080,2026-11-18,2026-12-11,2026-11-18T15:50:09.417242,CyberStrikeAI,CyberStrikeAI,1.7.24,HostPapa,AS36352,US,Buffalo,107-174-144-145-host.colocrossing.com,favicon
-107.175.137.83,8080,2026-11-18,2026-12-11,2026-11-14T17:21:17.380381,CyberStrikeAI,CyberStrikeAI,1.7.24,HostPapa,AS36352,US,Los Angeles,107-175-137-83-host.colocrossing.com,favicon
-107.182.24.234,8080,2026-11-27,2026-12-11,2026-11-26T18:29:29.688964,CyberStrikeAI,CyberStrikeAI,1.7.18,Cluster Logic Inc,AS25820,US,Los Angeles,showtime12,favicon
-108.61.181.36,443,2026-11-29,2026-12-11,2026-12-08T22:26:53.126778,CyberStrikeAI,CyberStrikeAI,1.7.23,"Vultr Holdings, LLC",AS20473,JP,Ōi,108.61.181.36.vultrusercontent.com,favicon
-108.61.181.36,8080,2026-12-02,2026-12-11,2026-12-11T00:20:09.747156,CyberStrikeAI,CyberStrikeAI,1.7.23,"Vultr Holdings, LLC",AS20473,JP,Ōi,108.61.181.36.vultrusercontent.com,favicon
-109.206.244.144,8081,2026-12-07,2026-12-11,2026-12-06T17:07:03.173373,CyberStrikeAI,CyberStrikeAI,1.8.1,Sakura network limited,AS24544,HK,Tseung Kwan O,spk.laws.ms,favicon
-109.206.244.238,443,2026-12-04,2026-12-11,2026-12-10T15:16:06.414255,CyberStrikeAI,CyberStrikeAI,1.8.0,Sakura network limited,AS24544,HK,Tseung Kwan O,spk.laws.ms,favicon
+103.112.174.114,8080,2026-12-02,2026-12-12,2026-12-05T00:19:42.007459,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.11,443,2026-12-09,2026-12-12,2026-12-11T15:25:37.410770,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.20,443,2026-12-04,2026-12-12,2026-12-11T10:59:06.234986,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.37,443,2026-12-04,2026-12-12,2026-12-06T18:22:21.914382,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.37,2083,2026-12-09,2026-12-12,2026-12-08T15:47:35.050329,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.37,8443,2026-12-07,2026-12-12,2026-12-06T09:31:15.474227,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.52,80,2026-12-07,2026-12-12,2026-12-07T01:04:39.545606,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,rina66.icu,favicon
+103.112.175.52,443,2026-12-07,2026-12-12,2026-12-06T05:18:46.910797,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,rina66.icu,favicon
+103.112.175.52,8080,2026-12-10,2026-12-12,2026-12-09T20:50:06.180624,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.55,8080,2026-12-11,2026-12-12,2026-12-10T05:20:58.080395,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.83,9090,2026-12-07,2026-12-12,2026-12-11T00:16:28.819222,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.88,443,2026-12-12,2026-12-12,2026-12-11T17:14:31.953472,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.89,8080,2026-12-12,2026-12-12,2026-12-12T00:18:27.883648,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.104,443,2026-11-28,2026-12-12,2026-11-27T08:49:39.464817,CyberStrikeAI,CyberStrikeAI,1.8.1,Rainbow Network Limited,AS55933,HK,Tseung Kwan O,"shen8588.com,www.shen8588.com",favicon
+103.112.175.120,80,2026-12-11,2026-12-12,2026-12-11T01:32:21.886256,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.120,8080,2026-12-11,2026-12-12,2026-12-11T03:01:06.821357,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.112.175.140,8081,2026-12-09,2026-12-12,2026-12-11T02:07:22.467280,CyberStrikeAI,CyberStrikeAI,,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.115.49.135,80,2026-12-12,2026-12-12,2026-12-11T22:48:43.564867,高效,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.115.49.215,8080,2026-11-29,2026-12-12,2026-11-28T23:05:13.098910,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS55933,HK,Tseung Kwan O,,favicon
+103.115.57.99,80,2026-12-01,2026-12-12,2026-12-05T06:11:58.466763,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
+103.115.57.196,80,2026-12-05,2026-12-12,2026-12-07T08:20:50.379365,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
+103.115.57.196,443,2026-12-11,2026-12-12,2026-12-10T11:32:22.342050,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
+103.115.57.196,8443,2026-12-06,2026-12-12,2026-12-06T21:40:28.206637,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
+103.115.57.197,8080,2026-12-06,2026-12-12,2026-12-05T09:24:45.312360,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
+103.115.57.248,8080,2026-11-21,2026-12-12,2026-12-10T23:43:27.568168,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Hong Kong,,favicon
+103.118.199.14,8080,2026-12-10,2026-12-12,2026-12-10T14:40:01.788876,CyberStrikeAI,CyberStrikeAI,1.8.0,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.118.199.30,8080,2026-11-22,2026-12-12,2026-12-06T21:25:13.633131,CyberStrikeAI,CyberStrikeAI,1.7.24,Rainbow Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.118.244.125,80,2026-12-10,2026-12-12,2026-12-09T23:34:31.644369,高效,CyberStrikeAI,1.8.0,Sakura Network Limited,AS24544,HK,Tseung Kwan O,,favicon
+103.118.254.61,80,2026-11-20,2026-12-12,2026-11-22T10:42:01.457279,CyberStrikeAI,CyberStrikeAI,1.8.0,Sakura Network Limited,AS55933,HK,Hong Kong,,favicon
+103.119.15.134,80,2026-11-18,2026-12-12,2026-11-15T10:44:44.589547,CyberStrikeAI,CyberStrikeAI,1.7.24,Turing Group Limited,AS140869,US,Los Angeles,,favicon
+103.144.139.185,8080,2026-11-20,2026-12-12,2026-11-19T13:19:51.926801,CyberStrikeAI,CyberStrikeAI,1.7.24,Casbay Sdn. Bhd.,AS55720,MY,Putrajaya,,favicon
+103.194.104.142,8080,2026-11-28,2026-12-12,2026-11-27T06:28:29.022110,CyberStrikeAI,CyberStrikeAI,1.7.23,Antbox Networks Limited,AS138995,HK,Tseung Kwan O,,favicon
+103.213.248.38,80,2026-11-18,2026-12-12,2026-11-12T22:14:37.085680,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,,favicon
+103.213.248.38,443,2026-11-22,2026-12-12,2026-11-21T06:06:46.512250,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,aeonaax.com,favicon
+103.213.248.62,80,2026-11-18,2026-12-12,2026-11-20T09:24:00.716919,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,,favicon
+103.213.248.62,443,2026-11-18,2026-12-12,2026-11-20T04:49:22.956178,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,yerenhouses.com,favicon
+103.213.248.105,80,2026-11-18,2026-12-12,2026-11-21T03:21:35.615231,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,,favicon
+103.213.248.105,443,2026-11-18,2026-12-12,2026-11-22T08:25:06.949347,CyberStrikeAI,CyberStrikeAI,1.7.24,QY (JAPAN) LTD,AS138968,JP,Tokyo,qitaos.com,favicon
+103.233.255.116,8080,2026-12-12,2026-12-12,2026-12-11T03:00:30.873641,CyberStrikeAI,CyberStrikeAI,,Cache Tele Limited,AS401701,HK,Tseung Kwan O,,favicon
+104.166.88.10,8080,2026-11-29,2026-12-12,2026-12-04T14:47:25.474268,CyberStrikeAI,CyberStrikeAI,1.7.24,Hostodo,AS399804,US,Los Angeles,,favicon
+104.244.89.232,8080,2026-11-18,2026-12-12,2026-12-11T00:16:40.093690,CyberStrikeAI,CyberStrikeAI,1.7.20,Cluster Logic Inc,AS25820,US,New York City,104.244.89.232.16clouds.com,favicon
+104.251.177.7,8080,2026-12-11,2026-12-12,2026-12-10T07:31:09.399938,CyberStrikeAI,CyberStrikeAI,1.7.24,Internet Utilities NA LLC,AS214916,GB,London,,favicon
+104.251.177.11,8080,2026-12-12,2026-12-12,2026-12-11T16:31:40.824349,CyberStrikeAI,CyberStrikeAI,1.7.24,Internet Utilities NA LLC,AS214916,GB,London,,favicon
+104.251.177.36,8080,2026-12-10,2026-12-12,2026-12-09T09:53:27.117597,CyberStrikeAI,CyberStrikeAI,1.7.24,Internet Utilities NA LLC,AS214916,GB,London,,favicon
+104.251.177.40,8080,2026-12-08,2026-12-12,2026-12-07T10:15:52.812968,CyberStrikeAI,CyberStrikeAI,1.7.24,Internet Utilities NA LLC,AS214916,GB,London,,favicon
+104.251.177.53,8080,2026-12-07,2026-12-12,2026-12-06T21:25:05.472474,CyberStrikeAI,CyberStrikeAI,1.7.24,Internet Utilities NA LLC,AS214916,GB,London,,favicon
+106.13.138.234,8080,2026-11-18,2026-12-12,2026-12-10T22:25:37.814240,CyberStrikeAI,CyberStrikeAI,1.7.12,"Beijing Baidu Netcom Science and Technology Co., Ltd.",AS38365,CN,Beijing,,favicon
+106.52.91.14,8080,2026-11-22,2026-12-12,2026-12-02T22:09:31.410641,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+106.55.13.72,7443,2026-11-25,2026-12-12,2026-11-24T19:45:42.606789,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+106.55.34.199,8080,2026-11-22,2026-12-12,2026-11-24T05:29:26.360665,CyberStrikeAI,CyberStrikeAI,1.7.18,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,yaoying.xyz,favicon
+106.75.27.209,8090,2026-12-05,2026-12-12,2026-12-05T01:33:58.354735,CyberStrikeAI,CyberStrikeAI,1.7.9,Shanghai UCloud Information Technology Company Limited,AS9808,CN,Beijing,,favicon
+107.148.79.1,18081,2026-11-18,2026-12-12,2026-11-23T12:17:42.572793,CyberStrikeAI,CyberStrikeAI,1.7.17,PEG TECH INC,AS394432,SG,Singapore,jzh-1.thifl.com,favicon
+107.149.88.52,443,2026-11-24,2026-12-12,2026-11-25T20:11:52.312903,CyberStrikeAI,CyberStrikeAI,1.8.0,PEG TECH INC,AS398478,US,San Jose,utrcsao.shop,favicon
+107.149.103.179,443,2026-12-10,2026-12-12,2026-12-09T17:54:23.107821,CyberStrikeAI,CyberStrikeAI,,PEG TECH INC,AS398478,US,San Jose,,favicon
+107.149.107.251,443,2026-11-26,2026-12-12,2026-11-25T06:02:22.753232,CyberStrikeAI,CyberStrikeAI,1.8.0,PEG TECH INC,AS398478,US,San Jose,utrcsao.shop,favicon
+107.149.107.251,8080,2026-11-22,2026-12-12,2026-11-21T12:30:05.153959,CyberStrikeAI,CyberStrikeAI,1.8.0,PEG TECH INC,AS398478,US,San Jose,,favicon
+107.172.153.116,8080,2026-11-19,2026-12-12,2026-11-19T23:42:15.631306,CyberStrikeAI,CyberStrikeAI,1.7.22,HostPapa,AS36352,US,Buffalo,107-172-153-116-host.colocrossing.com,favicon
+107.173.42.215,8080,2026-11-18,2026-12-12,2026-11-12T11:37:12.273056,CyberStrikeAI,CyberStrikeAI,1.7.24,RackNerd LLC,AS36352,US,Buffalo,107-173-42-215-host.colocrossing.com,favicon
+107.174.144.145,8080,2026-11-18,2026-12-12,2026-11-18T15:50:09.417242,CyberStrikeAI,CyberStrikeAI,1.7.24,HostPapa,AS36352,US,Buffalo,107-174-144-145-host.colocrossing.com,favicon
+107.175.137.83,8080,2026-11-18,2026-12-12,2026-11-14T17:21:17.380381,CyberStrikeAI,CyberStrikeAI,1.7.24,HostPapa,AS36352,US,Los Angeles,107-175-137-83-host.colocrossing.com,favicon
+107.182.24.234,8080,2026-11-27,2026-12-12,2026-11-26T18:29:29.688964,CyberStrikeAI,CyberStrikeAI,1.7.18,Cluster Logic Inc,AS25820,US,Los Angeles,showtime12,favicon
+108.61.181.36,443,2026-11-29,2026-12-12,2026-12-08T22:26:53.126778,CyberStrikeAI,CyberStrikeAI,1.7.23,"Vultr Holdings, LLC",AS20473,JP,Ōi,108.61.181.36.vultrusercontent.com,favicon
+108.61.181.36,8080,2026-12-02,2026-12-12,2026-12-11T00:20:09.747156,CyberStrikeAI,CyberStrikeAI,1.7.23,"Vultr Holdings, LLC",AS20473,JP,Ōi,108.61.181.36.vultrusercontent.com,favicon
+109.206.244.144,8081,2026-12-07,2026-12-12,2026-12-06T17:07:03.173373,CyberStrikeAI,CyberStrikeAI,1.8.1,Sakura network limited,AS24544,HK,Tseung Kwan O,spk.laws.ms,favicon
+109.206.244.238,443,2026-12-04,2026-12-12,2026-12-10T15:16:06.414255,CyberStrikeAI,CyberStrikeAI,1.8.0,Sakura network limited,AS24544,HK,Tseung Kwan O,spk.laws.ms,favicon
 111.228.34.22,8080,2026-12-10,2026-12-11,2026-12-09T21:47:16.637492,CyberStrikeAI,CyberStrikeAI,1.7.24,B block 16 layer,AS141679,CN,Shanghai,,favicon
-111.228.35.247,8080,2026-11-18,2026-12-11,2026-11-23T14:03:04.994224,CyberStrikeAI,CyberStrikeAI,1.7.20,B block 16 layer,AS141679,CN,Shanghai,,favicon
-111.229.203.92,8080,2026-11-18,2026-12-11,2026-12-10T23:43:09.708502,CyberStrikeAI,CyberStrikeAI,1.7.12,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-111.230.70.78,8080,2026-11-18,2026-12-11,2026-11-28T18:30:38.143354,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-111.230.148.147,80,2026-11-18,2026-12-11,2026-11-13T21:47:13.881989,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-111.231.63.109,8083,2026-11-18,2026-12-11,2026-11-19T12:09:39.131672,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-112.121.177.222,8080,2026-11-26,2026-12-11,2026-12-11T00:27:16.284664,CyberStrikeAI,CyberStrikeAI,1.8.0,Netsec Limited,AS45753,HK,Tseung Kwan O,,favicon
-112.213.106.59,8080,2026-12-11,2026-12-11,2026-12-10T21:10:46.877622,CyberStrikeAI,CyberStrikeAI,1.8.0,MEGA-II IDC,AS152194,HK,Hong Kong,,favicon
-112.213.116.156,80,2026-11-30,2026-12-11,2026-11-30T01:47:46.896669,CyberStrikeAI,CyberStrikeAI,1.7.24,MEGA-II IDC,AS152194,HK,Hong Kong,,favicon
-112.213.116.156,8080,2026-12-04,2026-12-11,2026-12-08T07:48:14.565520,CyberStrikeAI,CyberStrikeAI,,MEGA-II IDC,AS152194,HK,Hong Kong,,favicon
-112.213.116.158,80,2026-12-11,2026-12-11,2026-12-10T09:57:04.319377,CyberStrikeAI,CyberStrikeAI,,MEGA-II IDC,AS152194,HK,Hong Kong,,favicon
-112.213.124.200,443,2026-11-24,2026-12-11,2026-11-23T18:11:54.915996,CyberStrikeAI,CyberStrikeAI,1.8.0,MEGA-II IDC,AS152194,HK,Hong Kong,wa.168api.dpdns.org,favicon
-112.213.125.110,443,2026-11-24,2026-12-11,2026-11-24T00:38:31.427774,CyberStrikeAI,CyberStrikeAI,1.8.0,MEGA-II IDC,AS152194,HK,Hong Kong,wa.168api.dpdns.org,favicon
-114.66.23.31,8080,2026-11-18,2026-12-11,2026-12-11T00:20:28.537362,CyberStrikeAI,CyberStrikeAI,1.7.24,"Beijing Yunlin Network Technology Co.,Ltd",AS136188,CN,Ningbo,,favicon
-114.116.216.190,8080,2026-11-18,2026-12-11,2026-12-10T22:09:59.452283,CyberStrikeAI,CyberStrikeAI,1.7.24,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS23724,CN,Beijing,ecs-114-116-216-190.compute.hwclouds-dns.com,favicon
-115.191.1.104,443,2026-11-18,2026-12-11,2026-12-06T04:16:11.881072,CyberStrikeAI,CyberStrikeAI,1.7.24,"Beijing Volcano Engine Technology Co., Ltd.",AS137718,CN,Beijing,,favicon
-116.63.58.125,8080,2026-12-05,2026-12-11,2026-12-10T14:39:43.035012,CyberStrikeAI,CyberStrikeAI,,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS4811,CN,Shanghai,ecs-116-63-58-125.compute.hwclouds-dns.com,favicon
-116.252.81.117,8080,2026-11-30,2026-12-11,2026-11-29T21:54:09.273997,CyberStrikeAI,CyberStrikeAI,1.7.19,CHINANET Guangxi province network,AS4134,CN,Nanning,,favicon
-117.50.81.40,9443,2026-11-18,2026-12-11,2026-11-29T00:29:49.501269,CyberStrikeAI,CyberStrikeAI,1.7.23,Shanghai UCloud Information Technology Company Limited,AS9808,CN,Beijing,,favicon
-117.50.187.123,8080,2026-11-18,2026-12-11,2026-11-24T22:09:07.971092,CyberStrikeAI,CyberStrikeAI,1.8.0,Shanghai UCloud Information Technology Company Limited,AS23724,CN,Beijing,,favicon
-117.72.26.79,8080,2026-11-19,2026-12-11,2026-12-11T00:21:39.865977,CyberStrikeAI,CyberStrikeAI,1.7.22,"Beijing Jingdong 360 Degree E-commerce Co., Ltd.",AS141679,CN,Beijing,,favicon
-117.72.123.49,443,2026-11-18,2026-12-11,2026-11-28T10:14:19.651611,CyberStrikeAI,CyberStrikeAI,1.7.23,"Beijing Jingdong 360 Degree E-commerce Co., Ltd.",AS141679,CN,Tianjin,,favicon
-117.72.170.153,8080,2026-12-05,2026-12-11,2026-12-11T00:11:51.456014,CyberStrikeAI,CyberStrikeAI,1.7.17,"Beijing Jingdong 360 Degree E-commerce Co., Ltd.",AS141679,CN,Beijing,,favicon
-117.78.2.10,8080,2026-11-19,2026-12-11,2026-11-26T16:57:45.697698,CyberStrikeAI,CyberStrikeAI,1.7.24,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS55990,CN,Beijing,ecs-117-78-2-10.compute.hwclouds-dns.com,favicon
-118.24.71.113,8080,2026-11-19,2026-12-11,2026-11-29T00:15:15.609917,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Chengdu,,favicon
-118.24.199.152,8080,2026-12-09,2026-12-11,2026-12-09T02:17:46.597315,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Chongqing,,favicon
-118.107.46.191,8080,2026-12-11,2026-12-11,2026-12-10T04:59:10.915911,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-118.196.68.175,8080,2026-11-24,2026-12-11,2026-12-06T21:50:04.672762,CyberStrikeAI,CyberStrikeAI,1.7.23,"Beijing Volcano Engine Technology Co., Ltd.",AS4811,CN,Shanghai,,favicon
-119.91.45.82,8080,2026-11-21,2026-12-11,2026-11-20T15:35:28.105034,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-119.91.206.33,55555,2026-12-11,2026-12-11,2026-12-10T11:26:25.979883,CyberStrikeAI,CyberStrikeAI,1.7.24-src,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-120.46.48.45,8080,2026-11-18,2026-12-11,2026-12-01T14:40:15.544092,CyberStrikeAI,CyberStrikeAI,1.7.17,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS55990,CN,Beijing,ecs-120-46-48-45.compute.hwclouds-dns.com,favicon
-121.40.47.149,80,2026-11-18,2026-12-11,2026-12-11T02:29:39.191633,CyberStrikeAI,CyberStrikeAI,1.7.20,"Aliyun Computing Co., LTD",AS37963,CN,Hangzhou,,favicon
-121.40.122.186,8443,2026-12-10,2026-12-11,2026-12-09T23:58:33.521664,CyberStrikeAI,CyberStrikeAI,1.7.23,"Aliyun Computing Co., LTD",AS37963,CN,Hangzhou,,favicon
-121.40.219.217,8080,2026-11-21,2026-12-11,2026-11-20T03:53:12.893932,CyberStrikeAI,CyberStrikeAI,1.7.22,"Aliyun Computing Co., LTD",AS37963,CN,Hangzhou,,favicon
-121.54.189.30,8080,2026-12-11,2026-12-11,2026-12-11T00:01:23.544128,CyberStrikeAI,CyberStrikeAI,1.8.0,"7F,World peace center,55 wo tong tsui st,kwai chung",AS62468,HK,Kwai Chung,,favicon
-121.140.205.217,8080,2026-11-18,2026-12-11,2026-12-11T03:03:53.537306,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
-122.9.186.9,18081,2026-11-18,2026-12-10,2026-11-10T17:00:26.722172,CyberStrikeAI,CyberStrikeAI,1.7.19,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS4812,CN,Shanghai,ecs-122-9-186-9.compute.hwclouds-dns.com,favicon
-122.10.68.213,8080,2026-12-11,2026-12-11,2026-12-10T23:34:36.841816,CyberStrikeAI,CyberStrikeAI,1.7.19,hk,AS134548,HK,Tseung Kwan O,,favicon
-122.10.68.238,8080,2026-12-05,2026-12-11,2026-12-04T16:22:46.601144,CyberStrikeAI,CyberStrikeAI,1.7.19,hk,AS134548,HK,Tseung Kwan O,,favicon
-122.51.44.181,8080,2026-11-19,2026-12-11,2026-11-30T01:12:24.710597,CyberStrikeAI,CyberStrikeAI,1.7.17-src,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-122.51.82.195,8123,2026-11-18,2026-12-11,2026-11-24T02:27:56.773073,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-122.51.126.193,8080,2026-11-20,2026-12-11,2026-11-29T20:02:25.892721,CyberStrikeAI,CyberStrikeAI,,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-123.108.109.121,8080,2026-12-11,2026-12-11,2026-12-10T22:43:04.593124,CyberStrikeAI,CyberStrikeAI,1.7.24,Cloudie Limited,AS55933,HK,Tseung Kwan O,hkhdc.laws.ms,favicon
-123.136.92.163,9443,2026-11-29,2026-12-11,2026-12-02T05:17:24.761370,CyberStrikeAI,CyberStrikeAI,1.7.24,NIU Telecommunications Inc,AS55933,HK,Tseung Kwan O,,favicon
-123.207.240.11,80,2026-11-18,2026-12-11,2026-12-06T21:04:04.520511,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-124.71.113.93,443,2026-12-05,2026-12-11,2026-12-10T19:20:46.022410,CyberStrikeAI,CyberStrikeAI,1.8.0,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS55990,CN,Guangzhou,ecs-124-71-113-93.compute.hwclouds-dns.com,favicon
-124.221.22.98,8080,2026-11-18,2026-12-11,2026-11-29T16:23:14.039098,CyberStrikeAI,CyberStrikeAI,1.7.17,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-124.221.73.132,8080,2026-11-18,2026-12-10,2026-12-10T01:18:28.927314,CyberStrikeAI,CyberStrikeAI,1.7.17,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-124.221.73.132,8081,2026-11-18,2026-12-11,2026-12-10T09:59:26.344342,CyberStrikeAI,CyberStrikeAI,1.7.17,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-124.221.210.109,8080,2026-11-18,2026-12-11,2026-11-29T16:13:21.058546,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-124.221.222.170,8080,2026-11-18,2026-12-11,2026-11-28T21:32:47.469727,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-124.221.250.143,443,2026-11-18,2026-12-11,2026-11-24T21:44:42.925162,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-124.223.76.60,8080,2026-11-18,2026-12-11,2026-12-08T08:19:05.632522,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-124.223.216.243,8080,2026-11-21,2026-12-11,2026-11-29T07:56:24.926106,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-124.243.186.104,8080,2026-12-09,2026-12-10,2026-12-09T04:43:47.372378,CyberStrikeAI,CyberStrikeAI,,Huawei-Cloud-SG,AS136907,SG,Singapore,ecs-124-243-186-104.compute.hwclouds-dns.com,favicon
-129.150.46.86,2053,2026-11-20,2026-12-11,2026-12-03T22:34:54.826875,CyberStrikeAI,CyberStrikeAI,1.8.0,Oracle Corporation,AS31898,SG,Kampong Loyang,,favicon
-129.204.34.61,8080,2026-11-30,2026-12-11,2026-12-10T16:46:19.871545,CyberStrikeAI,CyberStrikeAI,,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
-129.211.7.207,18080,2026-11-18,2026-12-11,2026-11-15T04:23:36.379071,CyberStrikeAI,CyberStrikeAI,1.7.17,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Shanghai,,favicon
-129.213.105.229,8443,2026-11-22,2026-12-11,2026-12-03T13:46:59.992674,CyberStrikeAI,CyberStrikeAI,1.7.24,Oracle Public Cloud,AS31898,US,Ashburn,pentagi.koloa.top,favicon
-129.226.71.134,8080,2026-11-18,2026-12-11,2026-11-17T16:41:28.185248,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent Building, Kejizhongyi Avenue",AS132203,HK,Hong Kong,,favicon
-129.226.198.200,9999,2026-11-18,2026-12-11,2026-12-08T18:06:07.284134,CyberStrikeAI,CyberStrikeAI,1.7.24,ACEVILLE PTE.LTD.,AS132203,SG,Singapore,,favicon
-130.94.32.213,8080,2026-12-11,2026-12-11,2026-12-10T07:06:47.118681,CyberStrikeAI,CyberStrikeAI,1.7.24,LIGHT NODE LIMITED,AS154177,US,Englewood,,favicon
-130.94.45.16,443,2026-11-18,2026-12-11,2026-11-17T07:24:07.553737,CyberStrikeAI,CyberStrikeAI,1.7.23-restricted-evaluation,LIGHT NODE LIMITED,AS154177,US,Englewood,,favicon
-130.94.121.138,8080,2026-12-07,2026-12-11,2026-12-10T15:56:03.207474,CyberStrikeAI,CyberStrikeAI,,LIGHT NODE LIMITED,AS154177,US,Englewood,,favicon
-134.122.128.70,8080,2026-12-01,2026-12-11,2026-11-30T03:49:51.390121,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-134.122.128.78,8080,2026-12-02,2026-12-11,2026-12-01T03:06:07.857702,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-134.122.132.64,8080,2026-11-18,2026-12-10,2026-11-10T19:04:02.699012,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-134.122.135.115,8899,2026-12-05,2026-12-11,2026-12-05T02:18:57.758840,摸金校尉 v2.0,CyberStrikeAI,2.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-134.122.135.116,8080,2026-11-24,2026-12-11,2026-12-01T15:17:40.947450,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-134.122.140.63,8080,2026-11-29,2026-12-11,2026-11-29T02:50:18.050596,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+111.228.35.247,8080,2026-11-18,2026-12-12,2026-11-23T14:03:04.994224,CyberStrikeAI,CyberStrikeAI,1.7.20,B block 16 layer,AS141679,CN,Shanghai,,favicon
+111.229.203.92,8080,2026-11-18,2026-12-12,2026-12-10T23:43:09.708502,CyberStrikeAI,CyberStrikeAI,1.7.12,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+111.230.70.78,8080,2026-11-18,2026-12-12,2026-11-28T18:30:38.143354,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+111.230.148.147,80,2026-11-18,2026-12-12,2026-11-13T21:47:13.881989,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+111.231.63.109,8083,2026-11-18,2026-12-12,2026-11-19T12:09:39.131672,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+112.121.177.222,8080,2026-11-26,2026-12-12,2026-12-11T11:27:17.243200,CyberStrikeAI,CyberStrikeAI,1.8.0,Netsec Limited,AS45753,HK,Tseung Kwan O,,favicon
+112.213.106.59,8080,2026-12-11,2026-12-12,2026-12-10T21:10:46.877622,CyberStrikeAI,CyberStrikeAI,1.8.0,MEGA-II IDC,AS152194,HK,Hong Kong,,favicon
+112.213.116.153,80,2026-12-12,2026-12-12,2026-12-11T11:52:41.978419,CyberStrikeAI,CyberStrikeAI,,MEGA-II IDC,AS152194,HK,Hong Kong,,favicon
+112.213.116.156,80,2026-11-30,2026-12-12,2026-11-30T01:47:46.896669,CyberStrikeAI,CyberStrikeAI,1.7.24,MEGA-II IDC,AS152194,HK,Hong Kong,,favicon
+112.213.116.156,8080,2026-12-04,2026-12-12,2026-12-08T07:48:14.565520,CyberStrikeAI,CyberStrikeAI,,MEGA-II IDC,AS152194,HK,Hong Kong,,favicon
+112.213.116.158,80,2026-12-11,2026-12-12,2026-12-10T09:57:04.319377,CyberStrikeAI,CyberStrikeAI,,MEGA-II IDC,AS152194,HK,Hong Kong,,favicon
+112.213.124.200,443,2026-11-24,2026-12-12,2026-11-23T18:11:54.915996,CyberStrikeAI,CyberStrikeAI,1.8.0,MEGA-II IDC,AS152194,HK,Hong Kong,wa.168api.dpdns.org,favicon
+112.213.125.110,443,2026-11-24,2026-12-12,2026-11-24T00:38:31.427774,CyberStrikeAI,CyberStrikeAI,1.8.0,MEGA-II IDC,AS152194,HK,Hong Kong,wa.168api.dpdns.org,favicon
+114.66.23.31,8080,2026-11-18,2026-12-12,2026-12-11T18:07:03.824383,CyberStrikeAI,CyberStrikeAI,1.7.24,"Beijing Yunlin Network Technology Co.,Ltd",AS136188,CN,Ningbo,,favicon
+114.116.216.190,8080,2026-11-18,2026-12-12,2026-12-10T22:09:59.452283,CyberStrikeAI,CyberStrikeAI,1.7.24,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS23724,CN,Beijing,ecs-114-116-216-190.compute.hwclouds-dns.com,favicon
+115.191.1.104,443,2026-11-18,2026-12-12,2026-12-11T10:51:32.072361,CyberStrikeAI,CyberStrikeAI,1.7.24,"Beijing Volcano Engine Technology Co., Ltd.",AS137718,CN,Beijing,,favicon
+116.63.58.125,8080,2026-12-05,2026-12-12,2026-12-10T14:39:43.035012,CyberStrikeAI,CyberStrikeAI,,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS4811,CN,Shanghai,ecs-116-63-58-125.compute.hwclouds-dns.com,favicon
+116.252.81.117,8080,2026-11-30,2026-12-12,2026-11-29T21:54:09.273997,CyberStrikeAI,CyberStrikeAI,1.7.19,CHINANET Guangxi province network,AS4134,CN,Nanning,,favicon
+117.50.81.40,9443,2026-11-18,2026-12-12,2026-11-29T00:29:49.501269,CyberStrikeAI,CyberStrikeAI,1.7.23,Shanghai UCloud Information Technology Company Limited,AS9808,CN,Beijing,,favicon
+117.50.187.123,8080,2026-11-18,2026-12-12,2026-11-24T22:09:07.971092,CyberStrikeAI,CyberStrikeAI,1.8.0,Shanghai UCloud Information Technology Company Limited,AS23724,CN,Beijing,,favicon
+117.72.26.79,8080,2026-11-19,2026-12-12,2026-12-11T11:29:28.731582,CyberStrikeAI,CyberStrikeAI,1.7.22,"Beijing Jingdong 360 Degree E-commerce Co., Ltd.",AS141679,CN,Beijing,,favicon
+117.72.123.49,443,2026-11-18,2026-12-12,2026-11-28T10:14:19.651611,CyberStrikeAI,CyberStrikeAI,1.7.23,"Beijing Jingdong 360 Degree E-commerce Co., Ltd.",AS141679,CN,Tianjin,,favicon
+117.72.157.58,8080,2026-11-18,2026-12-12,2026-12-11T11:28:32.748254,CyberStrikeAI,CyberStrikeAI,1.7.24,"Beijing Jingdong 360 Degree E-commerce Co., Ltd.",AS141679,CN,Beijing,,favicon
+117.72.170.153,8080,2026-12-05,2026-12-12,2026-12-11T00:11:51.456014,CyberStrikeAI,CyberStrikeAI,1.7.17,"Beijing Jingdong 360 Degree E-commerce Co., Ltd.",AS141679,CN,Beijing,,favicon
+117.78.2.10,8080,2026-11-19,2026-12-12,2026-11-26T16:57:45.697698,CyberStrikeAI,CyberStrikeAI,1.7.24,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS55990,CN,Beijing,ecs-117-78-2-10.compute.hwclouds-dns.com,favicon
+118.24.71.113,8080,2026-11-19,2026-12-12,2026-11-29T00:15:15.609917,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Chengdu,,favicon
+118.24.199.152,8080,2026-12-09,2026-12-12,2026-12-09T02:17:46.597315,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Chongqing,,favicon
+118.107.46.191,8080,2026-12-11,2026-12-12,2026-12-10T04:59:10.915911,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+118.196.68.175,8080,2026-11-24,2026-12-12,2026-12-11T23:08:15.829138,CyberStrikeAI,CyberStrikeAI,1.7.23,"Beijing Volcano Engine Technology Co., Ltd.",AS4811,CN,Shanghai,,favicon
+119.91.45.82,8080,2026-11-21,2026-12-12,2026-11-20T15:35:28.105034,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+119.91.206.33,55555,2026-12-11,2026-12-12,2026-12-10T11:26:25.979883,CyberStrikeAI,CyberStrikeAI,1.7.24-src,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+120.46.48.45,8080,2026-11-18,2026-12-12,2026-12-01T14:40:15.544092,CyberStrikeAI,CyberStrikeAI,1.7.17,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS55990,CN,Beijing,ecs-120-46-48-45.compute.hwclouds-dns.com,favicon
+121.40.47.149,80,2026-11-18,2026-12-12,2026-12-11T02:29:39.191633,CyberStrikeAI,CyberStrikeAI,1.7.20,"Aliyun Computing Co., LTD",AS37963,CN,Hangzhou,,favicon
+121.40.122.186,8443,2026-12-10,2026-12-12,2026-12-09T23:58:33.521664,CyberStrikeAI,CyberStrikeAI,1.7.23,"Aliyun Computing Co., LTD",AS37963,CN,Hangzhou,,favicon
+121.40.219.217,8080,2026-11-21,2026-12-12,2026-11-20T03:53:12.893932,CyberStrikeAI,CyberStrikeAI,1.7.22,"Aliyun Computing Co., LTD",AS37963,CN,Hangzhou,,favicon
+121.54.189.30,8080,2026-12-11,2026-12-12,2026-12-11T00:01:23.544128,CyberStrikeAI,CyberStrikeAI,1.8.0,"7F,World peace center,55 wo tong tsui st,kwai chung",AS62468,HK,Kwai Chung,,favicon
+121.140.205.217,8080,2026-11-18,2026-12-12,2026-12-11T03:03:53.537306,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
+122.10.68.213,8080,2026-12-11,2026-12-12,2026-12-10T23:34:36.841816,CyberStrikeAI,CyberStrikeAI,1.7.19,hk,AS134548,HK,Tseung Kwan O,,favicon
+122.10.68.238,8080,2026-12-05,2026-12-12,2026-12-04T16:22:46.601144,CyberStrikeAI,CyberStrikeAI,1.7.19,hk,AS134548,HK,Tseung Kwan O,,favicon
+122.51.44.181,8080,2026-11-19,2026-12-12,2026-11-30T01:12:24.710597,CyberStrikeAI,CyberStrikeAI,1.7.17-src,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+122.51.82.195,8123,2026-11-18,2026-12-12,2026-11-24T02:27:56.773073,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+122.51.126.193,8080,2026-11-20,2026-12-12,2026-11-29T20:02:25.892721,CyberStrikeAI,CyberStrikeAI,,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+123.108.109.121,8080,2026-12-11,2026-12-12,2026-12-10T22:43:04.593124,CyberStrikeAI,CyberStrikeAI,1.7.24,Cloudie Limited,AS55933,HK,Tseung Kwan O,hkhdc.laws.ms,favicon
+123.136.92.163,9443,2026-11-29,2026-12-12,2026-12-02T05:17:24.761370,CyberStrikeAI,CyberStrikeAI,1.7.24,NIU Telecommunications Inc,AS55933,HK,Tseung Kwan O,,favicon
+123.207.240.11,80,2026-11-18,2026-12-12,2026-12-06T21:04:04.520511,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+124.71.113.93,443,2026-12-05,2026-12-12,2026-12-10T19:20:46.022410,CyberStrikeAI,CyberStrikeAI,1.8.0,Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co),AS55990,CN,Guangzhou,ecs-124-71-113-93.compute.hwclouds-dns.com,favicon
+124.221.22.98,8080,2026-11-18,2026-12-12,2026-11-29T16:23:14.039098,CyberStrikeAI,CyberStrikeAI,1.7.17,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+124.221.73.132,8081,2026-11-18,2026-12-12,2026-12-10T09:59:26.344342,CyberStrikeAI,CyberStrikeAI,1.7.17,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+124.221.210.109,8080,2026-11-18,2026-12-12,2026-11-29T16:13:21.058546,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+124.221.222.170,8080,2026-11-18,2026-12-12,2026-11-28T21:32:47.469727,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+124.221.250.143,443,2026-11-18,2026-12-12,2026-11-24T21:44:42.925162,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+124.223.76.60,8080,2026-11-18,2026-12-12,2026-12-11T03:19:52.020850,CyberStrikeAI,CyberStrikeAI,1.7.23,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+124.223.96.116,8080,2026-11-30,2026-12-12,2026-12-11T11:02:39.631448,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+124.223.216.243,8080,2026-11-21,2026-12-12,2026-11-29T07:56:24.926106,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+129.150.46.86,2053,2026-11-20,2026-12-12,2026-12-03T22:34:54.826875,CyberStrikeAI,CyberStrikeAI,1.8.0,Oracle Corporation,AS31898,SG,Kampong Loyang,,favicon
+129.204.34.61,8080,2026-11-30,2026-12-12,2026-12-10T16:46:19.871545,CyberStrikeAI,CyberStrikeAI,,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
+129.211.7.207,18080,2026-11-18,2026-12-12,2026-11-15T04:23:36.379071,CyberStrikeAI,CyberStrikeAI,1.7.17,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Shanghai,,favicon
+129.213.105.229,8443,2026-11-22,2026-12-12,2026-12-03T13:46:59.992674,CyberStrikeAI,CyberStrikeAI,1.7.24,Oracle Public Cloud,AS31898,US,Ashburn,pentagi.koloa.top,favicon
+129.226.71.134,8080,2026-11-18,2026-12-12,2026-11-17T16:41:28.185248,CyberStrikeAI,CyberStrikeAI,1.7.20,"Tencent Building, Kejizhongyi Avenue",AS132203,HK,Hong Kong,,favicon
+129.226.198.200,9999,2026-11-18,2026-12-12,2026-12-08T18:06:07.284134,CyberStrikeAI,CyberStrikeAI,1.7.24,ACEVILLE PTE.LTD.,AS132203,SG,Singapore,,favicon
+130.94.32.213,8080,2026-12-11,2026-12-12,2026-12-10T07:06:47.118681,CyberStrikeAI,CyberStrikeAI,1.7.24,LIGHT NODE LIMITED,AS154177,US,Englewood,,favicon
+130.94.45.16,443,2026-11-18,2026-12-12,2026-11-17T07:24:07.553737,CyberStrikeAI,CyberStrikeAI,1.7.23-restricted-evaluation,LIGHT NODE LIMITED,AS154177,US,Englewood,,favicon
+130.94.121.138,8080,2026-12-07,2026-12-12,2026-12-10T15:56:03.207474,CyberStrikeAI,CyberStrikeAI,,LIGHT NODE LIMITED,AS154177,US,Englewood,,favicon
+134.122.128.70,8080,2026-12-01,2026-12-12,2026-11-30T03:49:51.390121,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+134.122.128.78,8080,2026-12-02,2026-12-12,2026-12-01T03:06:07.857702,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+134.122.135.115,8899,2026-12-05,2026-12-12,2026-12-05T02:18:57.758840,摸金校尉 v2.0,CyberStrikeAI,2.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+134.122.135.116,8080,2026-11-24,2026-12-12,2026-12-01T15:17:40.947450,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+134.122.140.63,8080,2026-11-29,2026-12-12,2026-11-29T02:50:18.050596,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
 134.122.154.247,8080,2026-11-18,2026-12-11,2026-11-11T22:26:52.833570,CyberStrikeAI,CyberStrikeAI,1.7.23,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-134.122.155.145,443,2026-12-09,2026-12-11,2026-12-10T07:34:03.748657,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-134.122.155.166,443,2026-12-10,2026-12-11,2026-12-10T02:16:19.662922,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-134.122.155.170,443,2026-12-10,2026-12-11,2026-12-11T01:47:25.593444,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+134.122.155.145,443,2026-12-09,2026-12-12,2026-12-10T07:34:03.748657,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+134.122.155.166,443,2026-12-10,2026-12-12,2026-12-10T02:16:19.662922,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+134.122.155.170,443,2026-12-10,2026-12-12,2026-12-11T21:17:58.508170,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
 134.122.155.170,8080,2026-12-11,2026-12-11,2026-12-11T00:21:05.463543,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
 134.122.200.9,8080,2026-11-18,2026-12-11,2026-12-10T23:29:47.815029,CyberStrikeAI,CyberStrikeAI,1.7.17,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-134.175.89.67,8080,2026-11-25,2026-12-11,2026-11-24T08:10:51.988403,CyberStrikeAI,CyberStrikeAI,1.7.17,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
-137.220.145.4,8090,2026-11-27,2026-12-11,2026-11-26T17:36:44.051576,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-137.220.145.99,8090,2026-11-27,2026-12-11,2026-11-26T14:03:11.753005,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-137.220.185.163,8080,2026-11-27,2026-12-11,2026-11-26T18:52:30.728137,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-137.220.185.191,8080,2026-11-26,2026-12-11,2026-11-29T16:12:49.226725,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-137.220.185.200,8080,2026-12-01,2026-12-11,2026-11-30T20:33:18.421076,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-138.249.133.120,8083,2026-11-18,2026-12-11,2026-11-27T15:47:12.436609,CyberStrikeAI,CyberStrikeAI,1.7.17,Costel Savulescu,AS63023,FI,Helsinki,vm16761.bit.hosting,favicon
-139.186.20.56,8080,2026-11-18,2026-12-11,2026-11-15T11:16:15.766239,CyberStrikeAI,CyberStrikeAI,1.7.9,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Chongqing,,favicon
-139.186.179.53,8080,2026-11-19,2026-12-11,2026-11-18T19:06:49.776358,CyberStrikeAI,CyberStrikeAI,1.7.9,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Chongqing,,favicon
+134.175.89.67,8080,2026-11-25,2026-12-12,2026-11-24T08:10:51.988403,CyberStrikeAI,CyberStrikeAI,1.7.17,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
+137.220.145.4,8090,2026-11-27,2026-12-12,2026-11-26T17:36:44.051576,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+137.220.145.99,8090,2026-11-27,2026-12-12,2026-11-26T14:03:11.753005,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+137.220.185.163,8080,2026-11-27,2026-12-12,2026-11-26T18:52:30.728137,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+137.220.185.191,8080,2026-11-26,2026-12-12,2026-11-29T16:12:49.226725,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+137.220.185.200,8080,2026-12-01,2026-12-12,2026-11-30T20:33:18.421076,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+138.249.133.120,8083,2026-11-18,2026-12-12,2026-11-27T15:47:12.436609,CyberStrikeAI,CyberStrikeAI,1.7.17,Costel Savulescu,AS63023,FI,Helsinki,vm16761.bit.hosting,favicon
+139.186.20.56,8080,2026-11-18,2026-12-12,2026-11-15T11:16:15.766239,CyberStrikeAI,CyberStrikeAI,1.7.9,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Chongqing,,favicon
+139.186.179.53,8080,2026-11-19,2026-12-12,2026-11-18T19:06:49.776358,CyberStrikeAI,CyberStrikeAI,1.7.9,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Chongqing,,favicon
 139.186.180.69,8080,2026-11-18,2026-12-11,2026-11-11T12:36:25.730653,CyberStrikeAI,CyberStrikeAI,1.7.9,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Chongqing,,favicon
-142.248.139.61,8080,2026-11-18,2026-12-11,2026-11-19T23:34:15.079715,CyberStrikeAI,CyberStrikeAI,1.7.24,"HONG KONG COMMUNICATIONS INTERNATIONAL CO.,LIMITED",AS137535,,,,favicon
-143.109.37.118,8080,2026-12-01,2026-12-11,2026-12-01T00:52:21.392060,CyberStrikeAI,CyberStrikeAI,,Internet Utilities NA LLC,AS140869,US,Orem,143-109-37-118.aceips.com,favicon
-146.56.196.158,8080,2026-12-03,2026-12-11,2026-12-02T12:23:48.922744,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Nanjing,,favicon
-146.56.214.29,8080,2026-12-02,2026-12-11,2026-12-01T12:39:10.841677,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Nanjing,,favicon
-146.56.219.58,8080,2026-12-08,2026-12-11,2026-12-07T12:34:08.007375,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Nanjing,,favicon
-146.56.230.121,8080,2026-12-08,2026-12-11,2026-12-07T12:36:30.737413,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Nanjing,,favicon
-146.56.234.110,8080,2026-12-08,2026-12-11,2026-12-07T12:33:31.358560,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Nanjing,,favicon
-147.92.35.112,443,2026-12-06,2026-12-11,2026-12-09T17:51:13.991825,CyberStrikeAI,CyberStrikeAI,1.8.0,DNC-HK,AS59371,HK,Tseung Kwan O,1.aiceshi8.com,favicon
-149.104.24.229,8081,2026-11-18,2026-12-11,2026-12-11T01:30:03.299632,CyberStrikeAI,CyberStrikeAI,,STARCLOUD GLOBAL PTE. LTD.,AS139659,HK,Harmony Garden,,favicon
-149.104.31.191,8080,2026-11-19,2026-12-11,2026-12-11T00:31:34.365814,CyberStrikeAI,CyberStrikeAI,1.8.1,STARCLOUD GLOBAL PTE. LTD.,AS139659,HK,Harmony Garden,,favicon
+142.248.139.61,8080,2026-11-18,2026-12-12,2026-11-19T23:34:15.079715,CyberStrikeAI,CyberStrikeAI,1.7.24,"HONG KONG COMMUNICATIONS INTERNATIONAL CO.,LIMITED",AS137535,,,,favicon
+143.109.37.118,8080,2026-12-01,2026-12-12,2026-12-01T00:52:21.392060,CyberStrikeAI,CyberStrikeAI,,Internet Utilities NA LLC,AS140869,US,Orem,143-109-37-118.aceips.com,favicon
+146.56.196.158,8080,2026-12-03,2026-12-12,2026-12-02T12:23:48.922744,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Nanjing,,favicon
+146.56.214.29,8080,2026-12-02,2026-12-12,2026-12-01T12:39:10.841677,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Nanjing,,favicon
+146.56.219.58,8080,2026-12-08,2026-12-12,2026-12-07T12:34:08.007375,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Nanjing,,favicon
+146.56.230.121,8080,2026-12-08,2026-12-12,2026-12-07T12:36:30.737413,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Nanjing,,favicon
+146.56.234.110,8080,2026-12-08,2026-12-12,2026-12-07T12:33:31.358560,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Nanjing,,favicon
+147.92.35.112,443,2026-12-06,2026-12-12,2026-12-09T17:51:13.991825,CyberStrikeAI,CyberStrikeAI,1.8.0,DNC-HK,AS59371,HK,Tseung Kwan O,1.aiceshi8.com,favicon
+147.92.35.113,443,2026-12-12,2026-12-12,2026-12-11T12:54:11.821031,CyberStrikeAI,CyberStrikeAI,1.8.0,DNC-HK,AS59371,HK,Tseung Kwan O,1.aiceshi8.com,favicon
+147.92.35.114,443,2026-12-12,2026-12-12,2026-12-12T02:53:42.391728,CyberStrikeAI,CyberStrikeAI,1.8.0,DNC-HK,AS59371,HK,Tseung Kwan O,1.aiceshi8.com,favicon
+149.104.24.229,8081,2026-11-18,2026-12-12,2026-12-11T22:00:15.717205,CyberStrikeAI,CyberStrikeAI,,STARCLOUD GLOBAL PTE. LTD.,AS139659,HK,Harmony Garden,,favicon
+149.104.31.191,8080,2026-11-19,2026-12-12,2026-12-11T00:31:34.365814,CyberStrikeAI,CyberStrikeAI,1.8.1,STARCLOUD GLOBAL PTE. LTD.,AS139659,HK,Harmony Garden,,favicon
 149.129.253.229,8080,2026-11-20,2026-12-11,2026-12-04T03:36:55.333086,CyberStrikeAI,CyberStrikeAI,1.7.18,"21/F, Ciputra World 1 (DBS Tower), JalanProf. DR. Satrio Kav 3-5, Jakarta 12940, Indonesia",AS45102,ID,Jakarta,,favicon
-152.175.230.140,8080,2026-11-18,2026-12-11,2026-11-15T05:35:21.710113,CyberStrikeAI,CyberStrikeAI,1.7.24,SAKURA LINK LIMITED,AS154321,CL,Santiago,Hosted-by.sakura.as,favicon
-154.8.176.131,8080,2026-12-03,2026-12-11,2026-12-02T03:37:00.017553,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
-154.12.94.78,8080,2026-11-18,2026-12-11,2026-12-10T01:34:30.995582,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cogent Communications, LLC",AS402506,US,Los Angeles,,favicon
-154.13.7.137,8080,2026-12-01,2026-12-11,2026-11-30T15:54:15.313704,CyberStrikeAI,CyberStrikeAI,1.7.24,NetLab Global,AS35251,US,Los Angeles,,favicon
-154.13.7.187,8080,2026-12-02,2026-12-11,2026-12-01T19:32:14.196013,CyberStrikeAI,CyberStrikeAI,1.7.24,NetLab Global,AS35251,US,Los Angeles,,favicon
-154.13.7.189,8080,2026-12-01,2026-12-11,2026-11-30T14:18:59.696258,CyberStrikeAI,CyberStrikeAI,1.7.24,NetLab Global,AS35251,US,Los Angeles,,favicon
-154.23.165.16,8080,2026-12-07,2026-12-11,2026-12-09T21:39:19.621405,CyberStrikeAI,CyberStrikeAI,,KURUN CLOUD INC,AS8796,US,Los Angeles,,favicon
-154.23.165.17,8080,2026-11-18,2026-12-11,2026-12-06T21:54:50.208663,CyberStrikeAI,CyberStrikeAI,,KURUN CLOUD INC,AS8796,US,Los Angeles,,favicon
-154.81.166.35,8080,2026-11-19,2026-12-11,2026-11-20T17:59:15.974872,CyberStrikeAI,CyberStrikeAI,1.8.0,Zillion Network Inc.,AS54801,US,San Jose,,favicon
-154.84.17.148,80,2026-11-18,2026-12-11,2026-12-08T04:50:41.457794,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cloudflare London, LLC",AS209242,JP,Tokyo,,favicon
-154.84.17.148,8080,2026-11-25,2026-12-11,2026-12-10T01:51:14.160385,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cloudflare London, LLC",AS209242,JP,Tokyo,,favicon
-154.84.17.213,443,2026-11-18,2026-12-11,2026-12-08T11:53:50.521561,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cloudflare London, LLC",AS209242,JP,Tokyo,10086.jp,favicon
-154.86.0.72,8080,2026-11-18,2026-12-11,2026-11-12T08:14:18.793027,CyberStrikeAI,CyberStrikeAI,1.7.24,"HONG KONG LIGHTLAYER TECHNOLOGY CO., LIMITED",AS139646,HK,Hong Kong,,favicon
-154.86.0.81,8080,2026-11-18,2026-12-11,2026-11-14T17:38:10.533437,CyberStrikeAI,CyberStrikeAI,1.7.24,"HONG KONG LIGHTLAYER TECHNOLOGY CO., LIMITED",AS139646,HK,Hong Kong,,favicon
-154.198.48.88,8080,2026-11-18,2026-12-11,2026-11-14T19:09:37.986132,CyberStrikeAI,CyberStrikeAI,1.7.24,Antbox Networks Limited,AS138995,HK,Tseung Kwan O,,favicon
-154.198.52.136,443,2026-12-10,2026-12-11,2026-12-09T07:21:36.391686,CyberStrikeAI,CyberStrikeAI,,Antbox Networks Limited,AS138995,US,Los Angeles,fku.newsnow.cfd,favicon
-154.201.82.193,8080,2026-11-18,2026-12-11,2026-12-06T22:10:06.315746,CyberStrikeAI,CyberStrikeAI,1.7.17,cognetcloud INC,AS401696,HK,Tseung Kwan O,,favicon
-154.211.92.219,8080,2026-11-26,2026-12-11,2026-11-28T06:05:17.426952,CyberStrikeAI,CyberStrikeAI,1.7.24,Tcloudnet,AS399077,US,San Jose,,favicon
-154.219.101.50,443,2026-11-18,2026-12-11,2026-12-03T08:37:42.525426,CyberStrikeAI,CyberStrikeAI,1.7.12,I LAYER LIMITED,AS137899,HK,Tseung Kwan O,cs.113438.xyz,favicon
-154.219.118.126,443,2026-11-18,2026-12-10,2026-12-09T18:35:38.517042,HNkejiAI,CyberStrikeAI,1.7.24,cognetcloud INC,AS401696,HK,Tseung Kwan O,www.ahshop.eu.cc,favicon
-154.219.118.126,8080,2026-11-18,2026-12-11,2026-12-06T06:09:48.440583,HNkejiAI,CyberStrikeAI,1.7.24,cognetcloud INC,AS401696,HK,Tseung Kwan O,,favicon
-154.219.118.213,8080,2026-11-30,2026-12-10,2026-11-29T09:05:21.624755,小金,CyberStrikeAI,,cognetcloud INC,AS401696,HK,Tseung Kwan O,,favicon
-156.225.25.222,8443,2026-11-18,2026-12-11,2026-11-20T22:34:17.694850,CyberStrikeAI,CyberStrikeAI,1.7.24,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
-156.233.235.164,8080,2026-11-20,2026-12-11,2026-12-11T00:19:20.018643,网刃 · 指挥台,CyberStrikeAI,,cognetcloud INC,AS401701,US,New York City,,favicon
-156.238.235.191,8085,2026-11-18,2026-12-11,2026-12-08T19:59:18.290470,CyberStrikeAI,CyberStrikeAI,1.7.20,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
-156.247.40.47,8080,2026-11-18,2026-12-11,2026-11-13T01:45:16.223629,CyberStrikeAI,CyberStrikeAI,1.7.24,"RedLuff, LLC",AS401739,HK,Hong Kong,,favicon
-158.220.104.61,8080,2026-11-18,2026-12-11,2026-11-14T19:13:30.648135,CyberStrikeAI,CyberStrikeAI,1.7.24,Contabo GmbH,AS51167,DE,Köln,vmi3423772.contaboserver.net,favicon
-158.220.114.59,443,2026-11-19,2026-12-11,2026-11-19T01:59:14.560119,CyberStrikeAI,CyberStrikeAI,1.7.17,Contabo GmbH,AS51167,DE,Düsseldorf,vmi3746447.contaboserver.net,favicon
-160.187.240.246,8080,2026-11-24,2026-12-10,2026-12-06T22:35:31.213792,CyberStrikeAI,CyberStrikeAI,1.7.22,NETVN Software Company Limited,AS135983,VN,Ho Chi Minh City,,favicon
-160.202.230.105,8080,2026-11-18,2026-12-11,2026-12-07T18:50:58.256008,CyberStrikeAI,CyberStrikeAI,1.7.17,"Hubei Feixun Network Co., Ltd",AS146817,CN,Hubei,,favicon
-161.33.139.8,8080,2026-12-08,2026-12-11,2026-12-09T15:31:26.363753,CyberStrikeAI,CyberStrikeAI,1.7.23,Oracle Corporation,AS31898,US,Austin,,favicon
-162.14.193.240,8080,2026-12-09,2026-12-11,2026-12-08T06:05:03.450370,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Chongqing,,favicon
-165.22.54.152,80,2026-11-29,2026-12-11,2026-11-28T03:52:02.950485,CyberStrikeAI,CyberStrikeAI,,"DigitalOcean, LLC",AS14061,SG,Singapore,,favicon
-166.0.23.237,80,2026-12-07,2026-12-11,2026-12-06T10:50:05.641389,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt (PL),AS149440,US,Beeville,166-0-23-237.ip.evoxt.io,favicon
-166.0.23.237,443,2026-12-07,2026-12-11,2026-12-06T15:51:16.335722,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt (PL),AS149440,US,Beeville,166-0-23-237.ip.evoxt.io,favicon
-166.0.150.126,8080,2026-12-03,2026-12-11,2026-12-02T04:31:34.880984,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt (FR),AS149440,US,New York City,166-0-150-126.ip.evoxt.io,favicon
-166.1.93.101,8080,2026-12-07,2026-12-10,2026-12-06T23:11:19.704867,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt (UK),AS149440,ES,Madrid,166-1-93-101.ip.evoxt.io,favicon
-167.17.186.84,443,2026-11-27,2026-12-11,2026-11-26T17:48:41.173454,CyberStrikeAI,CyberStrikeAI,,Baxet Group Inc.,AS26383,US,Northbrook,wa.168api.dpdns.org,favicon
-167.104.97.248,8080,2026-11-18,2026-12-11,2026-12-04T04:05:35.622043,CyberStrikeAI,CyberStrikeAI,1.0.0,Prinode AB,AS43969,US,Wilmington,,favicon
-167.104.99.17,8080,2026-11-28,2026-12-11,2026-12-11T00:26:27.843503,CyberStrikeAI,CyberStrikeAI,,Prinode AB,AS43969,US,Wilmington,,favicon
-167.104.101.174,8080,2026-11-19,2026-12-11,2026-12-10T15:04:13.745570,CyberStrikeAI,CyberStrikeAI,1.7.24,SIBERFY (PRIVATE) LIMITED,AS135598,US,Wilmington,,favicon
-168.76.121.74,443,2026-11-28,2026-12-11,2026-12-04T06:44:21.437637,CyberStrikeAI,CyberStrikeAI,1.8.0,Free State Education Department,AS137951,HK,Tseung Kwan O,a2.softdc.cn,favicon
-168.76.121.76,443,2026-12-03,2026-12-11,2026-12-02T15:30:22.551376,CyberStrikeAI,CyberStrikeAI,1.8.0,Free State Education Department,AS137951,HK,Tseung Kwan O,a2.softdc.cn,favicon
-168.76.121.77,443,2026-11-26,2026-12-11,2026-12-09T17:45:23.672576,CyberStrikeAI,CyberStrikeAI,1.8.0,Free State Education Department,AS137951,HK,Tseung Kwan O,a2.softdc.cn,favicon
-168.76.121.78,443,2026-12-05,2026-12-11,2026-12-05T21:18:39.203942,CyberStrikeAI,CyberStrikeAI,1.8.0,Free State Education Department,AS137951,HK,Tseung Kwan O,a2.softdc.cn,favicon
-169.58.108.177,8080,2026-12-01,2026-12-11,2026-11-30T14:44:35.604687,CyberStrikeAI,CyberStrikeAI,,Contabo GmbH,AS51167,US,Dallas,vmi3698716.contaboserver.net,favicon
-169.58.160.244,8080,2026-11-18,2026-12-11,2026-12-10T13:53:47.391705,CyberStrikeAI,CyberStrikeAI,1.7.23,Contabo GmbH,AS51167,US,Dallas,vmi3501595.contaboserver.net,favicon
-169.58.246.69,8080,2026-11-18,2026-12-11,2026-12-10T14:13:14.386877,CyberStrikeAI,CyberStrikeAI,1.7.24,Contabo GmbH,AS51167,US,Dallas,vmi3687342.contaboserver.net,favicon
-173.254.205.89,8080,2026-12-02,2026-12-11,2026-12-02T02:01:48.200070,CyberStrikeAI,CyberStrikeAI,1.7.24-src,RackNerd LLC,AS36352,US,Los Angeles,,favicon
-175.24.198.184,8080,2026-11-18,2026-12-11,2026-12-08T11:49:51.882763,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-175.24.198.184,8081,2026-11-18,2026-12-11,2026-12-03T03:31:26.696610,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
-175.27.222.174,8080,2026-12-02,2026-12-11,2026-12-01T09:44:57.013442,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Nanjing,,favicon
-175.178.100.28,52010,2026-11-26,2026-12-10,2026-11-25T15:32:53.115102,CyberStrikeAI,CyberStrikeAI,1.7.14,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-176.122.142.17,8080,2026-11-27,2026-12-11,2026-11-26T11:41:03.636691,CyberStrikeAI,CyberStrikeAI,1.7.17,Cluster Logic Inc,AS25820,US,Los Angeles,176.122.142.17.16clouds.com,favicon
-182.16.61.90,8080,2026-11-18,2026-12-10,2026-12-10T01:37:59.252217,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
-182.16.61.91,8080,2026-11-19,2026-12-11,2026-12-11T01:02:32.985319,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
-182.16.61.92,8080,2026-11-18,2026-12-10,2026-12-10T01:36:48.121839,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
-182.16.61.93,8080,2026-11-20,2026-12-11,2026-12-11T00:28:59.362940,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
+152.175.230.140,8080,2026-11-18,2026-12-12,2026-11-15T05:35:21.710113,CyberStrikeAI,CyberStrikeAI,1.7.24,SAKURA LINK LIMITED,AS154321,CL,Santiago,Hosted-by.sakura.as,favicon
+154.8.176.131,8080,2026-12-03,2026-12-12,2026-12-02T03:37:00.017553,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Beijing,,favicon
+154.12.94.78,8080,2026-11-18,2026-12-12,2026-12-11T04:58:59.931986,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cogent Communications, LLC",AS402506,US,Los Angeles,,favicon
+154.13.7.137,8080,2026-12-01,2026-12-12,2026-11-30T15:54:15.313704,CyberStrikeAI,CyberStrikeAI,1.7.24,NetLab Global,AS35251,US,Los Angeles,,favicon
+154.13.7.187,8080,2026-12-02,2026-12-12,2026-12-01T19:32:14.196013,CyberStrikeAI,CyberStrikeAI,1.7.24,NetLab Global,AS35251,US,Los Angeles,,favicon
+154.13.7.189,8080,2026-12-01,2026-12-12,2026-11-30T14:18:59.696258,CyberStrikeAI,CyberStrikeAI,1.7.24,NetLab Global,AS35251,US,Los Angeles,,favicon
+154.23.165.16,8080,2026-12-07,2026-12-12,2026-12-09T21:39:19.621405,CyberStrikeAI,CyberStrikeAI,,KURUN CLOUD INC,AS8796,US,Los Angeles,,favicon
+154.23.165.17,8080,2026-11-18,2026-12-12,2026-12-06T21:54:50.208663,CyberStrikeAI,CyberStrikeAI,,KURUN CLOUD INC,AS8796,US,Los Angeles,,favicon
+154.81.166.35,8080,2026-11-19,2026-12-12,2026-11-20T17:59:15.974872,CyberStrikeAI,CyberStrikeAI,1.8.0,Zillion Network Inc.,AS54801,US,San Jose,,favicon
+154.84.17.148,80,2026-11-18,2026-12-12,2026-12-08T04:50:41.457794,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cloudflare London, LLC",AS209242,JP,Tokyo,,favicon
+154.84.17.148,8080,2026-11-25,2026-12-12,2026-12-10T01:51:14.160385,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cloudflare London, LLC",AS209242,JP,Tokyo,,favicon
+154.84.17.213,443,2026-11-18,2026-12-12,2026-12-08T11:53:50.521561,CyberStrikeAI,CyberStrikeAI,1.7.24,"Cloudflare London, LLC",AS209242,JP,Tokyo,10086.jp,favicon
+154.86.0.72,8080,2026-11-18,2026-12-12,2026-11-12T08:14:18.793027,CyberStrikeAI,CyberStrikeAI,1.7.24,"HONG KONG LIGHTLAYER TECHNOLOGY CO., LIMITED",AS139646,HK,Hong Kong,,favicon
+154.86.0.81,8080,2026-11-18,2026-12-12,2026-11-14T17:38:10.533437,CyberStrikeAI,CyberStrikeAI,1.7.24,"HONG KONG LIGHTLAYER TECHNOLOGY CO., LIMITED",AS139646,HK,Hong Kong,,favicon
+154.198.48.88,8080,2026-11-18,2026-12-12,2026-11-14T19:09:37.986132,CyberStrikeAI,CyberStrikeAI,1.7.24,Antbox Networks Limited,AS138995,HK,Tseung Kwan O,,favicon
+154.198.52.136,443,2026-12-10,2026-12-12,2026-12-09T07:21:36.391686,CyberStrikeAI,CyberStrikeAI,,Antbox Networks Limited,AS138995,US,Los Angeles,fku.newsnow.cfd,favicon
+154.201.82.193,8080,2026-11-18,2026-12-12,2026-12-06T22:10:06.315746,CyberStrikeAI,CyberStrikeAI,1.7.17,cognetcloud INC,AS401696,HK,Tseung Kwan O,,favicon
+154.211.92.219,8080,2026-11-26,2026-12-12,2026-11-28T06:05:17.426952,CyberStrikeAI,CyberStrikeAI,1.7.24,Tcloudnet,AS399077,US,San Jose,,favicon
+154.219.101.50,443,2026-11-18,2026-12-12,2026-12-11T09:16:09.366437,CyberStrikeAI,CyberStrikeAI,1.7.12,cognetcloud INC,AS401701,HK,Tseung Kwan O,cs.113438.xyz,favicon
+154.219.103.173,8080,2026-12-12,2026-12-12,2026-12-11T18:08:27.269472,CyberStrikeAI,CyberStrikeAI,1.7.23,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
+154.219.118.126,8080,2026-11-18,2026-12-12,2026-12-06T06:09:48.440583,HNkejiAI,CyberStrikeAI,1.7.24,cognetcloud INC,AS401696,HK,Tseung Kwan O,,favicon
+156.225.25.222,8443,2026-11-18,2026-12-12,2026-11-20T22:34:17.694850,CyberStrikeAI,CyberStrikeAI,1.7.24,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
+156.233.235.164,8080,2026-11-20,2026-12-12,2026-12-11T00:19:20.018643,网刃 · 指挥台,CyberStrikeAI,,cognetcloud INC,AS401701,US,New York City,,favicon
+156.238.235.191,8085,2026-11-18,2026-12-12,2026-12-08T19:59:18.290470,CyberStrikeAI,CyberStrikeAI,1.7.20,cognetcloud INC,AS401701,HK,Tseung Kwan O,,favicon
+156.247.40.47,8080,2026-11-18,2026-12-12,2026-11-13T01:45:16.223629,CyberStrikeAI,CyberStrikeAI,1.7.24,"RedLuff, LLC",AS401739,HK,Hong Kong,,favicon
+158.220.104.61,8080,2026-11-18,2026-12-12,2026-11-14T19:13:30.648135,CyberStrikeAI,CyberStrikeAI,1.7.24,Contabo GmbH,AS51167,DE,Köln,vmi3423772.contaboserver.net,favicon
+158.220.114.59,443,2026-11-19,2026-12-12,2026-11-19T01:59:14.560119,CyberStrikeAI,CyberStrikeAI,1.7.17,Contabo GmbH,AS51167,DE,Düsseldorf,vmi3746447.contaboserver.net,favicon
+159.75.106.232,8080,2026-12-05,2026-12-12,2026-12-11T08:32:01.944230,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Guangzhou,,favicon
+160.202.230.105,8080,2026-11-18,2026-12-12,2026-12-07T18:50:58.256008,CyberStrikeAI,CyberStrikeAI,1.7.17,"Hubei Feixun Network Co., Ltd",AS146817,CN,Hubei,,favicon
+161.33.139.8,8080,2026-12-08,2026-12-12,2026-12-09T15:31:26.363753,CyberStrikeAI,CyberStrikeAI,1.7.23,Oracle Corporation,AS31898,US,Austin,,favicon
+162.14.193.240,8080,2026-12-09,2026-12-12,2026-12-08T06:05:03.450370,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent Cloud Computing (Beijing) Co., Ltd",AS45090,CN,Chongqing,,favicon
+165.22.54.152,80,2026-11-29,2026-12-12,2026-11-28T03:52:02.950485,CyberStrikeAI,CyberStrikeAI,,"DigitalOcean, LLC",AS14061,SG,Singapore,,favicon
+166.0.23.237,80,2026-12-07,2026-12-12,2026-12-06T10:50:05.641389,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt (PL),AS149440,US,Beeville,166-0-23-237.ip.evoxt.io,favicon
+166.0.23.237,443,2026-12-07,2026-12-12,2026-12-06T15:51:16.335722,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt (PL),AS149440,US,Beeville,166-0-23-237.ip.evoxt.io,favicon
+166.0.150.126,8080,2026-12-03,2026-12-12,2026-12-02T04:31:34.880984,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt (FR),AS149440,US,New York City,166-0-150-126.ip.evoxt.io,favicon
+167.17.186.84,443,2026-11-27,2026-12-12,2026-11-26T17:48:41.173454,CyberStrikeAI,CyberStrikeAI,,Baxet Group Inc.,AS26383,US,Northbrook,wa.168api.dpdns.org,favicon
+167.104.97.248,8080,2026-11-18,2026-12-12,2026-12-04T04:05:35.622043,CyberStrikeAI,CyberStrikeAI,1.0.0,Prinode AB,AS43969,US,Wilmington,,favicon
+167.104.99.17,8080,2026-11-28,2026-12-12,2026-12-11T18:07:13.156836,CyberStrikeAI,CyberStrikeAI,,Prinode AB,AS43969,US,Wilmington,,favicon
+167.104.101.174,8080,2026-11-19,2026-12-12,2026-12-10T15:04:13.745570,CyberStrikeAI,CyberStrikeAI,1.7.24,SIBERFY (PRIVATE) LIMITED,AS135598,US,Wilmington,,favicon
+168.76.121.74,443,2026-11-28,2026-12-12,2026-12-04T06:44:21.437637,CyberStrikeAI,CyberStrikeAI,1.8.0,Free State Education Department,AS137951,HK,Tseung Kwan O,a2.softdc.cn,favicon
+168.76.121.76,443,2026-12-03,2026-12-12,2026-12-02T15:30:22.551376,CyberStrikeAI,CyberStrikeAI,1.8.0,Free State Education Department,AS137951,HK,Tseung Kwan O,a2.softdc.cn,favicon
+168.76.121.77,443,2026-11-26,2026-12-12,2026-12-09T17:45:23.672576,CyberStrikeAI,CyberStrikeAI,1.8.0,Free State Education Department,AS137951,HK,Tseung Kwan O,a2.softdc.cn,favicon
+168.76.121.78,443,2026-12-05,2026-12-12,2026-12-05T21:18:39.203942,CyberStrikeAI,CyberStrikeAI,1.8.0,Free State Education Department,AS137951,HK,Tseung Kwan O,a2.softdc.cn,favicon
+169.58.108.177,8080,2026-12-01,2026-12-12,2026-11-30T14:44:35.604687,CyberStrikeAI,CyberStrikeAI,,Contabo GmbH,AS51167,US,Dallas,vmi3698716.contaboserver.net,favicon
+169.58.160.244,8080,2026-11-18,2026-12-12,2026-12-10T13:53:47.391705,CyberStrikeAI,CyberStrikeAI,1.7.23,Contabo GmbH,AS51167,US,Dallas,vmi3501595.contaboserver.net,favicon
+169.58.246.69,8080,2026-11-18,2026-12-12,2026-12-10T14:13:14.386877,CyberStrikeAI,CyberStrikeAI,1.7.24,Contabo GmbH,AS51167,US,Dallas,vmi3687342.contaboserver.net,favicon
+171.80.9.184,8099,2026-12-12,2026-12-12,2026-12-11T13:41:50.955063,CyberStrikeAI,CyberStrikeAI,1.8.0,CHINANET Hubei province network,AS151185,CN,Shanghai,,favicon
+173.254.205.89,8080,2026-12-02,2026-12-12,2026-12-02T02:01:48.200070,CyberStrikeAI,CyberStrikeAI,1.7.24-src,RackNerd LLC,AS36352,US,Los Angeles,,favicon
+175.24.198.184,8080,2026-11-18,2026-12-12,2026-12-08T11:49:51.882763,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+175.24.198.184,8081,2026-11-18,2026-12-12,2026-12-03T03:31:26.696610,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Shanghai,,favicon
+175.27.222.174,8080,2026-12-02,2026-12-12,2026-12-01T09:44:57.013442,CyberStrikeAI,CyberStrikeAI,1.8.0,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Nanjing,,favicon
+176.122.142.17,8080,2026-11-27,2026-12-12,2026-11-26T11:41:03.636691,CyberStrikeAI,CyberStrikeAI,1.7.17,Cluster Logic Inc,AS25820,US,Los Angeles,176.122.142.17.16clouds.com,favicon
+180.76.146.5,8080,2026-11-21,2026-12-12,2026-12-11T12:42:09.207918,CyberStrikeAI,CyberStrikeAI,1.7.18,"Beijing Baidu Netcom Science and Technology Co., Ltd.",AS38365,CN,Beijing,,favicon
+182.16.61.90,8080,2026-11-18,2026-12-12,2026-12-11T11:19:37.913506,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
+182.16.61.91,8080,2026-11-19,2026-12-12,2026-12-11T18:13:49.916369,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
+182.16.61.92,8080,2026-11-18,2026-12-12,2026-12-11T18:18:06.761381,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
+182.16.61.93,8080,2026-11-20,2026-12-12,2026-12-11T18:13:37.590980,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
 182.16.61.94,8080,2026-11-19,2026-12-11,2026-12-11T00:28:52.257554,CyberStrikeAI,CyberStrikeAI,,Netsec Limited,AS963,HK,Tseung Kwan O,,favicon
-182.214.108.179,8080,2026-11-18,2026-12-11,2026-11-29T00:11:32.096969,CyberStrikeAI,CyberStrikeAI,1.7.21,LG POWERCOMM,AS17858,KR,Seoul,,favicon
-182.254.194.177,8080,2026-12-10,2026-12-11,2026-12-09T12:38:06.775838,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
-182.255.44.70,8080,2026-11-21,2026-12-11,2026-12-09T11:13:17.244718,CyberStrikeAI,CyberStrikeAI,1.7.24,"Hong Kong YunLiFang Co., Limited",AS6134,HK,Hong Kong,,favicon
-185.213.61.47,8080,2026-12-05,2026-12-11,2026-12-04T03:48:19.483575,CyberStrikeAI,CyberStrikeAI,1.7.24,ICIDC LIMITED,AS138415,HK,Fortress Hill,,favicon
+182.214.108.179,8080,2026-11-18,2026-12-12,2026-11-29T00:11:32.096969,CyberStrikeAI,CyberStrikeAI,1.7.21,LG POWERCOMM,AS17858,KR,Seoul,,favicon
+182.254.194.177,8080,2026-12-10,2026-12-12,2026-12-09T12:38:06.775838,CyberStrikeAI,CyberStrikeAI,1.7.24,"Tencent cloud computing (Beijing) Co., Ltd.",AS45090,CN,Guangzhou,,favicon
+182.255.44.70,8080,2026-11-21,2026-12-12,2026-12-11T18:07:26.364230,CyberStrikeAI,CyberStrikeAI,1.7.24,"Hong Kong YunLiFang Co., Limited",AS6134,HK,Hong Kong,,favicon
+185.213.61.47,8080,2026-12-05,2026-12-12,2026-12-04T03:48:19.483575,CyberStrikeAI,CyberStrikeAI,1.7.24,ICIDC LIMITED,AS138415,HK,Fortress Hill,,favicon
 185.216.119.123,8080,2026-11-18,2026-12-11,2026-12-04T03:02:41.793886,CyberStrikeAI,CyberStrikeAI,1.7.24,Cloudie Limited,AS55933,HK,Tseung Kwan O,,favicon
-185.227.152.37,8080,2026-11-30,2026-12-11,2026-12-08T19:48:26.944837,CyberStrikeAI,CyberStrikeAI,1.7.24,"ANYUN INTERNET TECHNOLOGY (HONGKONG) CO.,LIMITED",AS55933,HK,Tseung Kwan O,,favicon
-185.228.137.165,443,2026-12-04,2026-12-11,2026-12-03T21:14:16.836934,CyberStrikeAI,CyberStrikeAI,1.6.31,netcup GmbH,AS197540,DE,Nürnberg,"v2202605360961462457.bestsrv.de,status.tarxf.com",favicon
-189.13.222.220,8790,2026-12-07,2026-12-11,2026-12-06T12:14:33.474581,CyberStrikeAI,CyberStrikeAI,,NetO Corp,AS54801,BR,São Paulo,,favicon
-189.105.72.245,8080,2026-11-18,2026-12-11,2026-11-21T04:35:50.644134,CyberStrikeAI,CyberStrikeAI,1.8.0,HGC Global Communications Limited,AS979,BR,Ilhéus,,favicon
-191.44.109.26,8080,2026-11-18,2026-12-11,2026-11-17T16:05:03.651819,CyberStrikeAI,CyberStrikeAI,1.7.24,Datagio Systems Ltd.,AS198550,US,Fort Lauderdale,,favicon
-192.129.145.15,8080,2026-11-18,2026-12-11,2026-11-14T07:30:15.694750,CyberStrikeAI,CyberStrikeAI,1.7.24,RackNerd LLC,AS36352,US,Dallas,,favicon
-192.227.227.207,8080,2026-11-18,2026-12-11,2026-11-19T14:37:11.030683,CyberStrikeAI,CyberStrikeAI,1.7.17,HostPapa,AS36352,US,Buffalo,192-227-227-207-host.colocrossing.com,favicon
-192.236.166.73,8080,2026-11-18,2026-12-11,2026-11-15T11:08:08.619948,CyberStrikeAI,CyberStrikeAI,1.7.17,HostPapa,AS36352,US,Dallas,,favicon
-192.236.166.73,8090,2026-11-18,2026-12-11,2026-11-19T07:32:32.905434,CyberStrikeAI,CyberStrikeAI,1.7.17,HostPapa,AS36352,US,Dallas,,favicon
-192.236.187.44,443,2026-11-18,2026-12-11,2026-11-20T20:39:19.379789,CyberStrikeAI,CyberStrikeAI,1.7.20,HostPapa,AS36352,US,Dallas,,favicon
-192.238.128.161,8081,2026-11-30,2026-12-11,2026-11-29T16:10:20.237704,CyberStrikeAI,CyberStrikeAI,,SpeedVM Network Group LLC,AS138995,HK,Hong Kong,,favicon
-192.253.229.28,6688,2026-11-18,2026-12-11,2026-11-14T20:25:47.614007,CyberStrikeAI,CyberStrikeAI,1.7.24,"Integen, Inc",AS152194,HK,Tseung Kwan O,,favicon
-192.253.229.28,8080,2026-11-18,2026-12-11,2026-12-07T04:10:20.614674,CyberStrikeAI,CyberStrikeAI,1.7.24,"Integen, Inc",AS152194,HK,Tseung Kwan O,,favicon
-192.253.229.113,8080,2026-11-18,2026-12-11,2026-12-08T07:34:16.402376,CyberStrikeAI,CyberStrikeAI,1.7.24,"Integen, Inc",AS152194,HK,Tseung Kwan O,,favicon
-192.255.230.190,80,2026-11-23,2026-12-11,2026-12-09T23:57:40.269253,CyberStrikeAI,CyberStrikeAI,1.8.4,RackNerd LLC,AS36352,US,Dallas,,favicon
-192.255.230.190,8443,2026-11-18,2026-12-11,2026-11-20T05:54:22.272704,CyberStrikeAI,CyberStrikeAI,1.8.0,HostPapa,AS36352,US,Dallas,,favicon
-193.160.32.149,8080,2026-11-18,2026-12-11,2026-11-22T07:11:34.478148,CyberStrikeAI,CyberStrikeAI,1.7.20,Shock Hosting LLC,AS206216,US,San Jose,,favicon
-193.160.32.154,1235,2026-11-18,2026-12-11,2026-11-27T15:12:22.232821,CyberStrikeAI,CyberStrikeAI,1.7.23,Shock Hosting LLC,AS206216,US,San Jose,,favicon
-194.59.30.207,8080,2026-11-18,2026-12-11,2026-11-18T09:47:09.572734,CyberStrikeAI,CyberStrikeAI,1.7.17,Virtuo Networks France SAS,AS399486,FR,Paris,,favicon
-198.2.236.115,80,2026-11-30,2026-12-11,2026-11-29T12:55:59.555456,CyberStrikeAI,CyberStrikeAI,1.8.0,PEG TECH INC,AS54600,US,San Jose,,favicon
-198.12.96.31,8080,2026-11-18,2026-12-11,2026-11-24T01:17:16.665808,CyberStrikeAI,CyberStrikeAI,1.7.24,HostPapa,AS36352,US,Elk Grove Village,198-12-96-31-host.colocrossing.com,favicon
-198.13.159.101,8080,2026-11-18,2026-12-11,2026-11-14T06:56:07.540820,CyberStrikeAI,CyberStrikeAI,1.7.24,BL Networks,AS399629,CA,Montréal,,favicon
-198.44.179.90,443,2026-11-18,2026-12-11,2026-12-03T20:39:01.042039,摸金校尉 v2.0,CyberStrikeAI,2.0,VpsQuan L.L.C.,AS154321,HK,Tseung Kwan O,mojin.uwxnaeh.kdns.fr,favicon
-198.105.126.28,8080,2026-11-30,2026-12-11,2026-12-01T17:56:39.219462,CyberStrikeAI,Ncat http proxy,,Evoxt Enterprise,AS149440,US,Los Angeles,198-105-126-28.ip.evoxt.io,favicon
-199.47.242.104,8085,2026-11-18,2026-12-11,2026-11-14T09:19:45.013060,CyberStrikeAI,CyberStrikeAI,1.7.24,HostDZire Web Services Private Limited,AS60781,CA,Cambridge,,favicon
-199.115.194.39,8080,2026-12-05,2026-12-11,2026-12-04T18:09:52.534055,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt.com,AS149440,US,Hidden Hills,199-115-194-39.ip.evoxt.io,favicon
-199.115.194.130,8080,2026-12-06,2026-12-11,2026-12-07T04:10:12.413600,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt.com,AS149440,US,Houston,199-115-194-130.ip.evoxt.io,favicon
-199.115.194.130,8443,2026-12-09,2026-12-11,2026-12-09T02:58:35.953396,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt.com,AS149440,US,Houston,199-115-194-130.ip.evoxt.io,favicon
-202.61.130.54,80,2026-12-09,2026-12-11,2026-12-08T12:01:14.224428,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-202.61.130.54,443,2026-11-18,2026-12-11,2026-12-11T01:03:39.211618,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-202.61.130.54,8080,2026-11-30,2026-12-11,2026-12-04T03:02:29.891031,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-202.61.130.180,443,2026-12-11,2026-12-11,2026-12-10T05:05:14.790011,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+185.227.152.37,8080,2026-11-30,2026-12-12,2026-12-08T19:48:26.944837,CyberStrikeAI,CyberStrikeAI,1.7.24,"ANYUN INTERNET TECHNOLOGY (HONGKONG) CO.,LIMITED",AS55933,HK,Tseung Kwan O,,favicon
+185.228.137.165,443,2026-12-04,2026-12-12,2026-12-03T21:14:16.836934,CyberStrikeAI,CyberStrikeAI,1.6.31,netcup GmbH,AS197540,DE,Nürnberg,"v2202605360961462457.bestsrv.de,status.tarxf.com",favicon
+189.13.222.220,8790,2026-12-07,2026-12-12,2026-12-06T12:14:33.474581,CyberStrikeAI,CyberStrikeAI,,NetO Corp,AS54801,BR,São Paulo,,favicon
+189.105.72.245,8080,2026-11-18,2026-12-12,2026-11-21T04:35:50.644134,CyberStrikeAI,CyberStrikeAI,1.8.0,HGC Global Communications Limited,AS979,BR,Ilhéus,,favicon
+191.44.109.26,8080,2026-11-18,2026-12-12,2026-11-17T16:05:03.651819,CyberStrikeAI,CyberStrikeAI,1.7.24,Datagio Systems Ltd.,AS198550,US,Fort Lauderdale,,favicon
+192.129.145.15,8080,2026-11-18,2026-12-12,2026-11-14T07:30:15.694750,CyberStrikeAI,CyberStrikeAI,1.7.24,RackNerd LLC,AS36352,US,Dallas,,favicon
+192.227.227.207,8080,2026-11-18,2026-12-12,2026-11-19T14:37:11.030683,CyberStrikeAI,CyberStrikeAI,1.7.17,HostPapa,AS36352,US,Buffalo,192-227-227-207-host.colocrossing.com,favicon
+192.236.166.73,8080,2026-11-18,2026-12-12,2026-11-15T11:08:08.619948,CyberStrikeAI,CyberStrikeAI,1.7.17,HostPapa,AS36352,US,Dallas,,favicon
+192.236.166.73,8090,2026-11-18,2026-12-12,2026-11-19T07:32:32.905434,CyberStrikeAI,CyberStrikeAI,1.7.17,HostPapa,AS36352,US,Dallas,,favicon
+192.236.187.44,443,2026-11-18,2026-12-12,2026-11-20T20:39:19.379789,CyberStrikeAI,CyberStrikeAI,1.7.20,HostPapa,AS36352,US,Dallas,,favicon
+192.238.128.161,8081,2026-11-30,2026-12-12,2026-11-29T16:10:20.237704,CyberStrikeAI,CyberStrikeAI,,SpeedVM Network Group LLC,AS138995,HK,Hong Kong,,favicon
+192.253.229.28,6688,2026-11-18,2026-12-12,2026-11-14T20:25:47.614007,CyberStrikeAI,CyberStrikeAI,1.7.24,"Integen, Inc",AS152194,HK,Tseung Kwan O,,favicon
+192.253.229.28,8080,2026-11-18,2026-12-12,2026-12-07T04:10:20.614674,CyberStrikeAI,CyberStrikeAI,1.7.24,"Integen, Inc",AS152194,HK,Tseung Kwan O,,favicon
+192.253.229.113,8080,2026-11-18,2026-12-12,2026-12-08T07:34:16.402376,CyberStrikeAI,CyberStrikeAI,1.7.24,"Integen, Inc",AS152194,HK,Tseung Kwan O,,favicon
+192.255.230.190,80,2026-11-23,2026-12-12,2026-12-09T23:57:40.269253,CyberStrikeAI,CyberStrikeAI,1.8.4,RackNerd LLC,AS36352,US,Dallas,,favicon
+192.255.230.190,8443,2026-11-18,2026-12-12,2026-11-20T05:54:22.272704,CyberStrikeAI,CyberStrikeAI,1.8.0,HostPapa,AS36352,US,Dallas,,favicon
+193.160.32.149,8080,2026-11-18,2026-12-12,2026-11-22T07:11:34.478148,CyberStrikeAI,CyberStrikeAI,1.7.20,Shock Hosting LLC,AS206216,US,San Jose,,favicon
+193.160.32.154,1235,2026-11-18,2026-12-12,2026-11-27T15:12:22.232821,CyberStrikeAI,CyberStrikeAI,1.7.23,Shock Hosting LLC,AS206216,US,San Jose,,favicon
+194.59.30.207,8080,2026-11-18,2026-12-12,2026-11-18T09:47:09.572734,CyberStrikeAI,CyberStrikeAI,1.7.17,Virtuo Networks France SAS,AS399486,FR,Paris,,favicon
+198.2.236.115,80,2026-11-30,2026-12-12,2026-11-29T12:55:59.555456,CyberStrikeAI,CyberStrikeAI,1.8.0,PEG TECH INC,AS54600,US,San Jose,,favicon
+198.12.96.31,8080,2026-11-18,2026-12-12,2026-11-24T01:17:16.665808,CyberStrikeAI,CyberStrikeAI,1.7.24,HostPapa,AS36352,US,Elk Grove Village,198-12-96-31-host.colocrossing.com,favicon
+198.13.159.101,8080,2026-11-18,2026-12-12,2026-11-14T06:56:07.540820,CyberStrikeAI,CyberStrikeAI,1.7.24,BL Networks,AS399629,CA,Montréal,,favicon
+198.44.179.90,443,2026-11-18,2026-12-12,2026-12-03T20:39:01.042039,摸金校尉 v2.0,CyberStrikeAI,2.0,VpsQuan L.L.C.,AS154321,HK,Tseung Kwan O,mojin.uwxnaeh.kdns.fr,favicon
+198.105.126.28,8080,2026-11-30,2026-12-12,2026-12-01T17:56:39.219462,CyberStrikeAI,Ncat http proxy,,Evoxt Enterprise,AS149440,US,Los Angeles,198-105-126-28.ip.evoxt.io,favicon
+199.47.242.104,8085,2026-11-18,2026-12-12,2026-11-14T09:19:45.013060,CyberStrikeAI,CyberStrikeAI,1.7.24,HostDZire Web Services Private Limited,AS60781,CA,Cambridge,,favicon
+199.115.194.39,8080,2026-12-05,2026-12-12,2026-12-04T18:09:52.534055,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt.com,AS149440,US,Hidden Hills,199-115-194-39.ip.evoxt.io,favicon
+199.115.194.130,8080,2026-12-06,2026-12-12,2026-12-07T04:10:12.413600,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt.com,AS149440,US,Houston,199-115-194-130.ip.evoxt.io,favicon
+199.115.194.130,8443,2026-12-09,2026-12-12,2026-12-09T02:58:35.953396,CyberStrikeAI,CyberStrikeAI,1.7.24,Evoxt.com,AS149440,US,Houston,199-115-194-130.ip.evoxt.io,favicon
+202.61.130.54,80,2026-12-09,2026-12-12,2026-12-11T09:16:51.592421,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+202.61.130.54,443,2026-11-18,2026-12-12,2026-12-11T01:03:39.211618,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+202.61.130.54,8080,2026-11-30,2026-12-12,2026-12-04T03:02:29.891031,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+202.61.130.180,443,2026-12-11,2026-12-12,2026-12-10T05:05:14.790011,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
 202.61.139.26,8080,2026-12-09,2026-12-11,2026-12-08T12:39:26.731147,CyberStrikeAI,CyberStrikeAI,1.8.1,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-202.61.139.135,8080,2026-12-05,2026-12-10,2026-12-06T00:20:41.380363,CyberStrikeAI,CyberStrikeAI,1.8.1,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-202.61.140.53,443,2026-12-11,2026-12-11,2026-12-11T00:42:05.063860,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
-202.79.168.28,8080,2026-11-25,2026-12-11,2026-11-24T11:27:24.491094,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-202.79.168.29,443,2026-11-21,2026-12-11,2026-11-20T09:00:21.228533,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,www.ugskbbdkjdh.shop,favicon
-202.79.168.36,443,2026-11-22,2026-12-11,2026-11-21T22:48:08.661607,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,www.ugskbbdkjdh.shop,favicon
-202.79.168.55,443,2026-11-22,2026-12-11,2026-11-22T00:58:36.719846,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,www.ugskbbdkjdh.shop,favicon
-202.79.168.55,8080,2026-11-22,2026-12-11,2026-11-21T08:40:04.315518,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-202.79.168.181,80,2026-12-03,2026-12-11,2026-12-02T20:42:17.275192,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-202.79.168.181,8080,2026-12-09,2026-12-11,2026-12-09T09:04:06.529633,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-202.79.168.202,80,2026-12-05,2026-12-11,2026-12-04T13:04:34.452511,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
-202.79.175.54,8080,2026-12-10,2026-12-11,2026-12-09T11:17:09.350758,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+202.61.140.53,443,2026-12-11,2026-12-12,2026-12-11T00:42:05.063860,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,JP,Tokyo,,favicon
+202.79.168.28,8080,2026-11-25,2026-12-12,2026-11-24T11:27:24.491094,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+202.79.168.29,443,2026-11-21,2026-12-12,2026-11-20T09:00:21.228533,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,www.ugskbbdkjdh.shop,favicon
+202.79.168.36,443,2026-11-22,2026-12-12,2026-11-21T22:48:08.661607,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,www.ugskbbdkjdh.shop,favicon
+202.79.168.55,443,2026-11-22,2026-12-12,2026-11-22T00:58:36.719846,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,www.ugskbbdkjdh.shop,favicon
+202.79.168.55,8080,2026-11-22,2026-12-12,2026-11-21T08:40:04.315518,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+202.79.168.181,80,2026-12-03,2026-12-12,2026-12-02T20:42:17.275192,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+202.79.168.181,8080,2026-12-09,2026-12-12,2026-12-09T09:04:06.529633,CyberStrikeAI,CyberStrikeAI,,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+202.79.168.202,80,2026-12-05,2026-12-12,2026-12-04T13:04:34.452511,CyberStrikeAI,CyberStrikeAI,1.7.24,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
+202.79.175.54,443,2026-12-12,2026-12-12,2026-12-11T22:23:29.208564,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,qpl.cc.cd,favicon
+202.79.175.54,8080,2026-12-10,2026-12-12,2026-12-09T11:17:09.350758,CyberStrikeAI,CyberStrikeAI,1.8.0,CTG Server Ltd.,AS152194,HK,Tseung Kwan O,,favicon
 202.95.9.50,8080,2026-12-01,2026-12-11,2026-11-30T12:13:34.114617,CyberStrikeAI,CyberStrikeAI,1.8.0,RACKIP CONSULTANCY PTE. LTD.,AS152194,HK,Tseung Kwan O,,favicon
-202.95.9.54,8080,2026-12-11,2026-12-11,2026-12-10T14:54:27.242306,CyberStrikeAI,CyberStrikeAI,1.8.0,RACKIP CONSULTANCY PTE. LTD.,AS152194,HK,Tseung Kwan O,,favicon
-202.95.9.223,80,2026-12-03,2026-12-11,2026-12-07T07:05:30.708058,CyberStrikeAI,CyberStrikeAI,,RACKIP CONSULTANCY PTE. LTD.,AS152194,HK,Tseung Kwan O,,favicon
-202.182.102.4,8080,2026-11-18,2026-12-11,2026-11-23T05:20:51.419682,CyberStrikeAI,CyberStrikeAI,1.7.24,TYO_VULTR_CUST,AS20473,JP,Ōi,202.182.102.4.vultrusercontent.com,favicon
-202.182.117.222,8080,2026-11-18,2026-12-11,2026-11-24T15:01:01.793979,CyberStrikeAI,CyberStrikeAI,1.7.24,TYO_VULTR_CUST,AS20473,JP,Ōi,202.182.117.222.vultrusercontent.com,favicon
-203.88.123.214,8080,2026-11-30,2026-12-11,2026-12-11T00:25:34.093992,CyberStrikeAI,CyberStrikeAI,,5G NETWORK OPERATIONS PTY LTD,AS35916,AU,Melbourne,,favicon
-203.146.170.20,8080,2026-11-27,2026-12-11,2026-12-08T07:21:57.806865,CyberStrikeAI,CyberStrikeAI,1.7.24,CSLOXINFO-IDC,AS9891,TH,Bangkok,mail.thaimailservice.com,favicon
-203.160.52.37,8080,2026-11-29,2026-12-11,2026-12-04T03:39:14.661119,CyberStrikeAI,CyberStrikeAI,1.7.24,sleep Limited,AS55933,CN,Futian,spk.laws.ms,favicon
-203.160.52.105,9443,2026-11-28,2026-12-11,2026-12-07T12:29:19.867402,CyberStrikeAI,CyberStrikeAI,1.7.24,sleep Limited,AS55933,CN,Futian,spk.laws.ms,favicon
-203.160.52.116,8080,2026-11-18,2026-12-11,2026-12-10T13:50:54.214371,CyberStrikeAI,CyberStrikeAI,1.8.0,sleep Limited,AS55933,CN,Futian,spk.laws.ms,favicon
-203.160.52.218,8080,2026-11-18,2026-12-11,2026-11-15T13:52:56.321818,CyberStrikeAI,CyberStrikeAI,1.7.24,sleep Limited,AS55933,CN,Futian,spk.laws.ms,favicon
-203.160.54.208,8080,2026-11-27,2026-12-11,2026-12-11T00:22:42.149730,CyberStrikeAI,CyberStrikeAI,1.7.24,sleep Limited,AS55933,HK,Tseung Kwan O,spk.laws.ms,favicon
-203.168.131.134,9080,2026-12-11,2026-12-11,2026-12-10T21:04:19.805612,CyberStrikeAI,CyberStrikeAI,1.8.0,DCIPL-SG,AS135074,HK,Tseung Kwan O,,favicon
-204.44.110.115,80,2026-11-18,2026-12-11,2026-11-16T04:49:53.678335,CyberStrikeAI,CyberStrikeAI,1.7.16,HostPapa,AS36352,US,Buffalo,204-44-110-115-host.colocrossing.com,favicon
+202.95.9.54,8080,2026-12-11,2026-12-12,2026-12-10T14:54:27.242306,CyberStrikeAI,CyberStrikeAI,1.8.0,RACKIP CONSULTANCY PTE. LTD.,AS152194,HK,Tseung Kwan O,,favicon
+202.95.9.223,80,2026-12-03,2026-12-12,2026-12-07T07:05:30.708058,CyberStrikeAI,CyberStrikeAI,,RACKIP CONSULTANCY PTE. LTD.,AS152194,HK,Tseung Kwan O,,favicon
+202.182.102.4,8080,2026-11-18,2026-12-12,2026-11-23T05:20:51.419682,CyberStrikeAI,CyberStrikeAI,1.7.24,TYO_VULTR_CUST,AS20473,JP,Ōi,202.182.102.4.vultrusercontent.com,favicon
+202.182.117.222,8080,2026-11-18,2026-12-12,2026-11-24T15:01:01.793979,CyberStrikeAI,CyberStrikeAI,1.7.24,TYO_VULTR_CUST,AS20473,JP,Ōi,202.182.117.222.vultrusercontent.com,favicon
+203.88.123.214,8080,2026-11-30,2026-12-12,2026-12-11T12:10:36.405651,CyberStrikeAI,CyberStrikeAI,,5G NETWORK OPERATIONS PTY LTD,AS35916,AU,Melbourne,,favicon
+203.146.170.20,8080,2026-11-27,2026-12-12,2026-12-08T07:21:57.806865,CyberStrikeAI,CyberStrikeAI,1.7.24,CSLOXINFO-IDC,AS9891,TH,Bangkok,mail.thaimailservice.com,favicon
+203.160.52.37,8080,2026-11-29,2026-12-12,2026-12-04T03:39:14.661119,CyberStrikeAI,CyberStrikeAI,1.7.24,sleep Limited,AS55933,CN,Futian,spk.laws.ms,favicon
+203.160.52.105,9443,2026-11-28,2026-12-12,2026-12-07T12:29:19.867402,CyberStrikeAI,CyberStrikeAI,1.7.24,sleep Limited,AS55933,CN,Futian,spk.laws.ms,favicon
+203.160.52.116,8080,2026-11-18,2026-12-12,2026-12-10T13:50:54.214371,CyberStrikeAI,CyberStrikeAI,1.8.0,sleep Limited,AS55933,CN,Futian,spk.laws.ms,favicon
+203.160.52.218,8080,2026-11-18,2026-12-12,2026-11-15T13:52:56.321818,CyberStrikeAI,CyberStrikeAI,1.7.24,sleep Limited,AS55933,CN,Futian,spk.laws.ms,favicon
+203.160.54.208,8080,2026-11-27,2026-12-12,2026-12-11T11:18:07.726751,CyberStrikeAI,CyberStrikeAI,1.7.24,sleep Limited,AS55933,HK,Tseung Kwan O,spk.laws.ms,favicon
+203.168.131.134,9080,2026-12-11,2026-12-12,2026-12-10T21:04:19.805612,CyberStrikeAI,CyberStrikeAI,1.8.0,DCIPL-SG,AS135074,HK,Tseung Kwan O,,favicon
+204.44.110.115,80,2026-11-18,2026-12-12,2026-11-16T04:49:53.678335,CyberStrikeAI,CyberStrikeAI,1.7.16,HostPapa,AS36352,US,Buffalo,204-44-110-115-host.colocrossing.com,favicon
 204.194.48.29,443,2026-11-26,2026-12-11,2026-12-03T04:51:56.118129,CyberStrikeAI,CyberStrikeAI,,Decision Focus Incorporated,AS140869,US,Los Altos,axis.blueoakassets.com,favicon
 204.194.50.61,8080,2026-11-18,2026-12-11,2026-12-10T15:15:13.069012,CyberStrikeAI,CyberStrikeAI,1.7.24,Decision Focus Incorporated,AS140869,US,Los Altos,,favicon
-204.194.51.64,8081,2026-11-18,2026-12-11,2026-12-04T10:00:55.043145,CyberStrikeAI,CyberStrikeAI,1.8.1,Decision Focus Incorporated,AS140869,US,Los Altos,,favicon
-204.194.54.148,8080,2026-12-07,2026-12-11,2026-12-09T11:27:46.782792,CyberStrikeAI,CyberStrikeAI,1.8.0,Decision Focus Incorporated,AS140869,US,Los Altos,,favicon
-206.119.178.109,443,2026-12-01,2026-12-11,2026-11-30T03:29:30.518222,CyberStrikeAI,CyberStrikeAI,1.8.1,"Cogent Communications, LLC",AS133199,HK,Tseung Kwan O,,favicon
-206.119.178.117,80,2026-11-28,2026-12-11,2026-11-27T16:08:14.874122,CyberStrikeAI,CyberStrikeAI,,"Cogent Communications, LLC",AS133199,HK,Tseung Kwan O,,favicon
-206.119.178.117,443,2026-11-27,2026-12-11,2026-11-28T01:49:47.027167,CyberStrikeAI,CyberStrikeAI,,"Cogent Communications, LLC",AS133199,HK,Tseung Kwan O,xuanshuo.shop,favicon
-207.57.125.53,443,2026-11-18,2026-12-10,2026-11-10T18:25:58.151925,CyberStrikeAI,CyberStrikeAI,1.7.18,"NTT America, Inc.",AS139659,US,Englewood,,favicon
-209.126.10.129,8080,2026-11-21,2026-12-11,2026-11-28T16:16:40.244385,CyberStrikeAI,CyberStrikeAI,1.7.24,Contabo Inc.,AS40021,US,St. Louis,vmi3684992.contaboserver.net,favicon
-211.58.97.98,8080,2026-12-05,2026-12-11,2026-12-04T08:29:58.649686,CyberStrikeAI,CyberStrikeAI,1.7.24,SK Broadband Co Ltd,AS9318,KR,Seoul,,favicon
-211.101.246.154,8099,2026-12-03,2026-12-11,2026-12-04T21:27:32.128083,CyberStrikeAI,CyberStrikeAI,1.8.0,China Internet Network Information Center,AS58519,CN,Beijing,,favicon
-212.86.125.157,8168,2026-11-23,2026-12-11,2026-11-22T06:56:27.092448,CyberStrikeAI,CyberStrikeAI,1.7.24,Sollutium-NL SOLLUTIUM EU Sp z.o.o.,AS43641,UA,Dobropillia,dedicated.sollutium.com,favicon
-213.111.146.50,8080,2026-12-06,2026-12-11,2026-12-06T02:44:34.932882,CyberStrikeAI,CyberStrikeAI,1.8.0,Sollutium-NL SOLLUTIUM EU Sp z.o.o.,AS43641,NL,Lelystad,yui-2387.1146.simplifiedhomesolution.com,favicon
-213.152.183.92,443,2026-12-02,2026-12-11,2026-12-01T07:56:53.243253,AI,CyberStrikeAI,1.8.0,Global Layer B.V.,AS49453,NL,Volendam,"www.qpl.cc.cd,connected-by.global-layer.com",favicon
-217.60.38.222,8000,2026-12-11,2026-12-11,2026-12-10T03:41:30.104193,CyberStrikeAI,CyberStrikeAI,1.7.18,CGI GLOBAL LIMITED,AS56971,JP,Tokyo,,favicon
-218.146.39.65,8080,2026-11-30,2026-12-11,2026-12-05T02:22:49.223607,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
-218.146.41.156,8080,2026-12-01,2026-12-11,2026-11-30T11:13:15.221332,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Gwangmyeong,,favicon
-221.128.252.237,8080,2026-12-11,2026-12-11,2026-12-10T23:49:40.535178,CyberStrikeAI,CyberStrikeAI,1.7.24,Beijing Chang Ying Netowrk Service Co.Ltd,AS18180,HK,Tseung Kwan O,,favicon
-221.128.252.244,8080,2026-12-08,2026-12-11,2026-12-07T03:06:54.770042,CyberStrikeAI,CyberStrikeAI,1.7.24,Beijing Chang Ying Netowrk Service Co.Ltd,AS18180,HK,Tseung Kwan O,,favicon
-221.150.78.243,8080,2026-11-27,2026-12-11,2026-11-27T01:26:10.312923,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
-222.112.70.61,8080,2026-12-07,2026-12-11,2026-12-06T20:32:04.860008,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
+204.194.51.64,8081,2026-11-18,2026-12-12,2026-12-11T22:01:40.083375,CyberStrikeAI,CyberStrikeAI,1.8.1,Decision Focus Incorporated,AS140869,US,Los Altos,,favicon
+204.194.54.148,8080,2026-12-07,2026-12-12,2026-12-09T11:27:46.782792,CyberStrikeAI,CyberStrikeAI,1.8.0,Decision Focus Incorporated,AS140869,US,Los Altos,,favicon
+206.119.178.109,443,2026-12-01,2026-12-12,2026-11-30T03:29:30.518222,CyberStrikeAI,CyberStrikeAI,1.8.1,"Cogent Communications, LLC",AS133199,HK,Tseung Kwan O,,favicon
+206.119.178.117,80,2026-11-28,2026-12-12,2026-11-27T16:08:14.874122,CyberStrikeAI,CyberStrikeAI,,"Cogent Communications, LLC",AS133199,HK,Tseung Kwan O,,favicon
+206.119.178.117,443,2026-11-27,2026-12-12,2026-11-28T01:49:47.027167,CyberStrikeAI,CyberStrikeAI,,"Cogent Communications, LLC",AS133199,HK,Tseung Kwan O,xuanshuo.shop,favicon
+209.126.10.129,8080,2026-11-21,2026-12-12,2026-11-28T16:16:40.244385,CyberStrikeAI,CyberStrikeAI,1.7.24,Contabo Inc.,AS40021,US,St. Louis,vmi3684992.contaboserver.net,favicon
+211.58.97.98,8080,2026-12-05,2026-12-12,2026-12-04T08:29:58.649686,CyberStrikeAI,CyberStrikeAI,1.7.24,SK Broadband Co Ltd,AS9318,KR,Seoul,,favicon
+211.101.246.154,8099,2026-12-03,2026-12-12,2026-12-04T21:27:32.128083,CyberStrikeAI,CyberStrikeAI,1.8.0,China Internet Network Information Center,AS58519,CN,Beijing,,favicon
+212.86.125.157,8168,2026-11-23,2026-12-12,2026-11-22T06:56:27.092448,CyberStrikeAI,CyberStrikeAI,1.7.24,Sollutium-NL SOLLUTIUM EU Sp z.o.o.,AS43641,UA,Dobropillia,dedicated.sollutium.com,favicon
+213.111.146.50,8080,2026-12-06,2026-12-12,2026-12-06T02:44:34.932882,CyberStrikeAI,CyberStrikeAI,1.8.0,Sollutium-NL SOLLUTIUM EU Sp z.o.o.,AS43641,NL,Lelystad,yui-2387.1146.simplifiedhomesolution.com,favicon
+213.152.183.92,443,2026-12-02,2026-12-12,2026-12-01T07:56:53.243253,AI,CyberStrikeAI,1.8.0,Global Layer B.V.,AS49453,NL,Volendam,"www.qpl.cc.cd,connected-by.global-layer.com",favicon
+217.60.38.222,8000,2026-12-11,2026-12-12,2026-12-10T03:41:30.104193,CyberStrikeAI,CyberStrikeAI,1.7.18,CGI GLOBAL LIMITED,AS56971,JP,Tokyo,,favicon
+218.146.39.65,8080,2026-11-30,2026-12-12,2026-12-05T02:22:49.223607,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
+218.146.41.156,8080,2026-12-01,2026-12-12,2026-11-30T11:13:15.221332,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Gwangmyeong,,favicon
+221.128.252.237,8080,2026-12-11,2026-12-12,2026-12-10T23:49:40.535178,CyberStrikeAI,CyberStrikeAI,1.7.24,Beijing Chang Ying Netowrk Service Co.Ltd,AS18180,HK,Tseung Kwan O,,favicon
+221.128.252.244,8080,2026-12-08,2026-12-12,2026-12-07T03:06:54.770042,CyberStrikeAI,CyberStrikeAI,1.7.24,Beijing Chang Ying Netowrk Service Co.Ltd,AS18180,HK,Tseung Kwan O,,favicon
+221.150.78.243,8080,2026-11-27,2026-12-12,2026-11-27T01:26:10.312923,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
+222.112.70.61,8080,2026-12-07,2026-12-12,2026-12-06T20:32:04.860008,CyberStrikeAI,CyberStrikeAI,1.7.24,Korea Telecom,AS4766,KR,Seoul,,favicon
