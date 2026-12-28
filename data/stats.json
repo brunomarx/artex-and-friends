@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-27T04:07:55",
+  "generated_at": "2026-12-28T04:09:41",
   "frameworks": {
     "artex": {
       "name": "ARTEX",
-      "last_run": "2026-12-27",
+      "last_run": "2026-12-28",
       "complete": true,
-      "live_ips": 3784,
-      "live_services": 5444,
-      "new_ips": 168,
-      "gone_ips": 272,
-      "total_ips_ever": 8468,
+      "live_ips": 3736,
+      "live_services": 5412,
+      "new_ips": 149,
+      "gone_ips": 212,
+      "total_ips_ever": 8617,
       "top_countries": [
         {
           "code": "US",
-          "count": 897
+          "count": 905
         },
         {
           "code": "HK",
-          "count": 731
+          "count": 775
         },
         {
           "code": "ES",
-          "count": 326
+          "count": 328
         },
         {
           "code": "CN",
-          "count": 266
+          "count": 272
         },
         {
           "code": "SG",
-          "count": 193
+          "count": 180
         },
         {
           "code": "DE",
-          "count": 181
-        },
-        {
-          "code": "KR",
-          "count": 166
+          "count": 180
         },
         {
           "code": "JP",
-          "count": 146
+          "count": 148
         },
         {
           "code": "GB",
-          "count": 112
+          "count": 110
         },
         {
           "code": "BR",
-          "count": 86
+          "count": 93
+        },
+        {
+          "code": "NL",
+          "count": 81
         }
       ],
       "top_orgs": [
@@ -58,24 +58,16 @@
           "count": 298
         },
         {
-          "org": "Alibaba Cloud LLC",
-          "count": 177
+          "org": "CTG Server Ltd.",
+          "count": 159
         },
         {
           "org": "MillenialHost Limited",
           "count": 153
         },
         {
-          "org": "Alibaba Cloud (Singapore) Private Limited",
-          "count": 138
-        },
-        {
-          "org": "CTG Server Ltd.",
-          "count": 137
-        },
-        {
-          "org": "IP Transit",
-          "count": 120
+          "org": "Alibaba Cloud LLC",
+          "count": 144
         },
         {
           "org": "Turing Group Limited",
@@ -83,33 +75,41 @@
         },
         {
           "org": "Cogent Communications, LLC",
-          "count": 111
+          "count": 117
+        },
+        {
+          "org": "Alibaba Cloud (Singapore) Private Limited",
+          "count": 114
+        },
+        {
+          "org": "PCCW Global (HK) Limited",
+          "count": 71
         },
         {
           "org": "Contabo GmbH",
-          "count": 68
+          "count": 71
         },
         {
-          "org": "Internet Utilities NA LLC",
+          "org": "DigitalOcean, LLC",
           "count": 64
         }
       ],
       "top_ports": [
         {
           "port": 8787,
-          "count": 2316
+          "count": 2295
         },
         {
           "port": 443,
-          "count": 705
+          "count": 670
         },
         {
           "port": 80,
-          "count": 510
+          "count": 519
         },
         {
           "port": 8443,
-          "count": 166
+          "count": 167
         },
         {
           "port": 9999,
@@ -117,15 +117,15 @@
         },
         {
           "port": 8790,
-          "count": 40
+          "count": 41
         },
         {
           "port": 8080,
-          "count": 25
+          "count": 26
         },
         {
           "port": 9443,
-          "count": 20
+          "count": 21
         },
         {
           "port": 8899,
@@ -139,31 +139,31 @@
       "versions": [
         {
           "version": "ARTEX 2.1.0",
-          "count": 1325
+          "count": 1316
         },
         {
           "version": "ARTEX 2.2.0",
-          "count": 393
+          "count": 392
         },
         {
           "version": "ARTEX 2.3.0",
-          "count": 298
+          "count": 235
         },
         {
           "version": "ARTEX 0.4.8",
-          "count": 221
+          "count": 226
         },
         {
           "version": "ARTEX 0.3.15-global.1",
-          "count": 110
+          "count": 114
         },
         {
           "version": "ARTEX 4.12",
-          "count": 83
+          "count": 86
         },
         {
           "version": "ARTEX 0.3.15",
-          "count": 70
+          "count": 73
         },
         {
           "version": "ARTEX -build-fix",
@@ -171,7 +171,7 @@
         },
         {
           "version": "ARTEX 0.3.19",
-          "count": 29
+          "count": 30
         },
         {
           "version": "ARTEX 0.4.2",
@@ -181,29 +181,21 @@
     },
     "cairn": {
       "name": "Cairn",
-      "last_run": "2026-12-27",
+      "last_run": "2026-12-28",
       "complete": true,
-      "live_ips": 39,
-      "live_services": 40,
-      "new_ips": 0,
-      "gone_ips": 1,
-      "total_ips_ever": 70,
+      "live_ips": 36,
+      "live_services": 37,
+      "new_ips": 1,
+      "gone_ips": 4,
+      "total_ips_ever": 71,
       "top_countries": [
         {
           "code": "US",
-          "count": 8
+          "count": 7
         },
         {
           "code": "DE",
-          "count": 5
-        },
-        {
-          "code": "CN",
-          "count": 4
-        },
-        {
-          "code": "SG",
-          "count": 3
+          "count": 6
         },
         {
           "code": "NL",
@@ -214,8 +206,16 @@
           "count": 3
         },
         {
-          "code": "CA",
+          "code": "CN",
           "count": 3
+        },
+        {
+          "code": "SG",
+          "count": 2
+        },
+        {
+          "code": "CA",
+          "count": 2
         },
         {
           "code": "??",
@@ -240,19 +240,11 @@
           "count": 2
         },
         {
-          "org": "OVH Hosting, Inc.",
-          "count": 2
-        },
-        {
           "org": "Netiface LLC",
           "count": 2
         },
         {
           "org": "Internet Utilities NA LLC",
-          "count": 2
-        },
-        {
-          "org": "Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co)",
           "count": 2
         },
         {
@@ -270,12 +262,20 @@
         {
           "org": "Zenixcloud",
           "count": 1
+        },
+        {
+          "org": "Vultr Holdings LLC Amsterdam",
+          "count": 1
+        },
+        {
+          "org": "Tamatiya EOOD",
+          "count": 1
         }
       ],
       "top_ports": [
         {
           "port": 8000,
-          "count": 35
+          "count": 32
         },
         {
           "port": 18443,
@@ -301,31 +301,31 @@
       "versions": [
         {
           "version": "Cairn 0.2.1",
-          "count": 35
+          "count": 32
         }
       ]
     },
     "cyberstrikeai": {
       "name": "CyberStrikeAI",
-      "last_run": "2026-12-27",
+      "last_run": "2026-12-28",
       "complete": true,
-      "live_ips": 680,
-      "live_services": 784,
-      "new_ips": 17,
-      "gone_ips": 16,
-      "total_ips_ever": 1028,
+      "live_ips": 693,
+      "live_services": 804,
+      "new_ips": 16,
+      "gone_ips": 17,
+      "total_ips_ever": 1044,
       "top_countries": [
         {
           "code": "US",
-          "count": 263
+          "count": 265
         },
         {
           "code": "HK",
-          "count": 220
+          "count": 233
         },
         {
           "code": "CN",
-          "count": 77
+          "count": 75
         },
         {
           "code": "LT",
@@ -333,19 +333,19 @@
         },
         {
           "code": "KR",
-          "count": 19
+          "count": 20
         },
         {
           "code": "JP",
-          "count": 15
-        },
-        {
-          "code": "SG",
-          "count": 9
+          "count": 14
         },
         {
           "code": "GB",
           "count": 9
+        },
+        {
+          "code": "SG",
+          "count": 8
         },
         {
           "code": "NL",
@@ -363,7 +363,7 @@
         },
         {
           "org": "CTG Server Ltd.",
-          "count": 70
+          "count": 74
         },
         {
           "org": "UAB Host Baltic",
@@ -375,41 +375,41 @@
         },
         {
           "org": "Rainbow Network Limited",
-          "count": 28
-        },
-        {
-          "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
-          "count": 21
+          "count": 30
         },
         {
           "org": "Tencent cloud computing (Beijing) Co., Ltd.",
           "count": 20
         },
         {
+          "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
+          "count": 20
+        },
+        {
+          "org": "Netsec Limited",
+          "count": 11
+        },
+        {
           "org": "IP Transit",
           "count": 11
         },
         {
-          "org": "Netsec Limited",
-          "count": 10
-        },
-        {
           "org": "cognetcloud INC",
-          "count": 9
+          "count": 10
         }
       ],
       "top_ports": [
         {
           "port": 8080,
-          "count": 468
+          "count": 482
         },
         {
           "port": 443,
-          "count": 147
+          "count": 148
         },
         {
           "port": 80,
-          "count": 78
+          "count": 81
         },
         {
           "port": 8081,
@@ -417,7 +417,7 @@
         },
         {
           "port": 8443,
-          "count": 14
+          "count": 15
         },
         {
           "port": 2083,
@@ -428,30 +428,30 @@
           "count": 6
         },
         {
+          "port": 9999,
+          "count": 4
+        },
+        {
           "port": 8444,
           "count": 4
         },
         {
           "port": 8085,
           "count": 4
-        },
-        {
-          "port": 8083,
-          "count": 4
         }
       ],
       "versions": [
         {
-          "version": "CyberStrikeAI 1.8.0",
-          "count": 128
+          "version": "CyberStrikeAI 1.7.24",
+          "count": 134
         },
         {
-          "version": "CyberStrikeAI 1.7.24",
-          "count": 125
+          "version": "CyberStrikeAI 1.8.0",
+          "count": 131
         },
         {
           "version": "CyberStrikeAI 1.8.1",
-          "count": 87
+          "count": 90
         },
         {
           "version": "CyberStrikeAI 1.7.23",
@@ -459,11 +459,11 @@
         },
         {
           "version": "CyberStrikeAI 1.7.20",
-          "count": 14
+          "count": 13
         },
         {
           "version": "CyberStrikeAI 1.7.17",
-          "count": 12
+          "count": 11
         },
         {
           "version": "CyberStrikeAI 1.7.18",
@@ -471,7 +471,7 @@
         },
         {
           "version": "CyberStrikeAI 1.7.19",
-          "count": 5
+          "count": 6
         },
         {
           "version": "CyberStrikeAI 1.7.24-src",
@@ -485,7 +485,7 @@
     }
   },
   "total": {
-    "live_ips": 4454,
-    "total_ips_ever": 9430
+    "live_ips": 4418,
+    "total_ips_ever": 9594
   }
 }
